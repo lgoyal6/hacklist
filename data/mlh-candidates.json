@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-01T20:26:05.351Z",
+  "collectedAt": "2026-12-02T13:01:58.667Z",
   "source": "https://www.mlh.com/seasons",
   "seasons": [
     2026,
@@ -9,9 +9,13 @@
   "skipped": {
     "past": 48,
     "online": 0,
-    "notLocal": 22,
+    "notLocal": 20,
     "notHackathon": 0,
     "unplaceable": [
+      {
+        "name": "SB Hacks XIII",
+        "location": "Isla Vista, CA, US, Isla Vista, CA"
+      },
       {
         "name": "QWER Hacks",
         "location": "Los Angeles, CA, US, Los Angeles, CA"
@@ -36,7 +40,7 @@
         "negativeTitleEvidence": false
       },
       "evidence": "Workday Internal Hackathon\nPleasanton, CA, US, Pleasanton, CA\nNOV 29 - DEC 02\nhackathon\nhttps://connect.events.workday.com/aiaf",
-      "checkedAt": "2026-12-01T20:26:05.350Z",
+      "checkedAt": "2026-12-02T13:01:58.665Z",
       "heldBecause": null,
       "structuredEvent": {
         "url": "https://connect.events.workday.com/aiaf",
@@ -52,6 +56,42 @@
           "name": "Pleasanton, CA",
           "city": "Pleasanton",
           "region": "CA"
+        },
+        "offerAvailability": null,
+        "going": null
+      }
+    },
+    {
+      "url": "https://datahacks.ds3ucsd.com",
+      "title": "DataHacks",
+      "category": "hackathon",
+      "discoveredVia": "https://www.mlh.com/seasons",
+      "confidence": 62,
+      "relevance": 60,
+      "signals": {
+        "directHackathonTerm": true,
+        "buildEvidence": false,
+        "competitionEvidence": false,
+        "sfBayAreaEvidence": true,
+        "negativeTitleEvidence": false
+      },
+      "evidence": "DataHacks\nLa Jolla, California, US, La Jolla, California\nJAN 16 - 17\nhackathon\nhttps://datahacks.ds3ucsd.com",
+      "checkedAt": "2026-12-02T13:01:58.666Z",
+      "heldBecause": null,
+      "structuredEvent": {
+        "url": "https://datahacks.ds3ucsd.com",
+        "name": "DataHacks",
+        "description": null,
+        "startDate": "2027-01-16T13:00:00.000Z",
+        "endDate": "2027-01-17T23:30:00.000Z",
+        "timeSource": "mlh",
+        "organizers": [
+          "Major League Hacking"
+        ],
+        "location": {
+          "name": "La Jolla, California",
+          "city": "La Jolla",
+          "region": "California"
         },
         "offerAvailability": null,
         "going": null
