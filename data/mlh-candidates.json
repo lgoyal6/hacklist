@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-02T13:01:58.667Z",
+  "collectedAt": "2026-12-03T01:37:03.616Z",
   "source": "https://www.mlh.com/seasons",
   "seasons": [
     2026,
@@ -9,7 +9,7 @@
   "skipped": {
     "past": 48,
     "online": 0,
-    "notLocal": 20,
+    "notLocal": 21,
     "notHackathon": 0,
     "unplaceable": [
       {
@@ -26,42 +26,6 @@
   "note": "Major League Hacking's season calendar, read anonymously from the JSON the season page embeds. Real timestamps and a structured venueAddress, so locality is decided on stated fields. Sees further ahead than any calendar source because student hackathons are announced a semester out.",
   "candidates": [
     {
-      "url": "https://connect.events.workday.com/aiaf",
-      "title": "Workday Internal Hackathon",
-      "category": "hackathon",
-      "discoveredVia": "https://www.mlh.com/seasons",
-      "confidence": 62,
-      "relevance": 60,
-      "signals": {
-        "directHackathonTerm": true,
-        "buildEvidence": false,
-        "competitionEvidence": false,
-        "sfBayAreaEvidence": true,
-        "negativeTitleEvidence": false
-      },
-      "evidence": "Workday Internal Hackathon\nPleasanton, CA, US, Pleasanton, CA\nNOV 29 - DEC 02\nhackathon\nhttps://connect.events.workday.com/aiaf",
-      "checkedAt": "2026-12-02T13:01:58.665Z",
-      "heldBecause": null,
-      "structuredEvent": {
-        "url": "https://connect.events.workday.com/aiaf",
-        "name": "Workday Internal Hackathon",
-        "description": null,
-        "startDate": "2026-11-30T08:00:00.000Z",
-        "endDate": "2026-12-03T07:59:00.000Z",
-        "timeSource": "mlh-date",
-        "organizers": [
-          "Major League Hacking"
-        ],
-        "location": {
-          "name": "Pleasanton, CA",
-          "city": "Pleasanton",
-          "region": "CA"
-        },
-        "offerAvailability": null,
-        "going": null
-      }
-    },
-    {
       "url": "https://datahacks.ds3ucsd.com",
       "title": "DataHacks",
       "category": "hackathon",
@@ -76,7 +40,7 @@
         "negativeTitleEvidence": false
       },
       "evidence": "DataHacks\nLa Jolla, California, US, La Jolla, California\nJAN 16 - 17\nhackathon\nhttps://datahacks.ds3ucsd.com",
-      "checkedAt": "2026-12-02T13:01:58.666Z",
+      "checkedAt": "2026-12-03T01:37:03.615Z",
       "heldBecause": null,
       "structuredEvent": {
         "url": "https://datahacks.ds3ucsd.com",
