@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-08T14:03:57.331Z",
+  "collectedAt": "2026-12-09T01:10:00.435Z",
   "source": "eventbrite",
   "queries": [
     "https://www.eventbrite.com/d/ca--san-francisco/hackathon/",
@@ -8,33 +8,84 @@
     "https://www.eventbrite.com/d/ca--san-diego/hackathon/"
   ],
   "skipped": {
-    "past": 0,
+    "past": 4,
     "online": 0,
     "notLocal": 0,
-    "notHackathon": 0,
+    "notHackathon": 66,
     "recurring": 0
   },
-  "problems": [
-    {
-      "query": "https://www.eventbrite.com/d/ca--san-francisco/hackathon/",
-      "error": "Error: HTTP 405, then unlocker HTTP 401: Token expired"
-    },
-    {
-      "query": "https://www.eventbrite.com/d/ca--oakland/hackathon/",
-      "error": "Error: HTTP 405, then unlocker HTTP 401: Token expired"
-    },
-    {
-      "query": "https://www.eventbrite.com/d/ca--san-jose/hackathon/",
-      "error": "Error: HTTP 405, then unlocker HTTP 401: Token expired"
-    },
-    {
-      "query": "https://www.eventbrite.com/d/ca--san-diego/hackathon/",
-      "error": "Error: HTTP 405, then unlocker HTTP 401: Token expired"
-    }
-  ],
-  "carried": 1,
+  "problems": [],
+  "carried": 0,
   "note": "Eventbrite search pages, read anonymously. They server-render schema.org Events with a postal address and a description. Names that say the event repeats are recorded as adjacent rather than published as hackathons.",
   "candidates": [
+    {
+      "url": "https://www.eventbrite.com/e/ai-genesis-hacks-tickets-2005951034543",
+      "title": "AI Genesis Hacks",
+      "category": "hackathon",
+      "heldBecause": null,
+      "discoveredVia": "eventbrite",
+      "confidence": 78,
+      "relevance": 71,
+      "signals": {
+        "directHackathonTerm": true,
+        "buildEvidence": true,
+        "competitionEvidence": false,
+        "sfBayAreaEvidence": true,
+        "negativeTitleEvidence": false
+      },
+      "evidence": "AI Genesis Hacks\nSan José State University\nSan Jose, CA\n​AI Genesis Hacks is a one-day, in-person hackathon at San Jose State University. Students team up to build technology and uplift community!",
+      "checkedAt": "2026-12-09T01:09:58.811Z",
+      "structuredEvent": {
+        "url": "https://www.eventbrite.com/e/ai-genesis-hacks-tickets-2005951034543",
+        "name": "AI Genesis Hacks",
+        "description": "​AI Genesis Hacks is a one-day, in-person hackathon at San Jose State University. Students team up to build technology and uplift community!",
+        "startDate": "2027-02-13T08:00:00.000Z",
+        "endDate": "2027-02-14T07:59:00.000Z",
+        "timeSource": "eventbrite",
+        "organizers": [],
+        "location": {
+          "name": "San José State University",
+          "city": "San Jose",
+          "region": "CA"
+        },
+        "offerAvailability": null,
+        "going": null
+      }
+    },
+    {
+      "url": "https://www.eventbrite.com/e/global-game-jam-2027-dg717-tickets-2004924950498",
+      "title": "Global Game Jam 2027 @ DG717",
+      "category": "hackathon",
+      "heldBecause": null,
+      "discoveredVia": "eventbrite",
+      "confidence": 62,
+      "relevance": 60,
+      "signals": {
+        "directHackathonTerm": true,
+        "buildEvidence": false,
+        "competitionEvidence": false,
+        "sfBayAreaEvidence": true,
+        "negativeTitleEvidence": false
+      },
+      "evidence": "Global Game Jam 2027 @ DG717\n717 Market St\nSan Francisco, CA\nJoin the world’s biggest indie game hackathon in person at Global Game Jam 2027 @ DG717.",
+      "checkedAt": "2026-12-09T01:09:54.233Z",
+      "structuredEvent": {
+        "url": "https://www.eventbrite.com/e/global-game-jam-2027-dg717-tickets-2004924950498",
+        "name": "Global Game Jam 2027 @ DG717",
+        "description": "Join the world’s biggest indie game hackathon in person at Global Game Jam 2027 @ DG717.",
+        "startDate": "2027-01-29T08:00:00.000Z",
+        "endDate": "2027-02-01T07:59:00.000Z",
+        "timeSource": "eventbrite",
+        "organizers": [],
+        "location": {
+          "name": "717 Market St",
+          "city": "San Francisco",
+          "region": "CA"
+        },
+        "offerAvailability": null,
+        "going": null
+      }
+    },
     {
       "url": "https://www.eventbrite.com/e/developerweek-2027-hackathon-registration-1992072331970",
       "title": "DeveloperWeek 2027 Hackathon",
@@ -51,7 +102,7 @@
         "negativeTitleEvidence": false
       },
       "evidence": "DeveloperWeek 2027 Hackathon\nSanta Clara Convention Center\nSanta Clara, CA\nJoin the nation's largest challenge-driven hackathon @ DeveloperWeek 2027!",
-      "checkedAt": "2026-12-01T20:26:18.000Z",
+      "checkedAt": "2026-12-09T01:09:56.683Z",
       "structuredEvent": {
         "url": "https://www.eventbrite.com/e/developerweek-2027-hackathon-registration-1992072331970",
         "name": "DeveloperWeek 2027 Hackathon",
