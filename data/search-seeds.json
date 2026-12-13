@@ -1,23 +1,23 @@
 {
-  "collectedAt": "2026-12-12T17:35:15.854Z",
+  "collectedAt": "2026-12-13T05:47:10.594Z",
   "provider": "brightdata",
   "queriesRun": 4,
   "throttledQueries": 0,
   "problems": [
     {
-      "query": "luma \"hackathon\" \"san diego\" OR \"la jolla\" OR carlsbad 2026",
+      "query": "hackathon \"uc san diego\" OR ucsd 2026 register",
       "error": "brightdata HTTP 401: Token expired"
     },
     {
-      "query": "luma \"hackathon\" oakland OR berkeley OR \"palo alto\" 2026",
+      "query": "site:luma.com hackathon san francisco 2026",
       "error": "brightdata HTTP 401: Token expired"
     },
     {
-      "query": "luma.com hackathon \"san jose\" OR \"santa clara\" OR sunnyvale 2026",
+      "query": "site:lu.ma hackathon san francisco 2026",
       "error": "brightdata HTTP 401: Token expired"
     },
     {
-      "query": "\"hackathon\" san francisco 2026 register lu.ma",
+      "query": "site:luma.com hackathon \"bay area\" 2026",
       "error": "brightdata HTTP 401: Token expired"
     }
   ],

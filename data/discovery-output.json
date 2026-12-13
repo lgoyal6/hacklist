@@ -8,7 +8,7 @@
     "apiCalendarSeeds": 31,
     "linkedinSeeds": 0,
     "linkedinPromising": 0,
-    "pagesVisited": 511,
+    "pagesVisited": 504,
     "pagesReadOverHttp": 1,
     "pagesReadViaUnlocker": 0,
     "unlockerConfigured": true,
@@ -19,15 +19,15 @@
     "httpPauses": 3,
     "httpPausedAtEnd": true,
     "httpPacingMs": 250,
-    "externalPagesVisited": 8,
-    "structuredEventsFound": 79,
-    "candidatesFound": 3,
+    "externalPagesVisited": 10,
+    "structuredEventsFound": 114,
+    "candidatesFound": 5,
     "heldForReview": 0,
     "nearMisses": 1,
     "stoppedOnTimeBudget": false,
     "browserRestarts": 1,
-    "elapsedSeconds": 641,
-    "secondsPerPage": 1.2535,
+    "elapsedSeconds": 651,
+    "secondsPerPage": 1.2926,
     "pageBudget": 870,
     "timeBudgetSeconds": 1200,
     "queueRemaining": 0,
@@ -37,16 +37,16 @@
     "regionPageReserve": {
       "san-diego": 150
     },
-    "completedAt": "2026-12-12T17:47:15.748Z"
+    "completedAt": "2026-12-13T05:59:20.741Z"
   },
   "candidates": [
     {
-      "url": "https://luma.com/up1xgmv1",
-      "title": "RoboHouse Hack",
+      "url": "https://luma.com/uyhuz6p9",
+      "title": "Hack Night",
       "category": "hackathon",
-      "discoveredVia": "https://luma.com/discover/sf/ai",
+      "discoveredVia": "https://luma.com/discover/sf/tech",
       "confidence": 78,
-      "relevance": 71,
+      "relevance": 79,
       "signals": {
         "directHackathonTerm": true,
         "buildEvidence": true,
@@ -54,28 +54,27 @@
         "sfBayAreaEvidence": true,
         "negativeTitleEvidence": false
       },
-      "evidence": "RoboHouse Hack\nRobo-House\nDhruv Diddi\nSophie R\nMenlo Park, CA\nMenlo Park\nCalifornia",
+      "evidence": "Hack Night\nOpen Circuit SF\nBrennan S\nSequoia Fabrica Community Workshop\nSan Francisco\nCalifornia",
       "structuredEvent": {
-        "url": "https://luma.com/up1xgmv1",
-        "name": "RoboHouse Hack",
+        "url": "https://luma.com/uyhuz6p9",
+        "name": "Hack Night",
         "description": null,
-        "startDate": "2026-12-13T08:00:00.000-08:00",
-        "endDate": "2026-12-13T20:00:00.000-08:00",
+        "startDate": "2026-12-14T19:00:00.000-08:00",
+        "endDate": "2026-12-14T22:00:00.000-08:00",
         "attendanceMode": "https://schema.org/OfflineEventAttendanceMode",
         "eventStatus": "https://schema.org/EventScheduled",
         "location": {
-          "name": "Menlo Park, CA",
-          "city": "Menlo Park",
+          "name": "Sequoia Fabrica Community Workshop",
+          "city": "San Francisco",
           "region": "California"
         },
         "organizers": [
-          "Robo-House",
-          "Dhruv Diddi",
-          "Sophie R"
+          "Open Circuit SF",
+          "Brennan S"
         ],
-        "offerAvailability": "https://schema.org/SoldOut"
+        "offerAvailability": "https://schema.org/InStock"
       },
-      "checkedAt": "2026-12-12T17:37:21.750Z"
+      "checkedAt": "2026-12-13T05:48:47.737Z"
     },
     {
       "url": "https://luma.com/sleigh",
@@ -112,7 +111,7 @@
         ],
         "offerAvailability": "https://schema.org/InStock"
       },
-      "checkedAt": "2026-12-12T17:37:21.750Z"
+      "checkedAt": "2026-12-13T05:49:15.755Z"
     },
     {
       "url": "https://luma.com/12545fxr",
@@ -152,13 +151,98 @@
         ],
         "offerAvailability": "https://schema.org/InStock"
       },
-      "checkedAt": "2026-12-12T17:37:21.750Z"
+      "checkedAt": "2026-12-13T05:49:15.756Z"
+    },
+    {
+      "url": "https://luma.com/SalesCopilotAI",
+      "title": "AI Hackathon: Ship an Agent",
+      "category": "hackathon",
+      "discoveredVia": "https://luma.com/discover/sf/ai",
+      "confidence": 78,
+      "relevance": 71,
+      "signals": {
+        "directHackathonTerm": true,
+        "buildEvidence": true,
+        "competitionEvidence": false,
+        "sfBayAreaEvidence": true,
+        "negativeTitleEvidence": false
+      },
+      "evidence": "AI Hackathon: Ship an Agent\nTatianaSF\nTatianaSF com\nColton Kaplan\nXiao\nGlasser\nVadim Vozmitsel\nHumanmade\nSan Francisco\nCalifornia",
+      "structuredEvent": {
+        "url": "https://luma.com/SalesCopilotAI",
+        "name": "AI Hackathon: Ship an Agent",
+        "description": null,
+        "startDate": "2026-12-15T17:30:00.000-08:00",
+        "endDate": "2026-12-16T21:00:00.000-08:00",
+        "attendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+        "eventStatus": "https://schema.org/EventScheduled",
+        "location": {
+          "name": "Humanmade",
+          "city": "San Francisco",
+          "region": "California"
+        },
+        "organizers": [
+          "TatianaSF",
+          "TatianaSF com",
+          "Colton Kaplan",
+          "Xiao",
+          "Glasser",
+          "Vadim Vozmitsel"
+        ],
+        "offerAvailability": "https://schema.org/InStock"
+      },
+      "checkedAt": "2026-12-13T05:49:15.756Z"
+    },
+    {
+      "url": "https://luma.com/dfwf",
+      "title": "Personal Agents Hackathon",
+      "category": "hackathon",
+      "discoveredVia": "https://luma.com/BuilderBaseLabs",
+      "confidence": 78,
+      "relevance": 71,
+      "signals": {
+        "directHackathonTerm": true,
+        "buildEvidence": true,
+        "competitionEvidence": false,
+        "sfBayAreaEvidence": true,
+        "negativeTitleEvidence": false
+      },
+      "evidence": "Personal Agents Hackathon\nNotte Events\nAndrea Pinto\nbinbin\nXinwei He\nLeilei Jiang\ntraceroot\nBuilderBase\nJens Ingelstedt\nSean Chiu\nAshley Ha\nNicky He\nSan Francisco, CA\nSan Francisco\nCalifornia",
+      "structuredEvent": {
+        "url": "https://luma.com/dfwf",
+        "name": "Personal Agents Hackathon",
+        "description": null,
+        "startDate": "2026-12-13T09:00:00.000-08:00",
+        "endDate": "2026-12-13T19:30:00.000-08:00",
+        "attendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+        "eventStatus": "https://schema.org/EventScheduled",
+        "location": {
+          "name": "San Francisco, CA",
+          "city": "San Francisco",
+          "region": "California"
+        },
+        "organizers": [
+          "Notte Events",
+          "Andrea Pinto",
+          "binbin",
+          "Xinwei He",
+          "Leilei Jiang",
+          "traceroot",
+          "BuilderBase",
+          "Jens Ingelstedt",
+          "Sean Chiu",
+          "Ashley Ha",
+          "Nicky He"
+        ],
+        "offerAvailability": "https://schema.org/InStock"
+      },
+      "checkedAt": "2026-12-13T05:53:31.796Z"
     }
   ],
   "errors": [
     {
-      "url": "https://www.eventbrite.com/e/tickets-icai-summer-school-june-29th-30th-2026-1383489738049",
-      "message": "reading https://www.eventbrite.com/e/tickets-icai-summer-school-june-29th-30th-2026-1383489738049 gave no answer in 64s"
+      "url": "https://www.eventbrite.com/e/tickets-2004865166683",
+      "message": "reading https://www.eventbrite.com/e/tickets-2004865166683 gave no answer in 64s"
     }
   ]
 }
