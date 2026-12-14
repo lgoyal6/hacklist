@@ -8,8 +8,8 @@
     "apiCalendarSeeds": 31,
     "linkedinSeeds": 0,
     "linkedinPromising": 0,
-    "pagesVisited": 506,
-    "pagesReadOverHttp": 1,
+    "pagesVisited": 517,
+    "pagesReadOverHttp": 0,
     "pagesReadViaUnlocker": 0,
     "unlockerConfigured": true,
     "unlockerProblem": "Error: unlocker HTTP 401: Token expired",
@@ -19,15 +19,15 @@
     "httpPauses": 3,
     "httpPausedAtEnd": true,
     "httpPacingMs": 250,
-    "externalPagesVisited": 9,
-    "structuredEventsFound": 81,
+    "externalPagesVisited": 7,
+    "structuredEventsFound": 99,
     "candidatesFound": 4,
     "heldForReview": 0,
-    "nearMisses": 2,
+    "nearMisses": 1,
     "stoppedOnTimeBudget": false,
-    "browserRestarts": 1,
-    "elapsedSeconds": 627,
-    "secondsPerPage": 1.2385,
+    "browserRestarts": 0,
+    "elapsedSeconds": 617,
+    "secondsPerPage": 1.1942,
     "pageBudget": 870,
     "timeBudgetSeconds": 1200,
     "queueRemaining": 0,
@@ -37,7 +37,7 @@
     "regionPageReserve": {
       "san-diego": 150
     },
-    "completedAt": "2026-12-13T17:07:15.930Z"
+    "completedAt": "2026-12-14T05:35:53.736Z"
   },
   "candidates": [
     {
@@ -74,13 +74,13 @@
         ],
         "offerAvailability": "https://schema.org/InStock"
       },
-      "checkedAt": "2026-12-13T16:57:07.489Z"
+      "checkedAt": "2026-12-14T05:25:55.084Z"
     },
     {
-      "url": "https://luma.com/sleigh",
-      "title": "Sleigh the Backlog: Vercel x Factory x Orion Hackathon",
+      "url": "https://luma.com/0z96ji7q",
+      "title": "Hardware Hack Night & Fixit Clinic",
       "category": "hackathon",
-      "discoveredVia": "https://luma.com/discover/sf/ai",
+      "discoveredVia": "https://luma.com/discover/sf/tech",
       "confidence": 78,
       "relevance": 71,
       "signals": {
@@ -90,28 +90,27 @@
         "sfBayAreaEvidence": true,
         "negativeTitleEvidence": false
       },
-      "evidence": "Sleigh the Backlog: Vercel x Factory x Orion Hackathon\nVercel Events\nVercel Events\nFactory Events\nSan Francisco, CA\nSan Francisco\nCalifornia",
+      "evidence": "Hardware Hack Night & Fixit Clinic\nSudoRoom\nRomy Ilano\nsudoroom\nOakland\nCalifornia",
       "structuredEvent": {
-        "url": "https://luma.com/sleigh",
-        "name": "Sleigh the Backlog: Vercel x Factory x Orion Hackathon",
+        "url": "https://luma.com/0z96ji7q",
+        "name": "Hardware Hack Night & Fixit Clinic",
         "description": null,
-        "startDate": "2026-12-13T10:00:00.000-08:00",
-        "endDate": "2026-12-13T20:00:00.000-08:00",
+        "startDate": "2026-12-15T19:30:00.000-08:00",
+        "endDate": "2026-12-15T23:45:00.000-08:00",
         "attendanceMode": "https://schema.org/OfflineEventAttendanceMode",
         "eventStatus": "https://schema.org/EventScheduled",
         "location": {
-          "name": "San Francisco, CA",
-          "city": "San Francisco",
+          "name": "sudoroom",
+          "city": "Oakland",
           "region": "California"
         },
         "organizers": [
-          "Vercel Events",
-          "Vercel Events",
-          "Factory Events"
+          "SudoRoom",
+          "Romy Ilano"
         ],
         "offerAvailability": "https://schema.org/InStock"
       },
-      "checkedAt": "2026-12-13T16:57:34.567Z"
+      "checkedAt": "2026-12-14T05:25:55.085Z"
     },
     {
       "url": "https://luma.com/12545fxr",
@@ -151,7 +150,7 @@
         ],
         "offerAvailability": "https://schema.org/InStock"
       },
-      "checkedAt": "2026-12-13T16:57:34.568Z"
+      "checkedAt": "2026-12-14T05:26:25.105Z"
     },
     {
       "url": "https://luma.com/SalesCopilotAI",
@@ -191,13 +190,9 @@
         ],
         "offerAvailability": "https://schema.org/InStock"
       },
-      "checkedAt": "2026-12-13T16:57:34.568Z"
+      "checkedAt": "2026-12-14T05:26:25.106Z",
+      "heldBecause": null
     }
   ],
-  "errors": [
-    {
-      "url": "https://www.eventbrite.com/e/tickets-2004865166683",
-      "message": "reading https://www.eventbrite.com/e/tickets-2004865166683 gave no answer in 64s"
-    }
-  ]
+  "errors": []
 }
