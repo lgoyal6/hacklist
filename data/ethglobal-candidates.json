@@ -1,16 +1,14 @@
 {
-  "collectedAt": "2026-12-14T18:29:22.625Z",
+  "collectedAt": "2026-12-15T12:00:24.867Z",
   "source": "https://ethglobal.com/events",
-  "seen": 0,
+  "seen": 8,
   "candidates": [],
   "online": 0,
   "skipped": {
-    "notAsync": 0,
+    "notAsync": 8,
     "undated": 0,
     "finished": 0
   },
-  "problems": [
-    "https://ethglobal.com/events: HTTP 403"
-  ],
+  "problems": [],
   "note": "ETHGlobal's own events page, read anonymously. Only the cards whose stated type is \"Async Hackathon\" are taken: the IRL hackathons are real but happen in cities this board does not serve, and co-working days and conferences are not hackathons anywhere. The type pill is a stated field, so neither the hackathon question nor the online question is inferred from a title. The prize is summed from each event's /prizes page because the listing states no money and the event page itself answers 500 to an anonymous request. Dates carry a month and day but no year and no clock time."
 }
