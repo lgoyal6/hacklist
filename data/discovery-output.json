@@ -5,11 +5,11 @@
     "personalizedSeeds": 3643,
     "personalizedPromising": 135,
     "searchSeeds": 0,
-    "apiCalendarSeeds": 33,
+    "apiCalendarSeeds": 34,
     "linkedinSeeds": 0,
     "linkedinPromising": 0,
-    "pagesVisited": 535,
-    "pagesReadOverHttp": 1,
+    "pagesVisited": 506,
+    "pagesReadOverHttp": 0,
     "pagesReadViaUnlocker": 0,
     "unlockerConfigured": true,
     "unlockerProblem": "Error: unlocker HTTP 401: Token expired",
@@ -21,13 +21,13 @@
     "httpPacingMs": 250,
     "externalPagesVisited": 6,
     "structuredEventsFound": 78,
-    "candidatesFound": 0,
+    "candidatesFound": 3,
     "heldForReview": 0,
     "nearMisses": 0,
     "stoppedOnTimeBudget": false,
-    "browserRestarts": 1,
-    "elapsedSeconds": 712,
-    "secondsPerPage": 1.3315,
+    "browserRestarts": 0,
+    "elapsedSeconds": 603,
+    "secondsPerPage": 1.1925,
     "pageBudget": 870,
     "timeBudgetSeconds": 1200,
     "queueRemaining": 0,
@@ -37,13 +37,120 @@
     "regionPageReserve": {
       "san-diego": 150
     },
-    "completedAt": "2026-12-17T19:42:42.245Z"
+    "completedAt": "2026-12-18T09:13:57.445Z"
   },
-  "candidates": [],
-  "errors": [
+  "candidates": [
     {
-      "url": "https://www.eventbrite.com/e/tickets-icai-summer-school-june-29th-30th-2026-1383489738049",
-      "message": "reading https://www.eventbrite.com/e/tickets-icai-summer-school-june-29th-30th-2026-1383489738049 gave no answer in 64s"
+      "url": "https://luma.com/wriyhhpc",
+      "title": "Hardware Hack Night & Fixit Clinic",
+      "category": "hackathon",
+      "discoveredVia": "https://luma.com/discover/sf/tech",
+      "confidence": 78,
+      "relevance": 71,
+      "signals": {
+        "directHackathonTerm": true,
+        "buildEvidence": true,
+        "competitionEvidence": false,
+        "sfBayAreaEvidence": true,
+        "negativeTitleEvidence": false
+      },
+      "evidence": "Hardware Hack Night & Fixit Clinic\nSudoRoom\nRomy Ilano\nsudoroom\nOakland\nCalifornia",
+      "structuredEvent": {
+        "url": "https://luma.com/wriyhhpc",
+        "name": "Hardware Hack Night & Fixit Clinic",
+        "description": null,
+        "startDate": "2026-12-22T19:30:00.000-08:00",
+        "endDate": "2026-12-22T23:45:00.000-08:00",
+        "attendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+        "eventStatus": "https://schema.org/EventScheduled",
+        "location": {
+          "name": "sudoroom",
+          "city": "Oakland",
+          "region": "California"
+        },
+        "organizers": [
+          "SudoRoom",
+          "Romy Ilano"
+        ],
+        "offerAvailability": "https://schema.org/InStock"
+      },
+      "checkedAt": "2026-12-18T09:04:12.667Z"
+    },
+    {
+      "url": "https://luma.com/tbo1cxa2",
+      "title": "The Founder Wishlist: an AI Hackathon",
+      "category": "hackathon",
+      "discoveredVia": "https://luma.com/discover/sf/ai",
+      "confidence": 78,
+      "relevance": 71,
+      "signals": {
+        "directHackathonTerm": true,
+        "buildEvidence": true,
+        "competitionEvidence": false,
+        "sfBayAreaEvidence": true,
+        "negativeTitleEvidence": false
+      },
+      "evidence": "The Founder Wishlist: an AI Hackathon\nFounders Cafe\nFounders Cafe\nJelle Maas\nSean Bovell\nSan Francisco, CA\nSan Francisco\nCalifornia",
+      "structuredEvent": {
+        "url": "https://luma.com/tbo1cxa2",
+        "name": "The Founder Wishlist: an AI Hackathon",
+        "description": null,
+        "startDate": "2026-12-21T16:00:00.000-08:00",
+        "endDate": "2026-12-21T21:00:00.000-08:00",
+        "attendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+        "eventStatus": "https://schema.org/EventScheduled",
+        "location": {
+          "name": "San Francisco, CA",
+          "city": "San Francisco",
+          "region": "California"
+        },
+        "organizers": [
+          "Founders Cafe",
+          "Founders Cafe",
+          "Jelle Maas",
+          "Sean Bovell"
+        ],
+        "offerAvailability": "https://schema.org/InStock"
+      },
+      "checkedAt": "2026-12-18T09:04:40.875Z"
+    },
+    {
+      "url": "https://luma.com/aisafety-j26o",
+      "title": "Short Timelines Impact Night: Reach-out-athon to Frontier Lab Friends",
+      "category": "hackathon",
+      "discoveredVia": "https://luma.com/discover/sf/ai",
+      "confidence": 62,
+      "relevance": 60,
+      "signals": {
+        "directHackathonTerm": true,
+        "buildEvidence": false,
+        "competitionEvidence": false,
+        "sfBayAreaEvidence": true,
+        "negativeTitleEvidence": false
+      },
+      "evidence": "Short Timelines Impact Night: Reach-out-athon to Frontier Lab Friends\nAI Safety San Francisco\nJen Ba\nj\nMox\nSan Francisco\nCalifornia",
+      "structuredEvent": {
+        "url": "https://luma.com/aisafety-j26o",
+        "name": "Short Timelines Impact Night: Reach-out-athon to Frontier Lab Friends",
+        "description": null,
+        "startDate": "2026-12-22T18:30:00.000-08:00",
+        "endDate": "2026-12-22T20:30:00.000-08:00",
+        "attendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+        "eventStatus": "https://schema.org/EventScheduled",
+        "location": {
+          "name": "Mox",
+          "city": "San Francisco",
+          "region": "California"
+        },
+        "organizers": [
+          "AI Safety San Francisco",
+          "Jen Ba",
+          "j"
+        ],
+        "offerAvailability": "https://schema.org/InStock"
+      },
+      "checkedAt": "2026-12-18T09:04:40.875Z"
     }
-  ]
+  ],
+  "errors": []
 }
