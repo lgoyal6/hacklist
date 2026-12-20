@@ -9,7 +9,7 @@
     "linkedinSeeds": 0,
     "linkedinPromising": 0,
     "pagesVisited": 513,
-    "pagesReadOverHttp": 0,
+    "pagesReadOverHttp": 1,
     "pagesReadViaUnlocker": 0,
     "unlockerConfigured": true,
     "unlockerProblem": "Error: unlocker HTTP 401: Token expired",
@@ -19,15 +19,15 @@
     "httpPauses": 3,
     "httpPausedAtEnd": true,
     "httpPacingMs": 250,
-    "externalPagesVisited": 6,
-    "structuredEventsFound": 81,
+    "externalPagesVisited": 7,
+    "structuredEventsFound": 114,
     "candidatesFound": 2,
     "heldForReview": 0,
-    "nearMisses": 0,
+    "nearMisses": 1,
     "stoppedOnTimeBudget": false,
-    "browserRestarts": 0,
-    "elapsedSeconds": 561,
-    "secondsPerPage": 1.0933,
+    "browserRestarts": 1,
+    "elapsedSeconds": 672,
+    "secondsPerPage": 1.31,
     "pageBudget": 870,
     "timeBudgetSeconds": 1200,
     "queueRemaining": 0,
@@ -37,7 +37,7 @@
     "regionPageReserve": {
       "san-diego": 150
     },
-    "completedAt": "2026-12-20T09:06:54.756Z"
+    "completedAt": "2026-12-20T19:12:40.488Z"
   },
   "candidates": [
     {
@@ -74,7 +74,7 @@
         ],
         "offerAvailability": "https://schema.org/InStock"
       },
-      "checkedAt": "2026-12-20T08:57:51.958Z",
+      "checkedAt": "2026-12-20T19:01:47.280Z",
       "heldBecause": null
     },
     {
@@ -112,8 +112,13 @@
         ],
         "offerAvailability": "https://schema.org/InStock"
       },
-      "checkedAt": "2026-12-20T08:58:19.886Z"
+      "checkedAt": "2026-12-20T19:02:15.425Z"
     }
   ],
-  "errors": []
+  "errors": [
+    {
+      "url": "https://www.eventbrite.com/e/tickets-icai-summer-school-june-29th-30th-2026-1383489738049",
+      "message": "reading https://www.eventbrite.com/e/tickets-icai-summer-school-june-29th-30th-2026-1383489738049 gave no answer in 64s"
+    }
+  ]
 }
