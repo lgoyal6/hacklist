@@ -1,14 +1,27 @@
 {
-  "sweepCompletedAt": "2026-12-23T20:33:01.428Z",
+  "sweepCompletedAt": "2026-12-24T09:52:49.390Z",
   "note": "Local build-ish events held back by a format check. Promote by adding the title's format word to candidateTerms, or ignore.",
   "nearMissNote": "Local events that scored under the 54 confidence bar rather than failing a format check, with the signal each one lacked. A page whose only missing signal is a candidateTerms match is usually a hackathon this vocabulary has no word for.",
   "held": [],
   "nearMisses": [
     {
-      "url": "https://luma.com/sftech-4wet",
-      "title": "YC Pitch Competition",
-      "readFrom": "listing",
-      "via": "https://luma.com/adalagent",
+      "url": "https://www.meetup.com/ac-sfo/events/317709573",
+      "title": "AIDataTech Connect: Global Virtual Networking Event for AI, Data & Tech Pros, Thu, Dec 24, 2026, 5:00 PM | Meetup",
+      "readFrom": "page",
+      "via": "https://cerebralvalley.ai/events?locations=BAY_AREA&type=HACKATHON",
+      "confidence": 52,
+      "relevance": 62,
+      "short": 2,
+      "missing": [
+        "no term from candidateTerms",
+        "title names a non-hackathon format"
+      ]
+    },
+    {
+      "url": "https://gdg.community.dev/events/details/google-gdg-san-diego-presents-devfest-2026",
+      "title": "See DevFest 2026 at Google Developer Groups GDG San Diego",
+      "readFrom": "page",
+      "via": "https://cerebralvalley.ai/events?locations=BAY_AREA&type=HACKATHON",
       "confidence": 52,
       "relevance": 54,
       "short": 2,
