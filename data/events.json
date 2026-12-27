@@ -10,7 +10,7 @@
         "boardName": "Hacklist SF",
         "lumaUrl": "https://luma.com/hacklist-sf",
         "timezone": "America/Los_Angeles",
-        "count": 56,
+        "count": 57,
         "hackathonCount": 56
       },
       {
@@ -35,75 +35,75 @@
       }
     ],
     "timezone": "America/Los_Angeles",
-    "sweepCompletedAt": "2026-12-27T09:52:40.094Z",
-    "publishedAt": "2026-12-27T19:22:30.089Z",
-    "pagesVisited": 509,
-    "candidatesFound": 1,
-    "publishedCount": 118,
+    "sweepCompletedAt": "2026-12-27T20:28:54.587Z",
+    "publishedAt": "2026-12-27T20:30:25.083Z",
+    "pagesVisited": 572,
+    "candidatesFound": 34,
+    "publishedCount": 119,
     "hackathonCount": 118,
-    "adjacentCount": 0,
-    "organizerCount": 91,
-    "sourceCount": 16,
+    "adjacentCount": 1,
+    "organizerCount": 94,
+    "sourceCount": 23,
     "seedCount": 29,
     "inputs": [
       {
         "file": "data/devpost-candidates.json",
-        "sha256": "2789f662f1cad1c6750c37ca647d1b73bdbe40a03b282a9881e2e36d1d078192",
+        "sha256": "537ef00e9f4a3aeaa8a219b59d83d8361f3671232652d91a399953f7505b2ad0",
         "bytes": 66497
       },
       {
         "file": "data/discovery-output.json",
-        "sha256": "a3c43351325dbc8c37e7f9de7cf7ff258d4a1e5d9a0446bd911eccb7a52c256f",
-        "bytes": 2683
+        "sha256": "67d3328919e96da7aa59793a4a89f94bfdc1443e6d37e4bd748ff54fac6df3d8",
+        "bytes": 205571
       },
       {
         "file": "data/dorahacks-candidates.json",
-        "sha256": "1013407cd7ec324d7646247aaa21411598af514287af63f18c26166d3678c891",
+        "sha256": "91f46f45a3fc61e7405e12ba669148b9d0e393a0f7db3787b24c9bf83a770946",
         "bytes": 10569
       },
       {
         "file": "data/ethglobal-candidates.json",
-        "sha256": "88eb538ff46851b4bfab30508a9bf899c435a6260de542a88757d73cf958bfd4",
+        "sha256": "a9bb883f74eb059a860a0eafaeb3b02429f3aaadaefde1f8e9a6abfbd6573e6b",
         "bytes": 827
       },
       {
         "file": "data/eventbrite-candidates.json",
-        "sha256": "07cc13f22bf10c41b7701db25cec60edb4badc3ec178a486f4680b087e19ddef",
-        "bytes": 7904
+        "sha256": "7c16a4dca4c1169433f3ec21e4f7786c3eeed2c250ff46977009cbde60c74bcb",
+        "bytes": 8534
       },
       {
         "file": "data/hackerrank-candidates.json",
-        "sha256": "51957140583e4441a535d06522d6f5cffe50e6dbb3964829744af07ed3254050",
+        "sha256": "d539d3dc69778f4b395df34c41c7da9972e1bc371eee1a144168fdbb6dc18839",
         "bytes": 2407
       },
       {
-        "file": "data/history/sweep-2026-12-26T19-25-33-377Z.json",
-        "sha256": "c569086bbd74770cc92304a2b36586412ce5197eff5661b91500067001fdbdfc",
-        "bytes": 186721
+        "file": "data/history/sweep-2026-12-27T09-52-40-094Z.json",
+        "sha256": "1027496c9ebd9d3620b0df3c86c78dfbfa1782265ebce110b269420b7e42271f",
+        "bytes": 179440
       },
       {
         "file": "data/lablab-candidates.json",
-        "sha256": "8b36eb3bfe8f0bb76474baa2b3e74dde23b537ae00fbbde892216e3364210cd3",
+        "sha256": "feb4deacc01d46bfc2c1c9d9f79acb50d776240035dbc4c752d972fd5720bbd9",
         "bytes": 657
       },
       {
         "file": "data/luma-api.json",
-        "sha256": "23a280331bb4c29446133f9bf8e96fe781cee9b39f4e266558a5cfef714e9766",
-        "bytes": 2880999
+        "sha256": "afb39540317add58989818bbc7f281c40bcbc4093ca7404bae449b34a113e825",
+        "bytes": 2877002
       },
       {
         "file": "data/meetup-candidates.json",
-        "sha256": "355fcab2a3cbb0fd06e66e85ff490f1a8d846b4c4115eb0a06addfe67025d461",
+        "sha256": "a1a4bfc896d9482fee0d545e594e3e2a5bc4c5f463dcfb17e1b83fc54b4dc334",
         "bytes": 780
       },
       {
         "file": "data/mlh-candidates.json",
-        "sha256": "35b848e08e05dea61cde5f8f2e614f3dc67cb11448980fbb56211886adf6c377",
+        "sha256": "625be63ed458b5a84473674e549844afc0cd9e972488b8ea27597b35b914281c",
         "bytes": 2106
       },
       {
         "file": "data/yc-candidates.json",
-        "sha256": "7a751d37898e78c6368bc68016a051156cb4c395fb1f66bbb7fc1ae4a5e3e100",
+        "sha256": "64d31ba358b4f493481cac3c20c714eff2223bf5e9ef66295e0ba93d7334e3b1",
         "bytes": 397
       }
     ],
@@ -119,11 +119,15 @@
         "kind": "observed",
         "inputs": [
           {
+            "file": "data/discovery-output.json",
+            "sha256": "67d3328919e96da7aa59793a4a89f94bfdc1443e6d37e4bd748ff54fac6df3d8"
+          },
+          {
             "file": "data/luma-api.json",
-            "sha256": "23a280331bb4c29446133f9bf8e96fe781cee9b39f4e266558a5cfef714e9766"
+            "sha256": "afb39540317add58989818bbc7f281c40bcbc4093ca7404bae449b34a113e825"
           }
         ],
-        "contentSha256": "860902f3ae7ea5694112218d795a007e71fc6931f871461810e8f4df135537b5"
+        "contentSha256": "ebadeb146ab5960ae9cd631b39d0d8c92b1687492c3debd64dc8a0e675a88400"
       },
       "platform": "luma",
       "category": "hackathon",
@@ -159,7 +163,7 @@
         "freshness": 70
       },
       "discoveredVia": "https://cerebralvalley.ai/events?locations=BAY_AREA&type=HACKATHON",
-      "checkedAt": "2026-12-27T19:20:43.909Z",
+      "checkedAt": "2026-12-27T20:21:19.377Z",
       "missedSweeps": 0
     },
     {
@@ -169,11 +173,15 @@
         "kind": "observed",
         "inputs": [
           {
+            "file": "data/discovery-output.json",
+            "sha256": "67d3328919e96da7aa59793a4a89f94bfdc1443e6d37e4bd748ff54fac6df3d8"
+          },
+          {
             "file": "data/luma-api.json",
-            "sha256": "23a280331bb4c29446133f9bf8e96fe781cee9b39f4e266558a5cfef714e9766"
+            "sha256": "afb39540317add58989818bbc7f281c40bcbc4093ca7404bae449b34a113e825"
           }
         ],
-        "contentSha256": "adc4a67888e58f0bbf78c5706031019919d43b504cb1d3fc7e9ea606ea79e9b9"
+        "contentSha256": "6d7a3c4285111751a2aed2db6824c30207415308134904d2cce8676d99f79f25"
       },
       "platform": "luma",
       "category": "hackathon",
@@ -207,22 +215,26 @@
         "accessibility": 100,
         "freshness": 84
       },
-      "discoveredVia": "https://api.lu.ma/calendar/get-items",
-      "checkedAt": "2026-12-27T19:20:42.967Z",
+      "discoveredVia": "https://luma.com/devnovate",
+      "checkedAt": "2026-12-27T20:21:15.684Z",
       "missedSweeps": 0
     },
     {
-      "id": "agenticaihackathon",
-      "url": "https://luma.com/agenticaihackathon",
+      "id": "flkqiur5",
+      "url": "https://luma.com/flkqiur5",
       "provenance": {
         "kind": "observed",
         "inputs": [
           {
+            "file": "data/discovery-output.json",
+            "sha256": "67d3328919e96da7aa59793a4a89f94bfdc1443e6d37e4bd748ff54fac6df3d8"
+          },
+          {
             "file": "data/luma-api.json",
-            "sha256": "23a280331bb4c29446133f9bf8e96fe781cee9b39f4e266558a5cfef714e9766"
+            "sha256": "afb39540317add58989818bbc7f281c40bcbc4093ca7404bae449b34a113e825"
           }
         ],
-        "contentSha256": "ad5c5c7357165dd44ee486631282ede673bc0d16909524f4b8a02892c3483096"
+        "contentSha256": "fa878a302cb7c9bc2015390aa01cb3d91d995b885125a96efc627b943a287149"
       },
       "platform": "luma",
       "category": "hackathon",
@@ -246,7 +258,7 @@
         "AI",
         "Agents"
       ],
-      "going": 55,
+      "going": 2,
       "why": "2-day build with judging, demos, team formation, a submission deadline; prizes listed.",
       "score": 91,
       "confidence": 94,
@@ -257,7 +269,7 @@
         "freshness": 70
       },
       "discoveredVia": "https://luma.com/tatianasf",
-      "checkedAt": "2026-12-27T19:20:44.178Z",
+      "checkedAt": "2026-12-27T20:23:00.342Z",
       "missedSweeps": 0
     },
     {
@@ -268,7 +280,7 @@
         "inputs": [
           {
             "file": "data/devpost-candidates.json",
-            "sha256": "2789f662f1cad1c6750c37ca647d1b73bdbe40a03b282a9881e2e36d1d078192"
+            "sha256": "537ef00e9f4a3aeaa8a219b59d83d8361f3671232652d91a399953f7505b2ad0"
           }
         ],
         "contentSha256": "de640752dd6a161d6f6cbe6a04d62dacdc876b78210d3ad9831d5a104b42aad0"
@@ -303,7 +315,7 @@
         "freshness": 96
       },
       "discoveredVia": "https://devpost.com/api/hackathons",
-      "checkedAt": "2026-12-27T19:21:39.472Z",
+      "checkedAt": "2026-12-27T20:29:39.390Z",
       "missedSweeps": 0
     },
     {
@@ -314,10 +326,10 @@
         "inputs": [
           {
             "file": "data/devpost-candidates.json",
-            "sha256": "2789f662f1cad1c6750c37ca647d1b73bdbe40a03b282a9881e2e36d1d078192"
+            "sha256": "537ef00e9f4a3aeaa8a219b59d83d8361f3671232652d91a399953f7505b2ad0"
           }
         ],
-        "contentSha256": "b194026c8b8eede4c239fa1edc459f43f745c07d8cdf59ba99f31a73df12d6fe"
+        "contentSha256": "cc9e47bfbcf636b3e589d3e040f5d0c62ca0dd0e7d64ab09b06252358ae8cc8b"
       },
       "platform": "external",
       "category": "hackathon",
@@ -338,7 +350,7 @@
       "status": "Open",
       "prize": "$15,000 prizes",
       "tags": [],
-      "going": 1562,
+      "going": 1567,
       "why": "31-day build with a submission deadline; $15,000 prizes.",
       "score": 90,
       "confidence": 94,
@@ -349,7 +361,7 @@
         "freshness": 96
       },
       "discoveredVia": "https://devpost.com/api/hackathons",
-      "checkedAt": "2026-12-27T19:21:35.873Z",
+      "checkedAt": "2026-12-27T20:29:35.795Z",
       "missedSweeps": 0
     },
     {
@@ -360,10 +372,10 @@
         "inputs": [
           {
             "file": "data/devpost-candidates.json",
-            "sha256": "2789f662f1cad1c6750c37ca647d1b73bdbe40a03b282a9881e2e36d1d078192"
+            "sha256": "537ef00e9f4a3aeaa8a219b59d83d8361f3671232652d91a399953f7505b2ad0"
           }
         ],
-        "contentSha256": "fb9c1e03f906e5c679af5b6065e3e758b15cb10b20c6aab1a2d2c38619502e69"
+        "contentSha256": "eccc8ec209f7dfb1b424095f427d51ac60816d3979b82fc57abde57635360c6a"
       },
       "platform": "external",
       "category": "hackathon",
@@ -384,7 +396,7 @@
       "status": "Open",
       "prize": "$50 prizes",
       "tags": [],
-      "going": 160,
+      "going": 161,
       "why": "15-day build with a submission deadline; $50 prizes.",
       "score": 90,
       "confidence": 94,
@@ -395,7 +407,7 @@
         "freshness": 96
       },
       "discoveredVia": "https://devpost.com/api/hackathons",
-      "checkedAt": "2026-12-27T19:21:31.072Z",
+      "checkedAt": "2026-12-27T20:29:30.991Z",
       "missedSweeps": 0
     },
     {
@@ -406,10 +418,10 @@
         "inputs": [
           {
             "file": "data/dorahacks-candidates.json",
-            "sha256": "1013407cd7ec324d7646247aaa21411598af514287af63f18c26166d3678c891"
+            "sha256": "91f46f45a3fc61e7405e12ba669148b9d0e393a0f7db3787b24c9bf83a770946"
           }
         ],
-        "contentSha256": "38d1196b6078c968f741af12bdb84eb3e75e9c4204f92ae8f94aa32dba191bd3"
+        "contentSha256": "87b4266989951d0703737cbc8a17307ef0858f0dbc8b4de3900b7d77165b8b87"
       },
       "platform": "external",
       "category": "hackathon",
@@ -432,7 +444,7 @@
       "tags": [
         "Agents"
       ],
-      "going": 451,
+      "going": 453,
       "why": "31-day build; $2,750 prizes.",
       "score": 90,
       "confidence": 94,
@@ -443,7 +455,7 @@
         "freshness": 96
       },
       "discoveredVia": "https://dorahacks.io/hackathon",
-      "checkedAt": "2026-12-27T19:22:06.854Z",
+      "checkedAt": "2026-12-27T20:30:05.854Z",
       "missedSweeps": 0
     },
     {
@@ -453,16 +465,20 @@
         "kind": "observed",
         "inputs": [
           {
+            "file": "data/discovery-output.json",
+            "sha256": "67d3328919e96da7aa59793a4a89f94bfdc1443e6d37e4bd748ff54fac6df3d8"
+          },
+          {
             "file": "data/luma-api.json",
-            "sha256": "23a280331bb4c29446133f9bf8e96fe781cee9b39f4e266558a5cfef714e9766"
+            "sha256": "afb39540317add58989818bbc7f281c40bcbc4093ca7404bae449b34a113e825"
           }
         ],
-        "contentSha256": "a94c738bddf0af4c99dcf23cb168c324a537e13b6b796126e837d0b411d610be"
+        "contentSha256": "60f523498be0aabf361e27746f100a42b6d43a2a0d0694abaa74e91d3e7d3790"
       },
       "platform": "luma",
       "category": "hackathon",
       "adjacentReason": null,
-      "title": "Agents & APIs Hackathon - Postman x Anthropic",
+      "title": "Agents & APIs Hackathon SF - Postman x Claude",
       "organizer": "Postman Developer Events",
       "venue": null,
       "city": "San Francisco",
@@ -479,7 +495,8 @@
       "prize": "$20,000+ cash",
       "tags": [
         "AI",
-        "Agents"
+        "Agents",
+        "Token economy"
       ],
       "going": 527,
       "why": "10-hour build with judging, demos, team formation; $20,000+ cash.",
@@ -491,56 +508,8 @@
         "accessibility": 100,
         "freshness": 55
       },
-      "discoveredVia": "https://api.lu.ma/calendar/get-items",
-      "checkedAt": "2026-12-02T12:48:43.109Z",
-      "missedSweeps": 0
-    },
-    {
-      "id": "6dpnq6rm",
-      "url": "https://luma.com/6dpnq6rm",
-      "provenance": {
-        "kind": "observed",
-        "inputs": [
-          {
-            "file": "data/luma-api.json",
-            "sha256": "23a280331bb4c29446133f9bf8e96fe781cee9b39f4e266558a5cfef714e9766"
-          }
-        ],
-        "contentSha256": "19dfe6171597208c630e05bc6edf80be5b651210f2406858d952d8fbacf4f1c3"
-      },
-      "platform": "luma",
-      "category": "hackathon",
-      "adjacentReason": null,
-      "title": "HACK THE MEMORY - Hiring Hackathon",
-      "organizer": "RocketRide",
-      "venue": null,
-      "city": null,
-      "area": "Online",
-      "region": "online",
-      "regionLabel": "Online",
-      "start": "2027-01-08T12:00:00-08:00",
-      "end": "2027-01-08T21:30:00-08:00",
-      "timezone": "America/Los_Angeles",
-      "dateLabel": "JAN 08",
-      "dateDetail": "Fri · 12pm–9:30pm",
-      "timeUnverified": false,
-      "status": "Open",
-      "prize": "Prizes listed",
-      "tags": [
-        "Agents"
-      ],
-      "going": 39,
-      "why": "10-hour build with demos, team formation; prizes listed.",
-      "score": 88,
-      "confidence": 94,
-      "scores": {
-        "confidence": 94,
-        "builderValue": 79,
-        "accessibility": 92,
-        "freshness": 84
-      },
-      "discoveredVia": "https://luma.com/6dpnq6rm",
-      "checkedAt": "2026-12-27T19:20:44.414Z",
+      "discoveredVia": "https://cerebralvalley.ai/events?locations=BAY_AREA&type=HACKATHON",
+      "checkedAt": "2026-12-27T20:21:18.403Z",
       "missedSweeps": 0
     },
     {
@@ -551,7 +520,7 @@
         "inputs": [
           {
             "file": "data/luma-api.json",
-            "sha256": "23a280331bb4c29446133f9bf8e96fe781cee9b39f4e266558a5cfef714e9766"
+            "sha256": "afb39540317add58989818bbc7f281c40bcbc4093ca7404bae449b34a113e825"
           }
         ],
         "contentSha256": "a9a20a40868b8e2557dc147475f0bedcf7de60934fc61f06dac9ecfd0e0e6806"
@@ -588,7 +557,7 @@
         "freshness": 55
       },
       "discoveredVia": "https://luma.com/discover/sf/tech",
-      "checkedAt": "2026-12-27T19:20:44.678Z",
+      "checkedAt": "2026-12-27T20:19:56.142Z",
       "missedSweeps": 0
     },
     {
@@ -598,17 +567,21 @@
         "kind": "observed",
         "inputs": [
           {
+            "file": "data/discovery-output.json",
+            "sha256": "67d3328919e96da7aa59793a4a89f94bfdc1443e6d37e4bd748ff54fac6df3d8"
+          },
+          {
             "file": "data/luma-api.json",
-            "sha256": "23a280331bb4c29446133f9bf8e96fe781cee9b39f4e266558a5cfef714e9766"
+            "sha256": "afb39540317add58989818bbc7f281c40bcbc4093ca7404bae449b34a113e825"
           }
         ],
-        "contentSha256": "fc1fcd1c7a885a29a3c25a7f7030568134368df4b64634eef0293f9160b38ea9"
+        "contentSha256": "84480efb539e7055ad965a7244d32868998a17486d3606ba4a809634a8c6d6ca"
       },
       "platform": "luma",
       "category": "hackathon",
       "adjacentReason": null,
       "title": "GrandHacks Overnight Hackathon",
-      "organizer": "Personal",
+      "organizer": "Varun Chilukuri",
       "venue": null,
       "city": "San Francisco",
       "area": "SF",
@@ -635,8 +608,8 @@
         "accessibility": 100,
         "freshness": 40
       },
-      "discoveredVia": "https://api.lu.ma/calendar/get-items",
-      "checkedAt": "2026-12-27T19:20:40.939Z",
+      "discoveredVia": "https://luma.com/hackathon_collections",
+      "checkedAt": "2026-12-27T20:22:33.608Z",
       "missedSweeps": 0
     },
     {
@@ -646,15 +619,19 @@
         "kind": "observed",
         "inputs": [
           {
+            "file": "data/discovery-output.json",
+            "sha256": "67d3328919e96da7aa59793a4a89f94bfdc1443e6d37e4bd748ff54fac6df3d8"
+          },
+          {
             "file": "data/eventbrite-candidates.json",
-            "sha256": "07cc13f22bf10c41b7701db25cec60edb4badc3ec178a486f4680b087e19ddef"
+            "sha256": "7c16a4dca4c1169433f3ec21e4f7786c3eeed2c250ff46977009cbde60c74bcb"
           },
           {
             "file": "data/luma-api.json",
-            "sha256": "23a280331bb4c29446133f9bf8e96fe781cee9b39f4e266558a5cfef714e9766"
+            "sha256": "afb39540317add58989818bbc7f281c40bcbc4093ca7404bae449b34a113e825"
           }
         ],
-        "contentSha256": "e4035e1b3d84f7ef389f587af3d634e3b08c2c98f1221251ae475d49a6a7e76d"
+        "contentSha256": "f9b766b2b1625d09481a5f1a1e8205ed14e70adc6cdc225b4a6242c36e18de54"
       },
       "platform": "luma",
       "category": "hackathon",
@@ -688,7 +665,59 @@
         "freshness": 55
       },
       "discoveredVia": "https://cerebralvalley.ai/events?locations=BAY_AREA&type=HACKATHON",
-      "checkedAt": "2026-12-27T19:20:44.920Z",
+      "checkedAt": "2026-12-27T20:21:17.145Z",
+      "missedSweeps": 0
+    },
+    {
+      "id": "b8615otm",
+      "url": "https://luma.com/b8615otm",
+      "provenance": {
+        "kind": "observed",
+        "inputs": [
+          {
+            "file": "data/discovery-output.json",
+            "sha256": "67d3328919e96da7aa59793a4a89f94bfdc1443e6d37e4bd748ff54fac6df3d8"
+          },
+          {
+            "file": "data/luma-api.json",
+            "sha256": "afb39540317add58989818bbc7f281c40bcbc4093ca7404bae449b34a113e825"
+          }
+        ],
+        "contentSha256": "d45c7b5f10ba987ebe5e93438a5cfadc8997d8dbe83da34b3ef0562a00b4f6e7"
+      },
+      "platform": "luma",
+      "category": "hackathon",
+      "adjacentReason": null,
+      "title": "Robotics Inference Hackathon (General Instinct x Manifest Ventures)",
+      "organizer": "Sophia Tabibian",
+      "venue": "425 2nd St",
+      "city": "San Francisco",
+      "area": "SF",
+      "region": "bay-area",
+      "regionLabel": "Bay Area",
+      "start": "2027-01-09T09:00:00-08:00",
+      "end": "2027-01-10T09:00:00-08:00",
+      "timezone": "America/Los_Angeles",
+      "dateLabel": "JAN 09",
+      "dateDetail": "Sat–Sun · 2 days",
+      "timeUnverified": false,
+      "status": "Open",
+      "prize": "Not listed",
+      "tags": [
+        "AI"
+      ],
+      "going": 65,
+      "why": "24-hour build with team formation.",
+      "score": 86,
+      "confidence": 94,
+      "scores": {
+        "confidence": 94,
+        "builderValue": 65,
+        "accessibility": 100,
+        "freshness": 84
+      },
+      "discoveredVia": "https://cerebralvalley.ai/events?locations=BAY_AREA&type=HACKATHON",
+      "checkedAt": "2026-12-27T20:21:20.905Z",
       "missedSweeps": 0
     },
     {
@@ -698,11 +727,15 @@
         "kind": "observed",
         "inputs": [
           {
+            "file": "data/discovery-output.json",
+            "sha256": "67d3328919e96da7aa59793a4a89f94bfdc1443e6d37e4bd748ff54fac6df3d8"
+          },
+          {
             "file": "data/luma-api.json",
-            "sha256": "23a280331bb4c29446133f9bf8e96fe781cee9b39f4e266558a5cfef714e9766"
+            "sha256": "afb39540317add58989818bbc7f281c40bcbc4093ca7404bae449b34a113e825"
           }
         ],
-        "contentSha256": "2a705cee7f61610eb156609c5236fb5f60639d91e4ea70167f63e0c180dfd3e8"
+        "contentSha256": "3e883cc832c702d64f0f6157568841066b7203ff11ba83b38f27d0316fedb931"
       },
       "platform": "luma",
       "category": "hackathon",
@@ -736,8 +769,8 @@
         "accessibility": 100,
         "freshness": 70
       },
-      "discoveredVia": "https://api.lu.ma/calendar/get-items",
-      "checkedAt": "2026-12-27T19:20:38.454Z",
+      "discoveredVia": "https://luma.com/hackathon_collections/map",
+      "checkedAt": "2026-12-27T20:22:35.888Z",
       "missedSweeps": 0
     },
     {
@@ -747,11 +780,15 @@
         "kind": "observed",
         "inputs": [
           {
+            "file": "data/discovery-output.json",
+            "sha256": "67d3328919e96da7aa59793a4a89f94bfdc1443e6d37e4bd748ff54fac6df3d8"
+          },
+          {
             "file": "data/luma-api.json",
-            "sha256": "23a280331bb4c29446133f9bf8e96fe781cee9b39f4e266558a5cfef714e9766"
+            "sha256": "afb39540317add58989818bbc7f281c40bcbc4093ca7404bae449b34a113e825"
           }
         ],
-        "contentSha256": "16bb012618795b40e53dede6b37b3f953d2c3d42f64b497cd4fa75d2d6472e90"
+        "contentSha256": "3803a0d95dc6f4ca39be3d1c247337f36b4e105373a497a71176a6294e2ed2ce"
       },
       "platform": "luma",
       "category": "hackathon",
@@ -771,10 +808,7 @@
       "timeUnverified": false,
       "status": "Open",
       "prize": "Not listed",
-      "tags": [
-        "AI",
-        "Token economy"
-      ],
+      "tags": [],
       "going": 0,
       "why": "10-hour build with judging, demos, team formation, a submission deadline.",
       "score": 86,
@@ -785,8 +819,8 @@
         "accessibility": 100,
         "freshness": 70
       },
-      "discoveredVia": "https://api.lu.ma/calendar/get-items",
-      "checkedAt": "2026-12-27T19:20:39.195Z",
+      "discoveredVia": "https://luma.com/physicalhack",
+      "checkedAt": "2026-12-27T20:22:35.375Z",
       "missedSweeps": 0
     },
     {
@@ -796,11 +830,15 @@
         "kind": "observed",
         "inputs": [
           {
+            "file": "data/discovery-output.json",
+            "sha256": "67d3328919e96da7aa59793a4a89f94bfdc1443e6d37e4bd748ff54fac6df3d8"
+          },
+          {
             "file": "data/luma-api.json",
-            "sha256": "23a280331bb4c29446133f9bf8e96fe781cee9b39f4e266558a5cfef714e9766"
+            "sha256": "afb39540317add58989818bbc7f281c40bcbc4093ca7404bae449b34a113e825"
           }
         ],
-        "contentSha256": "3732bbb71af65bb7bfd14ca134057fef2f39af8c18c63498b7e14009df696a41"
+        "contentSha256": "4f403f58b326d74ef38237ac5ed073af751b94f26c0e2a5b71dc2d1d4f6f524e"
       },
       "platform": "luma",
       "category": "hackathon",
@@ -823,7 +861,7 @@
       "tags": [
         "AI"
       ],
-      "going": 0,
+      "going": null,
       "why": "10-hour build with judging, demos, team formation, a submission deadline; prizes listed.",
       "score": 86,
       "confidence": 94,
@@ -833,8 +871,8 @@
         "accessibility": 82,
         "freshness": 70
       },
-      "discoveredVia": "https://api.lu.ma/calendar/get-items",
-      "checkedAt": "2026-12-27T19:20:43.466Z",
+      "discoveredVia": "https://luma.com/devnovate",
+      "checkedAt": "2026-12-27T20:21:15.892Z",
       "missedSweeps": 0
     },
     {
@@ -844,11 +882,15 @@
         "kind": "observed",
         "inputs": [
           {
+            "file": "data/discovery-output.json",
+            "sha256": "67d3328919e96da7aa59793a4a89f94bfdc1443e6d37e4bd748ff54fac6df3d8"
+          },
+          {
             "file": "data/luma-api.json",
-            "sha256": "23a280331bb4c29446133f9bf8e96fe781cee9b39f4e266558a5cfef714e9766"
+            "sha256": "afb39540317add58989818bbc7f281c40bcbc4093ca7404bae449b34a113e825"
           }
         ],
-        "contentSha256": "426a6fd1f89e928da7d15891cab21cc4b183a07bde1d56f83931b20886ca7873"
+        "contentSha256": "b0a5f515b529c6ba460ee9cd12c8faefa6345befa46acf147f7ab05fa21709f9"
       },
       "platform": "luma",
       "category": "hackathon",
@@ -882,7 +924,7 @@
         "freshness": 70
       },
       "discoveredVia": "https://cerebralvalley.ai/events?locations=BAY_AREA&type=HACKATHON",
-      "checkedAt": "2026-12-27T19:20:45.162Z",
+      "checkedAt": "2026-12-27T20:21:18.620Z",
       "missedSweeps": 0
     },
     {
@@ -893,10 +935,10 @@
         "inputs": [
           {
             "file": "data/luma-api.json",
-            "sha256": "23a280331bb4c29446133f9bf8e96fe781cee9b39f4e266558a5cfef714e9766"
+            "sha256": "afb39540317add58989818bbc7f281c40bcbc4093ca7404bae449b34a113e825"
           }
         ],
-        "contentSha256": "a7c1ac822318fb6816ee9d3e2a99b610ccb3b73f337b0e9cc608a09d25e33b09"
+        "contentSha256": "8613aac5cf7a9b2602d1a023eba1bdf28f0a7d286f087b29432cc1a3f52e29e9"
       },
       "platform": "luma",
       "category": "hackathon",
@@ -919,7 +961,7 @@
       "tags": [
         "Tech"
       ],
-      "going": 246,
+      "going": 248,
       "why": "12-hour build with judging, team formation.",
       "score": 86,
       "confidence": 94,
@@ -930,7 +972,7 @@
         "freshness": 70
       },
       "discoveredVia": "https://api.lu.ma/calendar/get-items",
-      "checkedAt": "2026-12-27T19:20:37.406Z",
+      "checkedAt": "2026-12-27T20:19:45.331Z",
       "missedSweeps": 0
     },
     {
@@ -940,11 +982,15 @@
         "kind": "observed",
         "inputs": [
           {
+            "file": "data/discovery-output.json",
+            "sha256": "67d3328919e96da7aa59793a4a89f94bfdc1443e6d37e4bd748ff54fac6df3d8"
+          },
+          {
             "file": "data/luma-api.json",
-            "sha256": "23a280331bb4c29446133f9bf8e96fe781cee9b39f4e266558a5cfef714e9766"
+            "sha256": "afb39540317add58989818bbc7f281c40bcbc4093ca7404bae449b34a113e825"
           }
         ],
-        "contentSha256": "15056b3c3d965913748a16b00d19ce5bb05054db6ffc4aa4c6306a02d8538084"
+        "contentSha256": "2b6d2c94459a00a2f7c6c0dd244a05ffc0dbf9707f14773b2f126ddac3189446"
       },
       "platform": "luma",
       "category": "hackathon",
@@ -978,55 +1024,7 @@
         "freshness": 70
       },
       "discoveredVia": "https://luma.com/rsihouse",
-      "checkedAt": "2026-12-27T19:20:45.431Z",
-      "missedSweeps": 0
-    },
-    {
-      "id": "z93jj7oa",
-      "url": "https://luma.com/z93jj7oa",
-      "provenance": {
-        "kind": "observed",
-        "inputs": [
-          {
-            "file": "data/luma-api.json",
-            "sha256": "23a280331bb4c29446133f9bf8e96fe781cee9b39f4e266558a5cfef714e9766"
-          }
-        ],
-        "contentSha256": "066beca7eab782b3eea88e9e8fcb2ebe3c303feafca9b58becb9860521e80ac3"
-      },
-      "platform": "luma",
-      "category": "hackathon",
-      "adjacentReason": null,
-      "title": "Mission Control Hackathon",
-      "organizer": "Spacefast",
-      "venue": null,
-      "city": "San Francisco",
-      "area": "SF",
-      "region": "bay-area",
-      "regionLabel": "Bay Area",
-      "start": "2027-01-09T10:00:00-08:00",
-      "end": "2027-01-09T17:00:00-08:00",
-      "timezone": "America/Los_Angeles",
-      "dateLabel": "JAN 09",
-      "dateDetail": "Sat · 10am–5pm",
-      "timeUnverified": false,
-      "status": "Open",
-      "prize": "Not listed",
-      "tags": [
-        "AI"
-      ],
-      "going": 63,
-      "why": "7-hour build.",
-      "score": 85,
-      "confidence": 94,
-      "scores": {
-        "confidence": 94,
-        "builderValue": 60,
-        "accessibility": 100,
-        "freshness": 84
-      },
-      "discoveredVia": "https://cerebralvalley.ai/events?locations=BAY_AREA&type=HACKATHON",
-      "checkedAt": "2026-12-15T22:28:34.060Z",
+      "checkedAt": "2026-12-27T20:22:55.903Z",
       "missedSweeps": 0
     },
     {
@@ -1036,11 +1034,15 @@
         "kind": "observed",
         "inputs": [
           {
+            "file": "data/discovery-output.json",
+            "sha256": "67d3328919e96da7aa59793a4a89f94bfdc1443e6d37e4bd748ff54fac6df3d8"
+          },
+          {
             "file": "data/luma-api.json",
-            "sha256": "23a280331bb4c29446133f9bf8e96fe781cee9b39f4e266558a5cfef714e9766"
+            "sha256": "afb39540317add58989818bbc7f281c40bcbc4093ca7404bae449b34a113e825"
           }
         ],
-        "contentSha256": "f443fbbd459078944913556f2ca687f125667443bd2cfaf71bd79765447baec3"
+        "contentSha256": "465041ba05069dc08b41b3689b7bb4df65911b725a4f2f1583db69c5a4bdd4fe"
       },
       "platform": "luma",
       "category": "hackathon",
@@ -1072,7 +1074,7 @@
         "freshness": 70
       },
       "discoveredVia": "https://cerebralvalley.ai/events?locations=BAY_AREA&type=HACKATHON",
-      "checkedAt": "2026-12-27T19:20:45.673Z",
+      "checkedAt": "2026-12-27T20:21:19.664Z",
       "missedSweeps": 0
     },
     {
@@ -1082,19 +1084,23 @@
         "kind": "observed",
         "inputs": [
           {
+            "file": "data/discovery-output.json",
+            "sha256": "67d3328919e96da7aa59793a4a89f94bfdc1443e6d37e4bd748ff54fac6df3d8"
+          },
+          {
             "file": "data/luma-api.json",
-            "sha256": "23a280331bb4c29446133f9bf8e96fe781cee9b39f4e266558a5cfef714e9766"
+            "sha256": "afb39540317add58989818bbc7f281c40bcbc4093ca7404bae449b34a113e825"
           }
         ],
-        "contentSha256": "d3f7154b8b608dc66a060348c3a508cd9d6cbaeb708a38d58920f5439574b65d"
+        "contentSha256": "0b1468eef1b45751dcaf20a8a17b0a33bfb89bb6d3bc423b21d3cf0883917bfe"
       },
       "platform": "luma",
       "category": "hackathon",
       "adjacentReason": null,
       "title": "HackNight - Secured Agents - Members +3",
       "organizer": "Frontier Tower SF",
-      "venue": "Frontier Tower @ Spaceship 995 Market Street",
-      "city": "San Francisco",
+      "venue": "Frontier Tower @ Spaceship 995 Market Street, San Francisco",
+      "city": "SF",
       "area": "SF",
       "region": "bay-area",
       "regionLabel": "Bay Area",
@@ -1110,7 +1116,7 @@
         "AI",
         "Agents"
       ],
-      "going": 0,
+      "going": null,
       "why": "4-hour build with judging, demos, team formation; prizes listed.",
       "score": 85,
       "confidence": 94,
@@ -1120,8 +1126,8 @@
         "accessibility": 100,
         "freshness": 55
       },
-      "discoveredVia": "https://api.lu.ma/calendar/get-items",
-      "checkedAt": "2026-12-27T19:20:42.343Z",
+      "discoveredVia": "https://luma.com/frontiertower",
+      "checkedAt": "2026-12-27T20:22:31.491Z",
       "missedSweeps": 0
     },
     {
@@ -1131,11 +1137,15 @@
         "kind": "observed",
         "inputs": [
           {
+            "file": "data/discovery-output.json",
+            "sha256": "67d3328919e96da7aa59793a4a89f94bfdc1443e6d37e4bd748ff54fac6df3d8"
+          },
+          {
             "file": "data/luma-api.json",
-            "sha256": "23a280331bb4c29446133f9bf8e96fe781cee9b39f4e266558a5cfef714e9766"
+            "sha256": "afb39540317add58989818bbc7f281c40bcbc4093ca7404bae449b34a113e825"
           }
         ],
-        "contentSha256": "e22d21204b0785b26acba00b13c963659f93c74f37d8bc8d36f2b735a6f0209a"
+        "contentSha256": "1d36f78a1247679004e8dc0287b3a59e1c385ffc67606758aab88410df22ced9"
       },
       "platform": "luma",
       "category": "hackathon",
@@ -1169,7 +1179,7 @@
         "freshness": 55
       },
       "discoveredVia": "https://cerebralvalley.ai/events?locations=BAY_AREA&type=HACKATHON",
-      "checkedAt": "2026-12-27T19:20:45.900Z",
+      "checkedAt": "2026-12-27T20:21:18.132Z",
       "missedSweeps": 0
     },
     {
@@ -1180,7 +1190,7 @@
         "inputs": [
           {
             "file": "data/luma-api.json",
-            "sha256": "23a280331bb4c29446133f9bf8e96fe781cee9b39f4e266558a5cfef714e9766"
+            "sha256": "afb39540317add58989818bbc7f281c40bcbc4093ca7404bae449b34a113e825"
           }
         ],
         "contentSha256": "dda419824182bf07c67a083ee1d8358e8bbb259ae7db424990d30403e9fd9b30"
@@ -1217,7 +1227,7 @@
         "freshness": 55
       },
       "discoveredVia": "https://luma.com/deep-tech-week",
-      "checkedAt": "2026-12-27T19:20:46.186Z",
+      "checkedAt": "2026-12-27T20:19:57.666Z",
       "missedSweeps": 0
     },
     {
@@ -1228,10 +1238,10 @@
         "inputs": [
           {
             "file": "data/dorahacks-candidates.json",
-            "sha256": "1013407cd7ec324d7646247aaa21411598af514287af63f18c26166d3678c891"
+            "sha256": "91f46f45a3fc61e7405e12ba669148b9d0e393a0f7db3787b24c9bf83a770946"
           }
         ],
-        "contentSha256": "d0b3848417eda52f0619083ab282935e2a12754682e5cd8994d286be0a97ead8"
+        "contentSha256": "8c71092f682a58ebd7840539f32e7189d19eb81789e9a3189cbd1ab771a17378"
       },
       "platform": "external",
       "category": "hackathon",
@@ -1254,7 +1264,7 @@
       "tags": [
         "Agents"
       ],
-      "going": 2248,
+      "going": 2255,
       "why": "20-day build; $10,000 prizes.",
       "score": 84,
       "confidence": 78,
@@ -1265,7 +1275,7 @@
         "freshness": 96
       },
       "discoveredVia": "https://dorahacks.io/hackathon",
-      "checkedAt": "2026-12-27T19:22:06.853Z",
+      "checkedAt": "2026-12-27T20:30:05.853Z",
       "missedSweeps": 0
     },
     {
@@ -1276,10 +1286,10 @@
         "inputs": [
           {
             "file": "data/dorahacks-candidates.json",
-            "sha256": "1013407cd7ec324d7646247aaa21411598af514287af63f18c26166d3678c891"
+            "sha256": "91f46f45a3fc61e7405e12ba669148b9d0e393a0f7db3787b24c9bf83a770946"
           }
         ],
-        "contentSha256": "b2f51ac01df89548a4031f44031f6a6d7f754bee6961e56f91cc1e4e27581ddf"
+        "contentSha256": "c1b28673c9068a3e3dd41d490b598b2c05252000cc8fb8f77453988d5edd9180"
       },
       "platform": "external",
       "category": "hackathon",
@@ -1300,7 +1310,7 @@
       "status": "Open",
       "prize": "$1,500 prizes",
       "tags": [],
-      "going": 697,
+      "going": 699,
       "why": "25-day build; $1,500 prizes.",
       "score": 84,
       "confidence": 78,
@@ -1311,7 +1321,7 @@
         "freshness": 96
       },
       "discoveredVia": "https://dorahacks.io/hackathon",
-      "checkedAt": "2026-12-27T19:22:06.854Z",
+      "checkedAt": "2026-12-27T20:30:05.854Z",
       "missedSweeps": 0
     },
     {
@@ -1322,7 +1332,7 @@
         "inputs": [
           {
             "file": "data/dorahacks-candidates.json",
-            "sha256": "1013407cd7ec324d7646247aaa21411598af514287af63f18c26166d3678c891"
+            "sha256": "91f46f45a3fc61e7405e12ba669148b9d0e393a0f7db3787b24c9bf83a770946"
           }
         ],
         "contentSha256": "6d4d753ff432bed39cd40295f73d9dd105276e2ca80fefcf9738e6b647609813"
@@ -1357,7 +1367,7 @@
         "freshness": 96
       },
       "discoveredVia": "https://dorahacks.io/hackathon",
-      "checkedAt": "2026-12-27T19:22:06.854Z",
+      "checkedAt": "2026-12-27T20:30:05.854Z",
       "missedSweeps": 0
     },
     {
@@ -1367,11 +1377,15 @@
         "kind": "observed",
         "inputs": [
           {
+            "file": "data/discovery-output.json",
+            "sha256": "67d3328919e96da7aa59793a4a89f94bfdc1443e6d37e4bd748ff54fac6df3d8"
+          },
+          {
             "file": "data/luma-api.json",
-            "sha256": "23a280331bb4c29446133f9bf8e96fe781cee9b39f4e266558a5cfef714e9766"
+            "sha256": "afb39540317add58989818bbc7f281c40bcbc4093ca7404bae449b34a113e825"
           }
         ],
-        "contentSha256": "f8fabc32d6cddbe09641007084b17120fa1efa93ea91bc291ae58cb8dce5100b"
+        "contentSha256": "3bc323b78646c9dd864a0bf1ef1ba718b45965f4ac8b3193f60a6b8aa276ff0c"
       },
       "platform": "luma",
       "category": "hackathon",
@@ -1395,7 +1409,7 @@
         "Agents",
         "Infra"
       ],
-      "going": 0,
+      "going": null,
       "why": "8-hour build with judging, demos, team formation, a submission deadline; $1000 cash.",
       "score": 84,
       "confidence": 94,
@@ -1405,8 +1419,8 @@
         "accessibility": 82,
         "freshness": 55
       },
-      "discoveredVia": "https://api.lu.ma/calendar/get-items",
-      "checkedAt": "2026-12-27T19:20:40.199Z",
+      "discoveredVia": "https://luma.com/hackathon_collections/map",
+      "checkedAt": "2026-12-27T20:22:34.611Z",
       "missedSweeps": 0
     },
     {
@@ -1416,11 +1430,15 @@
         "kind": "observed",
         "inputs": [
           {
+            "file": "data/discovery-output.json",
+            "sha256": "67d3328919e96da7aa59793a4a89f94bfdc1443e6d37e4bd748ff54fac6df3d8"
+          },
+          {
             "file": "data/luma-api.json",
-            "sha256": "23a280331bb4c29446133f9bf8e96fe781cee9b39f4e266558a5cfef714e9766"
+            "sha256": "afb39540317add58989818bbc7f281c40bcbc4093ca7404bae449b34a113e825"
           }
         ],
-        "contentSha256": "e1a459ac9e0a44d62217d6c1a36091e2c51ae2935dcbe9dc2f912c882f789c60"
+        "contentSha256": "6855426fd0dc735c141f7bc4d1b771590847d16a32f6f267f4763307acae6376"
       },
       "platform": "luma",
       "category": "hackathon",
@@ -1455,7 +1473,7 @@
         "freshness": 70
       },
       "discoveredVia": "https://cerebralvalley.ai/events?locations=BAY_AREA&type=HACKATHON",
-      "checkedAt": "2026-12-27T19:20:46.434Z",
+      "checkedAt": "2026-12-27T20:21:19.905Z",
       "missedSweeps": 0
     },
     {
@@ -1465,17 +1483,21 @@
         "kind": "observed",
         "inputs": [
           {
+            "file": "data/discovery-output.json",
+            "sha256": "67d3328919e96da7aa59793a4a89f94bfdc1443e6d37e4bd748ff54fac6df3d8"
+          },
+          {
             "file": "data/luma-api.json",
-            "sha256": "23a280331bb4c29446133f9bf8e96fe781cee9b39f4e266558a5cfef714e9766"
+            "sha256": "afb39540317add58989818bbc7f281c40bcbc4093ca7404bae449b34a113e825"
           }
         ],
-        "contentSha256": "a5d7f007fa9d06ab4e90e366d358d6142f399c288f61f7b459ae8965a33f464c"
+        "contentSha256": "50cdfada08ec7806b96277681371b37f0f4ca54fd4d9d58110a9243254414c6a"
       },
       "platform": "luma",
       "category": "hackathon",
       "adjacentReason": null,
       "title": "OffScript — Bay Area Hackathon",
-      "organizer": "Personal",
+      "organizer": "offscript",
       "venue": null,
       "city": "San Francisco",
       "area": "SF",
@@ -1492,7 +1514,7 @@
       "tags": [
         "Tech"
       ],
-      "going": 0,
+      "going": null,
       "why": "9-hour build; prizes listed.",
       "score": 83,
       "confidence": 94,
@@ -1502,8 +1524,8 @@
         "accessibility": 82,
         "freshness": 55
       },
-      "discoveredVia": "https://api.lu.ma/calendar/get-items",
-      "checkedAt": "2026-12-27T19:20:39.949Z",
+      "discoveredVia": "https://cerebralvalley.ai/events?locations=BAY_AREA&type=HACKATHON",
+      "checkedAt": "2026-12-27T20:21:17.882Z",
       "missedSweeps": 0
     },
     {
@@ -1514,7 +1536,7 @@
         "inputs": [
           {
             "file": "data/dorahacks-candidates.json",
-            "sha256": "1013407cd7ec324d7646247aaa21411598af514287af63f18c26166d3678c891"
+            "sha256": "91f46f45a3fc61e7405e12ba669148b9d0e393a0f7db3787b24c9bf83a770946"
           }
         ],
         "contentSha256": "3347fecc4aec22b452f5dc2dbc91b14fc0bd3007a4cac2614c2cf8d16fcd2c58"
@@ -1551,7 +1573,7 @@
         "freshness": 96
       },
       "discoveredVia": "https://dorahacks.io/hackathon",
-      "checkedAt": "2026-12-27T19:22:06.854Z",
+      "checkedAt": "2026-12-27T20:30:05.854Z",
       "missedSweeps": 0
     },
     {
@@ -1562,7 +1584,7 @@
         "inputs": [
           {
             "file": "data/dorahacks-candidates.json",
-            "sha256": "1013407cd7ec324d7646247aaa21411598af514287af63f18c26166d3678c891"
+            "sha256": "91f46f45a3fc61e7405e12ba669148b9d0e393a0f7db3787b24c9bf83a770946"
           }
         ],
         "contentSha256": "ae7cd10b9db40c91e0bd8cdae4b87dc9ef01e088c6857fc237fdac9aa0f532b9"
@@ -1597,7 +1619,109 @@
         "freshness": 96
       },
       "discoveredVia": "https://dorahacks.io/hackathon",
-      "checkedAt": "2026-12-27T19:22:06.854Z",
+      "checkedAt": "2026-12-27T20:30:05.854Z",
+      "missedSweeps": 0
+    },
+    {
+      "id": "HT27VIP",
+      "url": "https://luma.com/HT27VIP",
+      "provenance": {
+        "kind": "observed",
+        "inputs": [
+          {
+            "file": "data/discovery-output.json",
+            "sha256": "67d3328919e96da7aa59793a4a89f94bfdc1443e6d37e4bd748ff54fac6df3d8"
+          },
+          {
+            "file": "data/luma-api.json",
+            "sha256": "afb39540317add58989818bbc7f281c40bcbc4093ca7404bae449b34a113e825"
+          }
+        ],
+        "contentSha256": "9f205959560e7dd272cc095f59ed53df12c641e656267ae7d16814daaad7d1eb"
+      },
+      "platform": "luma",
+      "category": "hackathon",
+      "adjacentReason": null,
+      "title": "⚕️ HealthTech Week VIP Reception (@JPM) ⚕️",
+      "organizer": "⚕️SF HealthTech Week⚕️ Events",
+      "venue": "War Memorial Veterans Building",
+      "city": "San Francisco",
+      "area": "SF",
+      "region": "bay-area",
+      "regionLabel": "Bay Area",
+      "start": "2027-01-11T17:00:00-08:00",
+      "end": "2027-01-11T20:00:00-08:00",
+      "timezone": "America/Los_Angeles",
+      "dateLabel": "JAN 11",
+      "dateDetail": "Mon · 5pm–8pm",
+      "timeUnverified": false,
+      "status": "Open",
+      "prize": "Not listed",
+      "tags": [],
+      "going": null,
+      "why": "3-hour build with demos.",
+      "score": 82,
+      "confidence": 94,
+      "scores": {
+        "confidence": 94,
+        "builderValue": 55,
+        "accessibility": 100,
+        "freshness": 70
+      },
+      "discoveredVia": "https://cerebralvalley.ai/events?locations=BAY_AREA&type=HACKATHON",
+      "checkedAt": "2026-12-27T20:21:20.376Z",
+      "missedSweeps": 0
+    },
+    {
+      "id": "3xql3qae",
+      "url": "https://luma.com/3xql3qae",
+      "provenance": {
+        "kind": "observed",
+        "inputs": [
+          {
+            "file": "data/discovery-output.json",
+            "sha256": "67d3328919e96da7aa59793a4a89f94bfdc1443e6d37e4bd748ff54fac6df3d8"
+          },
+          {
+            "file": "data/luma-api.json",
+            "sha256": "afb39540317add58989818bbc7f281c40bcbc4093ca7404bae449b34a113e825"
+          }
+        ],
+        "contentSha256": "f0316bc13799842645d387fc5574a0540a6d152e6cd07f16993cf91b27c9a962"
+      },
+      "platform": "luma",
+      "category": "hackathon",
+      "adjacentReason": null,
+      "title": "Punk Software Hack Night: TBD",
+      "organizer": "Imbue Events",
+      "venue": "Civic Center",
+      "city": "San Francisco",
+      "area": "SF",
+      "region": "bay-area",
+      "regionLabel": "Bay Area",
+      "start": "2027-01-14T18:00:00-08:00",
+      "end": "2027-01-14T22:00:00-08:00",
+      "timezone": "America/Los_Angeles",
+      "dateLabel": "JAN 14",
+      "dateDetail": "Thu · 6pm–10pm",
+      "timeUnverified": false,
+      "status": "Open",
+      "prize": "Not listed",
+      "tags": [
+        "Tech"
+      ],
+      "going": 19,
+      "why": "4-hour build with demos, team formation.",
+      "score": 82,
+      "confidence": 94,
+      "scores": {
+        "confidence": 94,
+        "builderValue": 55,
+        "accessibility": 100,
+        "freshness": 70
+      },
+      "discoveredVia": "https://luma.com/imbue_ai",
+      "checkedAt": "2026-12-27T20:22:51.054Z",
       "missedSweeps": 0
     },
     {
@@ -1608,7 +1732,7 @@
         "inputs": [
           {
             "file": "data/luma-api.json",
-            "sha256": "23a280331bb4c29446133f9bf8e96fe781cee9b39f4e266558a5cfef714e9766"
+            "sha256": "afb39540317add58989818bbc7f281c40bcbc4093ca7404bae449b34a113e825"
           }
         ],
         "contentSha256": "140449cde2e6c44c5548207c858d76545596a5c8845b146f013601e156d8863a"
@@ -1645,7 +1769,7 @@
         "freshness": 40
       },
       "discoveredVia": "https://luma.com/discover/sf/tech",
-      "checkedAt": "2026-12-27T19:20:46.671Z",
+      "checkedAt": "2026-12-27T20:19:58.176Z",
       "missedSweeps": 0
     },
     {
@@ -1656,7 +1780,7 @@
         "inputs": [
           {
             "file": "data/luma-api.json",
-            "sha256": "23a280331bb4c29446133f9bf8e96fe781cee9b39f4e266558a5cfef714e9766"
+            "sha256": "afb39540317add58989818bbc7f281c40bcbc4093ca7404bae449b34a113e825"
           }
         ],
         "contentSha256": "be8ba6bd2f3b4260181aa8dbc5c2cdc1a8a7157fa70015642a07101c53277cad"
@@ -1705,10 +1829,10 @@
         "inputs": [
           {
             "file": "data/devpost-candidates.json",
-            "sha256": "2789f662f1cad1c6750c37ca647d1b73bdbe40a03b282a9881e2e36d1d078192"
+            "sha256": "537ef00e9f4a3aeaa8a219b59d83d8361f3671232652d91a399953f7505b2ad0"
           }
         ],
-        "contentSha256": "52c7c54713d44d693345710bc2a0894727256adc655f5de7df435de6029d6e66"
+        "contentSha256": "e494c1c435e1416261ec142f0c6a65ad8ccdb93fade9443b7a7d8980715d0b7c"
       },
       "platform": "external",
       "category": "hackathon",
@@ -1729,7 +1853,7 @@
       "status": "Open",
       "prize": "Not listed",
       "tags": [],
-      "going": 139,
+      "going": 140,
       "why": "31-day build with a submission deadline.",
       "score": 80,
       "confidence": 78,
@@ -1740,55 +1864,7 @@
         "freshness": 96
       },
       "discoveredVia": "https://devpost.com/api/hackathons",
-      "checkedAt": "2026-12-27T19:21:41.073Z",
-      "missedSweeps": 0
-    },
-    {
-      "id": "b8615otm",
-      "url": "https://luma.com/b8615otm",
-      "provenance": {
-        "kind": "observed",
-        "inputs": [
-          {
-            "file": "data/luma-api.json",
-            "sha256": "23a280331bb4c29446133f9bf8e96fe781cee9b39f4e266558a5cfef714e9766"
-          }
-        ],
-        "contentSha256": "4c6c45ab7e36e04f452a9aaf374a729d7da35a264eaa36cd13fba7c511f66f80"
-      },
-      "platform": "luma",
-      "category": "hackathon",
-      "adjacentReason": null,
-      "title": "Robotics Inference Hackathon (General Instinct x Manifest Ventures)",
-      "organizer": "Sophia Tabibian",
-      "venue": "425 2nd St",
-      "city": "San Francisco",
-      "area": "SF",
-      "region": "bay-area",
-      "regionLabel": "Bay Area",
-      "start": "2027-01-09T09:00:00-08:00",
-      "end": "2027-01-10T09:00:00-08:00",
-      "timezone": "America/Los_Angeles",
-      "dateLabel": "JAN 09",
-      "dateDetail": "Sat–Sun · 2 days",
-      "timeUnverified": false,
-      "status": "Open",
-      "prize": "Not listed",
-      "tags": [
-        "AI"
-      ],
-      "going": 65,
-      "why": "24-hour build with team formation.",
-      "score": 80,
-      "confidence": 78,
-      "scores": {
-        "confidence": 78,
-        "builderValue": 65,
-        "accessibility": 100,
-        "freshness": 84
-      },
-      "discoveredVia": "https://cerebralvalley.ai/events?locations=BAY_AREA&type=HACKATHON",
-      "checkedAt": "2026-12-27T19:20:47.167Z",
+      "checkedAt": "2026-12-27T20:29:41.000Z",
       "missedSweeps": 0
     },
     {
@@ -1799,10 +1875,10 @@
         "inputs": [
           {
             "file": "data/devpost-candidates.json",
-            "sha256": "2789f662f1cad1c6750c37ca647d1b73bdbe40a03b282a9881e2e36d1d078192"
+            "sha256": "537ef00e9f4a3aeaa8a219b59d83d8361f3671232652d91a399953f7505b2ad0"
           }
         ],
-        "contentSha256": "12c2706ff3f7991f8fcec5f6ec2b00f9d4038f6c426d223f0bc0fb6ac4ef2fb7"
+        "contentSha256": "01f0918ad078b89824302519babb1c1592e0d107f0fdd9c9959e8d0406ae7564"
       },
       "platform": "external",
       "category": "hackathon",
@@ -1825,7 +1901,7 @@
       "tags": [
         "Social impact"
       ],
-      "going": 58,
+      "going": 59,
       "why": "5-day build with a submission deadline; $67,391 prizes.",
       "score": 80,
       "confidence": 94,
@@ -1836,7 +1912,7 @@
         "freshness": 70
       },
       "discoveredVia": "https://devpost.com/api/hackathons",
-      "checkedAt": "2026-12-27T19:21:44.276Z",
+      "checkedAt": "2026-12-27T20:29:44.197Z",
       "missedSweeps": 0
     },
     {
@@ -1847,14 +1923,14 @@
         "inputs": [
           {
             "file": "data/devpost-candidates.json",
-            "sha256": "2789f662f1cad1c6750c37ca647d1b73bdbe40a03b282a9881e2e36d1d078192"
+            "sha256": "537ef00e9f4a3aeaa8a219b59d83d8361f3671232652d91a399953f7505b2ad0"
           },
           {
             "file": "data/eventbrite-candidates.json",
-            "sha256": "07cc13f22bf10c41b7701db25cec60edb4badc3ec178a486f4680b087e19ddef"
+            "sha256": "7c16a4dca4c1169433f3ec21e4f7786c3eeed2c250ff46977009cbde60c74bcb"
           }
         ],
-        "contentSha256": "0cd59ea679babe4724a9c38e0b8e516dba1f935fe1762f2e9fa3a1362b304f8b"
+        "contentSha256": "24a47ee3b18e8846ebaae83830622763e1fb4e2e0c4c82b2acfba89443cabda8"
       },
       "platform": "external",
       "category": "hackathon",
@@ -1875,7 +1951,7 @@
       "status": "Check page",
       "prize": "$13,000 prizes",
       "tags": [],
-      "going": 1157,
+      "going": 1162,
       "why": "18-day build with a submission deadline; $13,000 prizes.",
       "score": 80,
       "confidence": 94,
@@ -1886,7 +1962,7 @@
         "freshness": 70
       },
       "discoveredVia": "https://devpost.com/api/hackathons",
-      "checkedAt": "2026-12-27T19:21:25.874Z",
+      "checkedAt": "2026-12-27T20:29:25.802Z",
       "missedSweeps": 0
     },
     {
@@ -1897,10 +1973,10 @@
         "inputs": [
           {
             "file": "data/devpost-candidates.json",
-            "sha256": "2789f662f1cad1c6750c37ca647d1b73bdbe40a03b282a9881e2e36d1d078192"
+            "sha256": "537ef00e9f4a3aeaa8a219b59d83d8361f3671232652d91a399953f7505b2ad0"
           }
         ],
-        "contentSha256": "3e064c81b1ff0ce98c94f2afd6f0a06e7e7460b8ef24d4452629f55dd81df6af"
+        "contentSha256": "bf9df841c1522be4f517b4b361fe8ae119ffb9dd6b6f135cf04a89185c3da443"
       },
       "platform": "external",
       "category": "hackathon",
@@ -1923,7 +1999,7 @@
       "tags": [
         "Social impact"
       ],
-      "going": 217,
+      "going": 218,
       "why": "60-day build with a submission deadline; $700 prizes.",
       "score": 80,
       "confidence": 94,
@@ -1934,7 +2010,7 @@
         "freshness": 70
       },
       "discoveredVia": "https://devpost.com/api/hackathons",
-      "checkedAt": "2026-12-27T19:21:53.072Z",
+      "checkedAt": "2026-12-27T20:29:53.005Z",
       "missedSweeps": 0
     },
     {
@@ -1944,11 +2020,15 @@
         "kind": "observed",
         "inputs": [
           {
+            "file": "data/discovery-output.json",
+            "sha256": "67d3328919e96da7aa59793a4a89f94bfdc1443e6d37e4bd748ff54fac6df3d8"
+          },
+          {
             "file": "data/luma-api.json",
-            "sha256": "23a280331bb4c29446133f9bf8e96fe781cee9b39f4e266558a5cfef714e9766"
+            "sha256": "afb39540317add58989818bbc7f281c40bcbc4093ca7404bae449b34a113e825"
           }
         ],
-        "contentSha256": "c7f4afc261fa9da9555d1558d2daa41cc4d1a44201dad14db74ce9271b8db96a"
+        "contentSha256": "170a6364f6647e2dbbf727afb90b99f75022f3459980a24eaa584559cee73144"
       },
       "platform": "luma",
       "category": "hackathon",
@@ -1982,7 +2062,163 @@
         "freshness": 40
       },
       "discoveredVia": "https://cerebralvalley.ai/events?locations=BAY_AREA&type=HACKATHON",
-      "checkedAt": "2026-12-27T19:20:47.403Z",
+      "checkedAt": "2026-12-27T20:21:16.134Z",
+      "missedSweeps": 0
+    },
+    {
+      "id": "ak3uii94",
+      "url": "https://luma.com/ak3uii94",
+      "provenance": {
+        "kind": "observed",
+        "inputs": [
+          {
+            "file": "data/discovery-output.json",
+            "sha256": "67d3328919e96da7aa59793a4a89f94bfdc1443e6d37e4bd748ff54fac6df3d8"
+          },
+          {
+            "file": "data/luma-api.json",
+            "sha256": "afb39540317add58989818bbc7f281c40bcbc4093ca7404bae449b34a113e825"
+          }
+        ],
+        "contentSha256": "c15e1e9b7c7d5bba6d93a8b60cc7a2b0b6f786f104a2b390a596fb9d98405757"
+      },
+      "platform": "luma",
+      "category": "hackathon",
+      "adjacentReason": null,
+      "title": "Women & Non Binary Hack and do whatever night",
+      "organizer": "SudoRoom",
+      "venue": "sudoroom",
+      "city": "Oakland",
+      "area": "East Bay",
+      "region": "bay-area",
+      "regionLabel": "Bay Area",
+      "start": "2026-12-28T19:00:00-08:00",
+      "end": "2026-12-28T21:00:00-08:00",
+      "timezone": "America/Los_Angeles",
+      "dateLabel": "DEC 28",
+      "dateDetail": "Mon · 7pm–9pm",
+      "timeUnverified": false,
+      "status": "Open",
+      "prize": "Not listed",
+      "tags": [
+        "Tech"
+      ],
+      "going": 5,
+      "why": "2-hour build.",
+      "score": 79,
+      "confidence": 78,
+      "scores": {
+        "confidence": 78,
+        "builderValue": 55,
+        "accessibility": 95,
+        "freshness": 100
+      },
+      "discoveredVia": "https://luma.com/sudoroom",
+      "checkedAt": "2026-12-27T20:22:57.176Z",
+      "missedSweeps": 0
+    },
+    {
+      "id": "z93jj7oa",
+      "url": "https://luma.com/z93jj7oa",
+      "provenance": {
+        "kind": "observed",
+        "inputs": [
+          {
+            "file": "data/discovery-output.json",
+            "sha256": "67d3328919e96da7aa59793a4a89f94bfdc1443e6d37e4bd748ff54fac6df3d8"
+          },
+          {
+            "file": "data/luma-api.json",
+            "sha256": "afb39540317add58989818bbc7f281c40bcbc4093ca7404bae449b34a113e825"
+          }
+        ],
+        "contentSha256": "10a8e8dfcbb99ed2be68efcd9c7d5a54e7453a7588cbb1b21919ca64e1b00fc3"
+      },
+      "platform": "luma",
+      "category": "hackathon",
+      "adjacentReason": null,
+      "title": "Mission Control Hackathon",
+      "organizer": "Spacefast",
+      "venue": null,
+      "city": "San Francisco",
+      "area": "SF",
+      "region": "bay-area",
+      "regionLabel": "Bay Area",
+      "start": "2027-01-09T10:00:00-08:00",
+      "end": "2027-01-09T17:00:00-08:00",
+      "timezone": "America/Los_Angeles",
+      "dateLabel": "JAN 09",
+      "dateDetail": "Sat · 10am–5pm",
+      "timeUnverified": false,
+      "status": "Open",
+      "prize": "Not listed",
+      "tags": [
+        "AI"
+      ],
+      "going": 63,
+      "why": "7-hour build.",
+      "score": 79,
+      "confidence": 78,
+      "scores": {
+        "confidence": 78,
+        "builderValue": 60,
+        "accessibility": 100,
+        "freshness": 84
+      },
+      "discoveredVia": "https://cerebralvalley.ai/events?locations=BAY_AREA&type=HACKATHON",
+      "checkedAt": "2026-12-27T20:21:20.651Z",
+      "missedSweeps": 0
+    },
+    {
+      "id": "56g1004g",
+      "url": "https://luma.com/56g1004g",
+      "provenance": {
+        "kind": "observed",
+        "inputs": [
+          {
+            "file": "data/discovery-output.json",
+            "sha256": "67d3328919e96da7aa59793a4a89f94bfdc1443e6d37e4bd748ff54fac6df3d8"
+          },
+          {
+            "file": "data/luma-api.json",
+            "sha256": "afb39540317add58989818bbc7f281c40bcbc4093ca7404bae449b34a113e825"
+          }
+        ],
+        "contentSha256": "97712493807a97ee20c1fd2ab45c567c9d9ff8f425697ac765a2ed3244084653"
+      },
+      "platform": "luma",
+      "category": "hackathon",
+      "adjacentReason": null,
+      "title": "Hardware Hack Night & Fixit Clinic",
+      "organizer": "SudoRoom",
+      "venue": "sudoroom",
+      "city": "Oakland",
+      "area": "East Bay",
+      "region": "bay-area",
+      "regionLabel": "Bay Area",
+      "start": "2026-12-29T19:30:00-08:00",
+      "end": "2026-12-29T23:45:00-08:00",
+      "timezone": "America/Los_Angeles",
+      "dateLabel": "DEC 29",
+      "dateDetail": "Tue · 7:30pm–11:45pm",
+      "timeUnverified": false,
+      "status": "Open",
+      "prize": "Not listed",
+      "tags": [
+        "Tech"
+      ],
+      "going": 21,
+      "why": "4-hour build.",
+      "score": 78,
+      "confidence": 78,
+      "scores": {
+        "confidence": 78,
+        "builderValue": 55,
+        "accessibility": 95,
+        "freshness": 92
+      },
+      "discoveredVia": "https://luma.com/discover/sf/tech",
+      "checkedAt": "2026-12-27T20:22:50.060Z",
       "missedSweeps": 0
     },
     {
@@ -1993,7 +2229,7 @@
         "inputs": [
           {
             "file": "data/dorahacks-candidates.json",
-            "sha256": "1013407cd7ec324d7646247aaa21411598af514287af63f18c26166d3678c891"
+            "sha256": "91f46f45a3fc61e7405e12ba669148b9d0e393a0f7db3787b24c9bf83a770946"
           }
         ],
         "contentSha256": "b0816cc39843062462b5f6f98e10afb6bc4ad10bb176dea29a4a0bd31b48639d"
@@ -2028,7 +2264,7 @@
         "freshness": 70
       },
       "discoveredVia": "https://dorahacks.io/hackathon",
-      "checkedAt": "2026-12-27T19:22:06.854Z",
+      "checkedAt": "2026-12-27T20:30:05.854Z",
       "missedSweeps": 0
     },
     {
@@ -2039,7 +2275,7 @@
         "inputs": [
           {
             "file": "data/devpost-candidates.json",
-            "sha256": "2789f662f1cad1c6750c37ca647d1b73bdbe40a03b282a9881e2e36d1d078192"
+            "sha256": "537ef00e9f4a3aeaa8a219b59d83d8361f3671232652d91a399953f7505b2ad0"
           }
         ],
         "contentSha256": "2541f29549ababd161bbacc78baf4d5c4705505ba4dbafe963e5d27518068cee"
@@ -2076,7 +2312,7 @@
         "freshness": 70
       },
       "discoveredVia": "https://devpost.com/api/hackathons",
-      "checkedAt": "2026-12-27T19:21:52.277Z",
+      "checkedAt": "2026-12-27T20:29:52.197Z",
       "missedSweeps": 0
     },
     {
@@ -2087,10 +2323,10 @@
         "inputs": [
           {
             "file": "data/luma-api.json",
-            "sha256": "23a280331bb4c29446133f9bf8e96fe781cee9b39f4e266558a5cfef714e9766"
+            "sha256": "afb39540317add58989818bbc7f281c40bcbc4093ca7404bae449b34a113e825"
           }
         ],
-        "contentSha256": "6d2bdbc861ce3d7c70a1604e84fa52c740b704447cf109414e1ac248d53e4d6f"
+        "contentSha256": "4301aa549d864abc803b601285f9ebef6d77bffdf0b2ed73970d5c58410f07de"
       },
       "platform": "luma",
       "category": "hackathon",
@@ -2125,7 +2361,7 @@
         "freshness": 40
       },
       "discoveredVia": "https://api.lu.ma/calendar/get-items",
-      "checkedAt": "2026-12-27T19:20:47.662Z",
+      "checkedAt": "2026-12-27T20:19:59.154Z",
       "missedSweeps": 0
     },
     {
@@ -2136,7 +2372,7 @@
         "inputs": [
           {
             "file": "data/luma-api.json",
-            "sha256": "23a280331bb4c29446133f9bf8e96fe781cee9b39f4e266558a5cfef714e9766"
+            "sha256": "afb39540317add58989818bbc7f281c40bcbc4093ca7404bae449b34a113e825"
           }
         ],
         "contentSha256": "366348d1f124996c07d3c8badc9b33d96abf4f9aa9e9731f5c6363b3476ffb8c"
@@ -2171,55 +2407,60 @@
         "freshness": 40
       },
       "discoveredVia": "https://cerebralvalley.ai/events?locations=BAY_AREA&type=HACKATHON",
-      "checkedAt": "2026-12-27T19:20:47.904Z",
+      "checkedAt": "2026-12-27T20:19:59.417Z",
       "missedSweeps": 0
     },
     {
-      "id": "56g1004g",
-      "url": "https://luma.com/56g1004g",
+      "id": "z4nz4knm",
+      "url": "https://luma.com/z4nz4knm",
       "provenance": {
         "kind": "observed",
         "inputs": [
           {
+            "file": "data/discovery-output.json",
+            "sha256": "67d3328919e96da7aa59793a4a89f94bfdc1443e6d37e4bd748ff54fac6df3d8"
+          },
+          {
             "file": "data/luma-api.json",
-            "sha256": "23a280331bb4c29446133f9bf8e96fe781cee9b39f4e266558a5cfef714e9766"
+            "sha256": "afb39540317add58989818bbc7f281c40bcbc4093ca7404bae449b34a113e825"
           }
         ],
-        "contentSha256": "ee30613686e9642260e79f083078e51950568c940b1492e5215d51017243d715"
+        "contentSha256": "a5b17169cfc931b80f22b64ff8d96288ae3b4f122adc1e9d1c804c9d0217c7e6"
       },
       "platform": "luma",
       "category": "hackathon",
       "adjacentReason": null,
-      "title": "Hardware Hack Night & Fixit Clinic",
-      "organizer": "SudoRoom",
-      "venue": "sudoroom",
-      "city": "Oakland",
-      "area": "East Bay",
+      "title": "Agentic Startup Hackathon",
+      "organizer": "Open Source for AI",
+      "venue": null,
+      "city": "San Francisco",
+      "area": "SF",
       "region": "bay-area",
       "regionLabel": "Bay Area",
-      "start": "2027-01-05T19:30:00-08:00",
-      "end": "2027-01-05T23:45:00-08:00",
+      "start": "2027-05-21T09:30:00-07:00",
+      "end": "2027-05-21T19:00:00-07:00",
       "timezone": "America/Los_Angeles",
-      "dateLabel": "JAN 05",
-      "dateDetail": "Tue · 7:30pm–11:45pm",
+      "dateLabel": "MAY 21",
+      "dateDetail": "Fri · 9:30am–7pm",
       "timeUnverified": false,
-      "status": "Open",
+      "status": "Approval",
       "prize": "Not listed",
       "tags": [
-        "Tech"
+        "AI",
+        "Agents"
       ],
-      "going": 19,
-      "why": "4-hour build.",
-      "score": 77,
-      "confidence": 78,
+      "going": null,
+      "why": "10-hour build with judging, demos, team formation.",
+      "score": 78,
+      "confidence": 94,
       "scores": {
-        "confidence": 78,
-        "builderValue": 55,
-        "accessibility": 95,
-        "freshness": 84
+        "confidence": 94,
+        "builderValue": 73,
+        "accessibility": 82,
+        "freshness": 40
       },
-      "discoveredVia": "https://luma.com/discover/sf/tech",
-      "checkedAt": "2026-12-27T19:20:48.181Z",
+      "discoveredVia": "https://cerebralvalley.ai/events?locations=BAY_AREA&type=HACKATHON",
+      "checkedAt": "2026-12-27T20:21:16.383Z",
       "missedSweeps": 0
     },
     {
@@ -2229,17 +2470,21 @@
         "kind": "observed",
         "inputs": [
           {
+            "file": "data/discovery-output.json",
+            "sha256": "67d3328919e96da7aa59793a4a89f94bfdc1443e6d37e4bd748ff54fac6df3d8"
+          },
+          {
             "file": "data/luma-api.json",
-            "sha256": "23a280331bb4c29446133f9bf8e96fe781cee9b39f4e266558a5cfef714e9766"
+            "sha256": "afb39540317add58989818bbc7f281c40bcbc4093ca7404bae449b34a113e825"
           }
         ],
-        "contentSha256": "af8af6f7d20aedce91187da65a77d4e59689c1292cf67204cf0b6af5d36cfb6e"
+        "contentSha256": "8bf077a0090b80b94d87ba852f3250f3c5ac608b6342d6035219f7ee514c1668"
       },
       "platform": "luma",
       "category": "hackathon",
       "adjacentReason": null,
       "title": "Beacon Hacks",
-      "organizer": "Personal",
+      "organizer": "Aadit Mehta",
       "venue": "IOOF",
       "city": "Cupertino",
       "area": "South Bay",
@@ -2266,8 +2511,8 @@
         "accessibility": 45,
         "freshness": 55
       },
-      "discoveredVia": "https://api.lu.ma/calendar/get-items",
-      "checkedAt": "2026-12-27T19:20:39.697Z",
+      "discoveredVia": "https://luma.com/hackathon_collections/map",
+      "checkedAt": "2026-12-27T20:22:34.866Z",
       "missedSweeps": 0
     },
     {
@@ -2278,7 +2523,7 @@
         "inputs": [
           {
             "file": "data/luma-api.json",
-            "sha256": "23a280331bb4c29446133f9bf8e96fe781cee9b39f4e266558a5cfef714e9766"
+            "sha256": "afb39540317add58989818bbc7f281c40bcbc4093ca7404bae449b34a113e825"
           }
         ],
         "contentSha256": "e6f845376ddef079f3ebe56df3c5df28a1de648efb12f4d65df7c454192f8509"
@@ -2316,7 +2561,7 @@
         "freshness": 40
       },
       "discoveredVia": "https://luma.com/discover/sf/ai",
-      "checkedAt": "2026-12-27T19:20:48.414Z",
+      "checkedAt": "2026-12-27T20:19:59.902Z",
       "missedSweeps": 0
     },
     {
@@ -2327,7 +2572,7 @@
         "inputs": [
           {
             "file": "data/devpost-candidates.json",
-            "sha256": "2789f662f1cad1c6750c37ca647d1b73bdbe40a03b282a9881e2e36d1d078192"
+            "sha256": "537ef00e9f4a3aeaa8a219b59d83d8361f3671232652d91a399953f7505b2ad0"
           }
         ],
         "contentSha256": "49e26fe3e19b210bf32c95740fe4cc19395bdd14648b4b761d60044853ef499f"
@@ -2362,7 +2607,59 @@
         "freshness": 40
       },
       "discoveredVia": "https://devpost.com/api/hackathons",
-      "checkedAt": "2026-12-27T19:21:54.288Z",
+      "checkedAt": "2026-12-27T20:29:54.212Z",
+      "missedSweeps": 0
+    },
+    {
+      "id": "0n0tyziv",
+      "url": "https://luma.com/0n0tyziv",
+      "provenance": {
+        "kind": "observed",
+        "inputs": [
+          {
+            "file": "data/discovery-output.json",
+            "sha256": "67d3328919e96da7aa59793a4a89f94bfdc1443e6d37e4bd748ff54fac6df3d8"
+          },
+          {
+            "file": "data/luma-api.json",
+            "sha256": "afb39540317add58989818bbc7f281c40bcbc4093ca7404bae449b34a113e825"
+          }
+        ],
+        "contentSha256": "56a831c133cd4599df15a547d99b2c8bc1a9384da933a819b1006342584ac319"
+      },
+      "platform": "luma",
+      "category": "hackathon",
+      "adjacentReason": null,
+      "title": "Almaden Hacks",
+      "organizer": "Rishith Chennupati",
+      "venue": "Almaden",
+      "city": "San Jose",
+      "area": "South Bay",
+      "region": "bay-area",
+      "regionLabel": "Bay Area",
+      "start": "2027-06-05T08:10:00-07:00",
+      "end": "2027-06-05T09:50:00-07:00",
+      "timezone": "America/Los_Angeles",
+      "dateLabel": "JUN 05",
+      "dateDetail": "Sat · 8:10am–9:50am",
+      "timeUnverified": false,
+      "status": "Open",
+      "prize": "Not listed",
+      "tags": [
+        "Tech"
+      ],
+      "going": 25,
+      "why": "2-hour build with demos, team formation.",
+      "score": 76,
+      "confidence": 94,
+      "scores": {
+        "confidence": 94,
+        "builderValue": 55,
+        "accessibility": 92,
+        "freshness": 40
+      },
+      "discoveredVia": "https://luma.com/hackathon_collections",
+      "checkedAt": "2026-12-27T20:22:33.848Z",
       "missedSweeps": 0
     },
     {
@@ -2373,7 +2670,7 @@
         "inputs": [
           {
             "file": "data/devpost-candidates.json",
-            "sha256": "2789f662f1cad1c6750c37ca647d1b73bdbe40a03b282a9881e2e36d1d078192"
+            "sha256": "537ef00e9f4a3aeaa8a219b59d83d8361f3671232652d91a399953f7505b2ad0"
           }
         ],
         "contentSha256": "04de3f307ca029d2857b8290a6d6a3947334db2a6c40b2a87097d16852836798"
@@ -2408,7 +2705,7 @@
         "freshness": 40
       },
       "discoveredVia": "https://devpost.com/api/hackathons",
-      "checkedAt": "2026-12-27T19:21:17.873Z",
+      "checkedAt": "2026-12-27T20:29:17.791Z",
       "missedSweeps": 0
     },
     {
@@ -2419,7 +2716,7 @@
         "inputs": [
           {
             "file": "data/devpost-candidates.json",
-            "sha256": "2789f662f1cad1c6750c37ca647d1b73bdbe40a03b282a9881e2e36d1d078192"
+            "sha256": "537ef00e9f4a3aeaa8a219b59d83d8361f3671232652d91a399953f7505b2ad0"
           }
         ],
         "contentSha256": "15e2e166cec5c1be9ec40c1dcd44f5f7c8a854422da72ba890674aaf58dd51d5"
@@ -2454,7 +2751,7 @@
         "freshness": 40
       },
       "discoveredVia": "https://devpost.com/api/hackathons",
-      "checkedAt": "2026-12-27T19:21:45.890Z",
+      "checkedAt": "2026-12-27T20:29:45.547Z",
       "missedSweeps": 0
     },
     {
@@ -2464,11 +2761,15 @@
         "kind": "observed",
         "inputs": [
           {
+            "file": "data/discovery-output.json",
+            "sha256": "67d3328919e96da7aa59793a4a89f94bfdc1443e6d37e4bd748ff54fac6df3d8"
+          },
+          {
             "file": "data/luma-api.json",
-            "sha256": "23a280331bb4c29446133f9bf8e96fe781cee9b39f4e266558a5cfef714e9766"
+            "sha256": "afb39540317add58989818bbc7f281c40bcbc4093ca7404bae449b34a113e825"
           }
         ],
-        "contentSha256": "398b8524d8b08bb11d9b0cccefb1e30fb3553ed688bf307037dd7d9649ffb421"
+        "contentSha256": "27f8d945b0914016713531c0b0da9644e2ae2aa345eda1c4fc662b0b9f940537"
       },
       "platform": "luma",
       "category": "hackathon",
@@ -2501,8 +2802,8 @@
         "accessibility": 100,
         "freshness": 70
       },
-      "discoveredVia": "https://api.lu.ma/discover/get-paginated-events",
-      "checkedAt": "2026-12-27T19:20:48.663Z",
+      "discoveredVia": "https://luma.com/opencircuitsf",
+      "checkedAt": "2026-12-27T20:22:53.460Z",
       "missedSweeps": 0
     },
     {
@@ -2513,7 +2814,7 @@
         "inputs": [
           {
             "file": "data/devpost-candidates.json",
-            "sha256": "2789f662f1cad1c6750c37ca647d1b73bdbe40a03b282a9881e2e36d1d078192"
+            "sha256": "537ef00e9f4a3aeaa8a219b59d83d8361f3671232652d91a399953f7505b2ad0"
           }
         ],
         "contentSha256": "c82df53ff1a713821d43639809ae4b80ff233760bc5a226213ef683cf41b088e"
@@ -2548,7 +2849,7 @@
         "freshness": 40
       },
       "discoveredVia": "https://devpost.com/api/hackathons",
-      "checkedAt": "2026-12-27T19:21:20.679Z",
+      "checkedAt": "2026-12-27T20:29:20.588Z",
       "missedSweeps": 0
     },
     {
@@ -2559,10 +2860,10 @@
         "inputs": [
           {
             "file": "data/devpost-candidates.json",
-            "sha256": "2789f662f1cad1c6750c37ca647d1b73bdbe40a03b282a9881e2e36d1d078192"
+            "sha256": "537ef00e9f4a3aeaa8a219b59d83d8361f3671232652d91a399953f7505b2ad0"
           }
         ],
-        "contentSha256": "ee132692636bfd967f6f7ec8b63e3ace5a86dc60e53f2b0522b3314bf4d60fa4"
+        "contentSha256": "534de106b47bde2077dc402221a301b207e0971aa2841d4eead88dc8738e6fa8"
       },
       "platform": "external",
       "category": "hackathon",
@@ -2583,7 +2884,7 @@
       "status": "Open",
       "prize": "$500 prizes",
       "tags": [],
-      "going": 895,
+      "going": 898,
       "why": "22-day build with a submission deadline; $500 prizes.",
       "score": 74,
       "confidence": 52,
@@ -2594,7 +2895,7 @@
         "freshness": 96
       },
       "discoveredVia": "https://devpost.com/api/hackathons",
-      "checkedAt": "2026-12-27T19:21:31.474Z",
+      "checkedAt": "2026-12-27T20:29:31.427Z",
       "missedSweeps": 0
     },
     {
@@ -2605,7 +2906,7 @@
         "inputs": [
           {
             "file": "data/devpost-candidates.json",
-            "sha256": "2789f662f1cad1c6750c37ca647d1b73bdbe40a03b282a9881e2e36d1d078192"
+            "sha256": "537ef00e9f4a3aeaa8a219b59d83d8361f3671232652d91a399953f7505b2ad0"
           }
         ],
         "contentSha256": "61a5e3a264567486ce286cd634ad62cb94968ed9ee8d6f1dd43cb8d5cf621145"
@@ -2640,7 +2941,7 @@
         "freshness": 96
       },
       "discoveredVia": "https://devpost.com/api/hackathons",
-      "checkedAt": "2026-12-27T19:21:32.275Z",
+      "checkedAt": "2026-12-27T20:29:31.864Z",
       "missedSweeps": 0
     },
     {
@@ -2651,10 +2952,10 @@
         "inputs": [
           {
             "file": "data/devpost-candidates.json",
-            "sha256": "2789f662f1cad1c6750c37ca647d1b73bdbe40a03b282a9881e2e36d1d078192"
+            "sha256": "537ef00e9f4a3aeaa8a219b59d83d8361f3671232652d91a399953f7505b2ad0"
           }
         ],
-        "contentSha256": "73f66ac208b0b492beffc97981132624af3b4c2d0c17ede2be8d34fed82401e6"
+        "contentSha256": "8ba0d3dca9247c00bc16dc5ac975dc1b1bd10d8b4013d056db5c5084d419e732"
       },
       "platform": "external",
       "category": "hackathon",
@@ -2675,7 +2976,7 @@
       "status": "Open",
       "prize": "$335 prizes",
       "tags": [],
-      "going": 180,
+      "going": 182,
       "why": "11-day build with a submission deadline; $335 prizes.",
       "score": 74,
       "confidence": 52,
@@ -2686,53 +2987,7 @@
         "freshness": 96
       },
       "discoveredVia": "https://devpost.com/api/hackathons",
-      "checkedAt": "2026-12-27T19:21:35.073Z",
-      "missedSweeps": 0
-    },
-    {
-      "id": "HTW27",
-      "url": "https://luma.com/HTW27",
-      "provenance": {
-        "kind": "observed",
-        "inputs": [
-          {
-            "file": "data/luma-api.json",
-            "sha256": "23a280331bb4c29446133f9bf8e96fe781cee9b39f4e266558a5cfef714e9766"
-          }
-        ],
-        "contentSha256": "e35c2382e90d636614505a38c61f240ba539e619adfc10d3efbf2ba3411b0603"
-      },
-      "platform": "luma",
-      "category": "hackathon",
-      "adjacentReason": null,
-      "title": "⚕️ HealthTech Week 2027 Passport & Expo Hall Access (1/13-15)⚕️@ JPM",
-      "organizer": "⚕️SF HealthTech Week⚕️ Events",
-      "venue": null,
-      "city": "San Francisco",
-      "area": "SF",
-      "region": "bay-area",
-      "regionLabel": "Bay Area",
-      "start": "2027-01-09T08:00:00-08:00",
-      "end": "2027-01-15T21:00:00-08:00",
-      "timezone": "America/Los_Angeles",
-      "dateLabel": "JAN 09",
-      "dateDetail": "Sat–Fri · 7 days",
-      "timeUnverified": false,
-      "status": "Open",
-      "prize": "Not listed",
-      "tags": [],
-      "going": 847,
-      "why": "7-day build with demos.",
-      "score": 74,
-      "confidence": 62,
-      "scores": {
-        "confidence": 62,
-        "builderValue": 65,
-        "accessibility": 100,
-        "freshness": 84
-      },
-      "discoveredVia": "https://cerebralvalley.ai/events?locations=BAY_AREA&type=HACKATHON",
-      "checkedAt": "2026-12-27T19:20:48.929Z",
+      "checkedAt": "2026-12-27T20:29:34.993Z",
       "missedSweeps": 0
     },
     {
@@ -2743,7 +2998,7 @@
         "inputs": [
           {
             "file": "data/luma-api.json",
-            "sha256": "23a280331bb4c29446133f9bf8e96fe781cee9b39f4e266558a5cfef714e9766"
+            "sha256": "afb39540317add58989818bbc7f281c40bcbc4093ca7404bae449b34a113e825"
           }
         ],
         "contentSha256": "2bf20d6d68f0cd8c1cb50441e09d60a2ae15059dfa30651100fb01c31dec6aaa"
@@ -2780,7 +3035,7 @@
         "freshness": 70
       },
       "discoveredVia": "https://luma.com/sudoroom",
-      "checkedAt": "2026-12-27T19:20:49.162Z",
+      "checkedAt": "2026-12-27T20:20:00.766Z",
       "missedSweeps": 0
     },
     {
@@ -2791,7 +3046,7 @@
         "inputs": [
           {
             "file": "data/luma-api.json",
-            "sha256": "23a280331bb4c29446133f9bf8e96fe781cee9b39f4e266558a5cfef714e9766"
+            "sha256": "afb39540317add58989818bbc7f281c40bcbc4093ca7404bae449b34a113e825"
           }
         ],
         "contentSha256": "6e3c3fccfa829e9d0cd9396cb079c4a7be5f0f686abc3e0c2c2635eb584b301e"
@@ -2828,7 +3083,7 @@
         "freshness": 70
       },
       "discoveredVia": "https://luma.com/sudoroom",
-      "checkedAt": "2026-12-27T19:20:49.418Z",
+      "checkedAt": "2026-12-27T20:20:00.931Z",
       "missedSweeps": 0
     },
     {
@@ -2839,7 +3094,7 @@
         "inputs": [
           {
             "file": "data/luma-api.json",
-            "sha256": "23a280331bb4c29446133f9bf8e96fe781cee9b39f4e266558a5cfef714e9766"
+            "sha256": "afb39540317add58989818bbc7f281c40bcbc4093ca7404bae449b34a113e825"
           }
         ],
         "contentSha256": "69d2904095dd0d046cacb8dc0aa931ae2261754642a638e18194b578e82f64c6"
@@ -2876,7 +3131,7 @@
         "freshness": 70
       },
       "discoveredVia": "https://luma.com/sudoroom",
-      "checkedAt": "2026-12-27T19:20:49.657Z",
+      "checkedAt": "2026-12-27T20:20:01.189Z",
       "missedSweeps": 0
     },
     {
@@ -2887,7 +3142,7 @@
         "inputs": [
           {
             "file": "data/luma-api.json",
-            "sha256": "23a280331bb4c29446133f9bf8e96fe781cee9b39f4e266558a5cfef714e9766"
+            "sha256": "afb39540317add58989818bbc7f281c40bcbc4093ca7404bae449b34a113e825"
           }
         ],
         "contentSha256": "f5554145a66f31e03d87a8aa8a2c433fce64c0b369d4b77bbd1d6779e92421ba"
@@ -2924,7 +3179,7 @@
         "freshness": 70
       },
       "discoveredVia": "https://luma.com/sudoroom",
-      "checkedAt": "2026-12-26T19:15:32.448Z",
+      "checkedAt": "2026-12-27T20:20:01.444Z",
       "missedSweeps": 0
     },
     {
@@ -2935,10 +3190,10 @@
         "inputs": [
           {
             "file": "data/hackerrank-candidates.json",
-            "sha256": "51957140583e4441a535d06522d6f5cffe50e6dbb3964829744af07ed3254050"
+            "sha256": "d539d3dc69778f4b395df34c41c7da9972e1bc371eee1a144168fdbb6dc18839"
           }
         ],
-        "contentSha256": "acdd0681cca9d4c27b8afb678bb7592faf173a6fb730f7c4c2cfa455d914b09b"
+        "contentSha256": "73e52e5bbe6f8533bb6d67b0a347403995d5d29c210ecc742c2968cdafc77f4a"
       },
       "platform": "external",
       "category": "hackathon",
@@ -2962,7 +3217,7 @@
         "Agents",
         "Design"
       ],
-      "going": 64828,
+      "going": 64829,
       "why": "24-hour build.",
       "score": 74,
       "confidence": 78,
@@ -2973,7 +3228,7 @@
         "freshness": 55
       },
       "discoveredVia": "https://www.hackerrank.com/contests",
-      "checkedAt": "2026-12-27T19:21:59.645Z",
+      "checkedAt": "2026-12-27T20:29:59.277Z",
       "missedSweeps": 0
     },
     {
@@ -2984,7 +3239,7 @@
         "inputs": [
           {
             "file": "data/devpost-candidates.json",
-            "sha256": "2789f662f1cad1c6750c37ca647d1b73bdbe40a03b282a9881e2e36d1d078192"
+            "sha256": "537ef00e9f4a3aeaa8a219b59d83d8361f3671232652d91a399953f7505b2ad0"
           }
         ],
         "contentSha256": "c1b133af2e8d8f0b696dc7ae05202b2de9a944ad9cf0e306e5e7746f327fc40c"
@@ -3019,7 +3274,7 @@
         "freshness": 92
       },
       "discoveredVia": "https://devpost.com/api/hackathons",
-      "checkedAt": "2026-12-27T19:21:49.872Z",
+      "checkedAt": "2026-12-27T20:29:49.806Z",
       "missedSweeps": 0
     },
     {
@@ -3030,7 +3285,7 @@
         "inputs": [
           {
             "file": "data/luma-api.json",
-            "sha256": "23a280331bb4c29446133f9bf8e96fe781cee9b39f4e266558a5cfef714e9766"
+            "sha256": "afb39540317add58989818bbc7f281c40bcbc4093ca7404bae449b34a113e825"
           }
         ],
         "contentSha256": "baed108049e73c147e4575b2b93fa45c93d9aa4b1d5a691afcccf393e160f886"
@@ -3067,7 +3322,7 @@
         "freshness": 55
       },
       "discoveredVia": "https://api.lu.ma/calendar/get-items",
-      "checkedAt": "2026-12-26T19:15:32.709Z",
+      "checkedAt": "2026-12-27T20:20:01.683Z",
       "missedSweeps": 0
     },
     {
@@ -3078,7 +3333,7 @@
         "inputs": [
           {
             "file": "data/luma-api.json",
-            "sha256": "23a280331bb4c29446133f9bf8e96fe781cee9b39f4e266558a5cfef714e9766"
+            "sha256": "afb39540317add58989818bbc7f281c40bcbc4093ca7404bae449b34a113e825"
           }
         ],
         "contentSha256": "9bb187741b0cb736ad6e2907aa461f8dd0d0ea84800eef668711f76b7338b16a"
@@ -3115,7 +3370,7 @@
         "freshness": 55
       },
       "discoveredVia": "https://luma.com/sudoroom",
-      "checkedAt": "2026-12-26T19:15:32.948Z",
+      "checkedAt": "2026-12-27T20:20:01.975Z",
       "missedSweeps": 0
     },
     {
@@ -3126,7 +3381,7 @@
         "inputs": [
           {
             "file": "data/luma-api.json",
-            "sha256": "23a280331bb4c29446133f9bf8e96fe781cee9b39f4e266558a5cfef714e9766"
+            "sha256": "afb39540317add58989818bbc7f281c40bcbc4093ca7404bae449b34a113e825"
           }
         ],
         "contentSha256": "0d19345b8e7170640d081e7369413f72bd28a92c20c79ba540ef3aa67a32ea20"
@@ -3163,55 +3418,7 @@
         "freshness": 55
       },
       "discoveredVia": "https://luma.com/sudoroom",
-      "checkedAt": "2026-12-26T19:15:33.197Z",
-      "missedSweeps": 0
-    },
-    {
-      "id": "ak3uii94",
-      "url": "https://luma.com/ak3uii94",
-      "provenance": {
-        "kind": "observed",
-        "inputs": [
-          {
-            "file": "data/luma-api.json",
-            "sha256": "23a280331bb4c29446133f9bf8e96fe781cee9b39f4e266558a5cfef714e9766"
-          }
-        ],
-        "contentSha256": "154975f36877875c2788ea0d3bb668cf393e8559146f7d770a934a0644de3d53"
-      },
-      "platform": "luma",
-      "category": "hackathon",
-      "adjacentReason": null,
-      "title": "Women & Non Binary Hack and do whatever night",
-      "organizer": "SudoRoom",
-      "venue": "sudoroom",
-      "city": "Oakland",
-      "area": "East Bay",
-      "region": "bay-area",
-      "regionLabel": "Bay Area",
-      "start": "2027-02-16T19:00:00-08:00",
-      "end": "2027-02-16T21:00:00-08:00",
-      "timezone": "America/Los_Angeles",
-      "dateLabel": "FEB 16",
-      "dateDetail": "Tue · 7pm–9pm",
-      "timeUnverified": false,
-      "status": "Open",
-      "prize": "Not listed",
-      "tags": [
-        "Tech"
-      ],
-      "going": 5,
-      "why": "2-hour build.",
-      "score": 72,
-      "confidence": 78,
-      "scores": {
-        "confidence": 78,
-        "builderValue": 55,
-        "accessibility": 95,
-        "freshness": 55
-      },
-      "discoveredVia": "https://luma.com/sudoroom",
-      "checkedAt": "2026-12-26T19:15:33.457Z",
+      "checkedAt": "2026-12-27T20:20:02.179Z",
       "missedSweeps": 0
     },
     {
@@ -3222,10 +3429,10 @@
         "inputs": [
           {
             "file": "data/luma-api.json",
-            "sha256": "23a280331bb4c29446133f9bf8e96fe781cee9b39f4e266558a5cfef714e9766"
+            "sha256": "afb39540317add58989818bbc7f281c40bcbc4093ca7404bae449b34a113e825"
           }
         ],
-        "contentSha256": "451c3cbab5b6a8856dec5ce618641f1fdf144ebdef36c5eb1dec0df7212aa080"
+        "contentSha256": "718cd38894787761bd2e0219b698072eee014e1fc50d60e0e85c386112689dea"
       },
       "platform": "luma",
       "category": "hackathon",
@@ -3245,9 +3452,11 @@
       "timeUnverified": false,
       "status": "Open",
       "prize": "Not listed",
-      "tags": [],
+      "tags": [
+        "AI"
+      ],
       "going": 29,
-      "why": "2-day build.",
+      "why": "2-day build with demos.",
       "score": 72,
       "confidence": 78,
       "scores": {
@@ -3257,56 +3466,7 @@
         "freshness": 40
       },
       "discoveredVia": "https://api.lu.ma/discover/get-paginated-events",
-      "checkedAt": "2026-12-26T19:15:17.654Z",
-      "missedSweeps": 0
-    },
-    {
-      "id": "z4nz4knm",
-      "url": "https://luma.com/z4nz4knm",
-      "provenance": {
-        "kind": "observed",
-        "inputs": [
-          {
-            "file": "data/luma-api.json",
-            "sha256": "23a280331bb4c29446133f9bf8e96fe781cee9b39f4e266558a5cfef714e9766"
-          }
-        ],
-        "contentSha256": "9a1b08322e4e0471240deaa5712b12dd8cc53ae9fe60cc79ff8b7349ecd55f6e"
-      },
-      "platform": "luma",
-      "category": "hackathon",
-      "adjacentReason": null,
-      "title": "Agentic Startup Hackathon",
-      "organizer": "Open Source for AI",
-      "venue": null,
-      "city": "San Francisco",
-      "area": "SF",
-      "region": "bay-area",
-      "regionLabel": "Bay Area",
-      "start": "2027-05-21T09:30:00-07:00",
-      "end": "2027-05-21T19:00:00-07:00",
-      "timezone": "America/Los_Angeles",
-      "dateLabel": "MAY 21",
-      "dateDetail": "Fri · 9:30am–7pm",
-      "timeUnverified": false,
-      "status": "Approval",
-      "prize": "Not listed",
-      "tags": [
-        "AI",
-        "Agents"
-      ],
-      "going": null,
-      "why": "10-hour build with judging, demos, team formation.",
-      "score": 72,
-      "confidence": 78,
-      "scores": {
-        "confidence": 78,
-        "builderValue": 73,
-        "accessibility": 82,
-        "freshness": 40
-      },
-      "discoveredVia": "https://cerebralvalley.ai/events?locations=BAY_AREA&type=HACKATHON",
-      "checkedAt": "2026-12-26T19:15:30.949Z",
+      "checkedAt": "2026-12-27T20:20:02.672Z",
       "missedSweeps": 0
     },
     {
@@ -3317,10 +3477,10 @@
         "inputs": [
           {
             "file": "data/luma-api.json",
-            "sha256": "23a280331bb4c29446133f9bf8e96fe781cee9b39f4e266558a5cfef714e9766"
+            "sha256": "afb39540317add58989818bbc7f281c40bcbc4093ca7404bae449b34a113e825"
           }
         ],
-        "contentSha256": "5e15932cb71488988f5daf717b76efdb862ea836e40fed239591b41927821025"
+        "contentSha256": "93d3e3d235a3b6afcc24969305bbedf34c0dfbdfff2fda6d29183fa06737f268"
       },
       "platform": "luma",
       "category": "hackathon",
@@ -3340,7 +3500,9 @@
       "timeUnverified": false,
       "status": "Open",
       "prize": "Not listed",
-      "tags": [],
+      "tags": [
+        "AI"
+      ],
       "going": 5,
       "why": "2-day build.",
       "score": 72,
@@ -3352,149 +3514,7 @@
         "freshness": 40
       },
       "discoveredVia": "https://api.lu.ma/discover/get-paginated-events",
-      "checkedAt": "2026-12-26T19:15:17.654Z",
-      "missedSweeps": 0
-    },
-    {
-      "id": "08tivqwt",
-      "url": "https://luma.com/08tivqwt",
-      "provenance": {
-        "kind": "observed",
-        "inputs": [
-          {
-            "file": "data/discovery-output.json",
-            "sha256": "a3c43351325dbc8c37e7f9de7cf7ff258d4a1e5d9a0446bd911eccb7a52c256f"
-          },
-          {
-            "file": "data/luma-api.json",
-            "sha256": "23a280331bb4c29446133f9bf8e96fe781cee9b39f4e266558a5cfef714e9766"
-          }
-        ],
-        "contentSha256": "967d596b4ed7df545286eb4369492ee3e9ff4ccad4a8d44deef86d878b8e4dca"
-      },
-      "platform": "luma",
-      "category": "hackathon",
-      "adjacentReason": null,
-      "title": "Hardware Hack Night & Fixit Clinic",
-      "organizer": "SudoRoom",
-      "venue": "sudoroom",
-      "city": "Oakland",
-      "area": "East Bay",
-      "region": "bay-area",
-      "regionLabel": "Bay Area",
-      "start": "2026-12-29T19:30:00-08:00",
-      "end": "2026-12-29T23:45:00-08:00",
-      "timezone": "America/Los_Angeles",
-      "dateLabel": "DEC 29",
-      "dateDetail": "Tue · 7:30pm–11:45pm",
-      "timeUnverified": false,
-      "status": "Check page",
-      "prize": "Not listed",
-      "tags": [],
-      "going": null,
-      "why": "4-hour build.",
-      "score": 71,
-      "confidence": 78,
-      "scores": {
-        "confidence": 78,
-        "builderValue": 55,
-        "accessibility": 63,
-        "freshness": 92
-      },
-      "discoveredVia": "https://luma.com/discover/sf/tech",
-      "checkedAt": "2026-12-27T09:44:08.465Z",
-      "missedSweeps": 0
-    },
-    {
-      "id": "HT27VIP",
-      "url": "https://luma.com/HT27VIP",
-      "provenance": {
-        "kind": "observed",
-        "inputs": [
-          {
-            "file": "data/luma-api.json",
-            "sha256": "23a280331bb4c29446133f9bf8e96fe781cee9b39f4e266558a5cfef714e9766"
-          }
-        ],
-        "contentSha256": "309ce0aaacb044d010f8de3b5b576d5480525a71eaddd9d4aaafb9fdb092b2e8"
-      },
-      "platform": "luma",
-      "category": "hackathon",
-      "adjacentReason": null,
-      "title": "⚕️ HealthTech Week VIP Reception (@JPM) ⚕️",
-      "organizer": "⚕️SF HealthTech Week⚕️ Events",
-      "venue": "War Memorial Veterans Building",
-      "city": "San Francisco",
-      "area": "SF",
-      "region": "bay-area",
-      "regionLabel": "Bay Area",
-      "start": "2027-01-11T17:00:00-08:00",
-      "end": "2027-01-11T20:00:00-08:00",
-      "timezone": "America/Los_Angeles",
-      "dateLabel": "JAN 11",
-      "dateDetail": "Mon · 5pm–8pm",
-      "timeUnverified": false,
-      "status": "Open",
-      "prize": "Not listed",
-      "tags": [],
-      "going": null,
-      "why": "3-hour build with demos.",
-      "score": 69,
-      "confidence": 62,
-      "scores": {
-        "confidence": 62,
-        "builderValue": 55,
-        "accessibility": 100,
-        "freshness": 70
-      },
-      "discoveredVia": "https://cerebralvalley.ai/events?locations=BAY_AREA&type=HACKATHON",
-      "checkedAt": "2026-12-26T19:15:29.694Z",
-      "missedSweeps": 0
-    },
-    {
-      "id": "3xql3qae",
-      "url": "https://luma.com/3xql3qae",
-      "provenance": {
-        "kind": "observed",
-        "inputs": [
-          {
-            "file": "data/luma-api.json",
-            "sha256": "23a280331bb4c29446133f9bf8e96fe781cee9b39f4e266558a5cfef714e9766"
-          }
-        ],
-        "contentSha256": "578fc52c5841f21dde255c1e1b4e2efb9d9d987504c1f497fcdb1d28ba28d11d"
-      },
-      "platform": "luma",
-      "category": "hackathon",
-      "adjacentReason": null,
-      "title": "Punk Software Hack Night: TBD",
-      "organizer": "Imbue Events",
-      "venue": "Civic Center",
-      "city": "San Francisco",
-      "area": "SF",
-      "region": "bay-area",
-      "regionLabel": "Bay Area",
-      "start": "2027-01-14T18:00:00-08:00",
-      "end": "2027-01-14T22:00:00-08:00",
-      "timezone": "America/Los_Angeles",
-      "dateLabel": "JAN 14",
-      "dateDetail": "Thu · 6pm–10pm",
-      "timeUnverified": false,
-      "status": "Open",
-      "prize": "Not listed",
-      "tags": [],
-      "going": 19,
-      "why": "4-hour build.",
-      "score": 69,
-      "confidence": 62,
-      "scores": {
-        "confidence": 62,
-        "builderValue": 55,
-        "accessibility": 100,
-        "freshness": 70
-      },
-      "discoveredVia": "https://api.lu.ma/discover/get-paginated-events",
-      "checkedAt": "2026-12-26T19:15:17.654Z",
+      "checkedAt": "2026-12-27T20:20:03.172Z",
       "missedSweeps": 0
     },
     {
@@ -3505,7 +3525,7 @@
         "inputs": [
           {
             "file": "data/eventbrite-candidates.json",
-            "sha256": "07cc13f22bf10c41b7701db25cec60edb4badc3ec178a486f4680b087e19ddef"
+            "sha256": "7c16a4dca4c1169433f3ec21e4f7786c3eeed2c250ff46977009cbde60c74bcb"
           }
         ],
         "contentSha256": "49c6a0127b7140007565c96f3646cc2758914ef671c43d72a561ace74aa4a233"
@@ -3551,10 +3571,10 @@
         "inputs": [
           {
             "file": "data/luma-api.json",
-            "sha256": "23a280331bb4c29446133f9bf8e96fe781cee9b39f4e266558a5cfef714e9766"
+            "sha256": "afb39540317add58989818bbc7f281c40bcbc4093ca7404bae449b34a113e825"
           }
         ],
-        "contentSha256": "ef64067cb15f989b0c04067dd7f26a340efedaa7eb68e695b86f125bb102fe7d"
+        "contentSha256": "37fce01720a815d7b2b06187d544e47a1005699eda22531d284efe4694afcd17"
       },
       "platform": "luma",
       "category": "hackathon",
@@ -3574,7 +3594,9 @@
       "timeUnverified": false,
       "status": "Open",
       "prize": "Not listed",
-      "tags": [],
+      "tags": [
+        "AI"
+      ],
       "going": 0,
       "why": "9-hour build.",
       "score": 69,
@@ -3586,55 +3608,7 @@
         "freshness": 55
       },
       "discoveredVia": "https://api.lu.ma/discover/get-paginated-events",
-      "checkedAt": "2026-12-26T19:15:17.654Z",
-      "missedSweeps": 0
-    },
-    {
-      "id": "0n0tyziv",
-      "url": "https://luma.com/0n0tyziv",
-      "provenance": {
-        "kind": "observed",
-        "inputs": [
-          {
-            "file": "data/luma-api.json",
-            "sha256": "23a280331bb4c29446133f9bf8e96fe781cee9b39f4e266558a5cfef714e9766"
-          }
-        ],
-        "contentSha256": "cc27d28ce47d6740f8046c0db365c46bd3ae7e1105a2464c7af7218fcbd3bc18"
-      },
-      "platform": "luma",
-      "category": "hackathon",
-      "adjacentReason": null,
-      "title": "Almaden Hacks",
-      "organizer": "Personal",
-      "venue": "Almaden",
-      "city": "San Jose",
-      "area": "South Bay",
-      "region": "bay-area",
-      "regionLabel": "Bay Area",
-      "start": "2027-06-05T08:10:00-07:00",
-      "end": "2027-06-05T09:50:00-07:00",
-      "timezone": "America/Los_Angeles",
-      "dateLabel": "JUN 05",
-      "dateDetail": "Sat · 8:10am–9:50am",
-      "timeUnverified": false,
-      "status": "Open",
-      "prize": "Not listed",
-      "tags": [
-        "Tech"
-      ],
-      "going": 25,
-      "why": "2-hour build with demos, team formation.",
-      "score": 69,
-      "confidence": 78,
-      "scores": {
-        "confidence": 78,
-        "builderValue": 55,
-        "accessibility": 92,
-        "freshness": 40
-      },
-      "discoveredVia": "https://api.lu.ma/calendar/get-items",
-      "checkedAt": "2026-12-27T19:20:40.705Z",
+      "checkedAt": "2026-12-27T20:20:04.173Z",
       "missedSweeps": 0
     },
     {
@@ -3645,10 +3619,10 @@
         "inputs": [
           {
             "file": "data/devpost-candidates.json",
-            "sha256": "2789f662f1cad1c6750c37ca647d1b73bdbe40a03b282a9881e2e36d1d078192"
+            "sha256": "537ef00e9f4a3aeaa8a219b59d83d8361f3671232652d91a399953f7505b2ad0"
           }
         ],
-        "contentSha256": "4e90fe6b36f55972ad4545cb6e394ed40c59646ade0173c1d7f1898338e52122"
+        "contentSha256": "1dd54154db661ad3272b6d3055c2bc53986dccf3a5f6cb90b80249e657e4a0df"
       },
       "platform": "external",
       "category": "hackathon",
@@ -3669,7 +3643,7 @@
       "status": "Check page",
       "prize": "Not listed",
       "tags": [],
-      "going": 15,
+      "going": 16,
       "why": "7-day build with a submission deadline.",
       "score": 68,
       "confidence": 78,
@@ -3680,7 +3654,7 @@
         "freshness": 55
       },
       "discoveredVia": "https://devpost.com/api/hackathons",
-      "checkedAt": "2026-12-27T19:21:43.489Z",
+      "checkedAt": "2026-12-27T20:29:43.407Z",
       "missedSweeps": 0
     },
     {
@@ -3691,7 +3665,7 @@
         "inputs": [
           {
             "file": "data/devpost-candidates.json",
-            "sha256": "2789f662f1cad1c6750c37ca647d1b73bdbe40a03b282a9881e2e36d1d078192"
+            "sha256": "537ef00e9f4a3aeaa8a219b59d83d8361f3671232652d91a399953f7505b2ad0"
           }
         ],
         "contentSha256": "1f0bb61ef973615ed3a1c5db10fe6b5678497b733fe562ef59733b716cfb85fe"
@@ -3726,7 +3700,7 @@
         "freshness": 55
       },
       "discoveredVia": "https://devpost.com/api/hackathons",
-      "checkedAt": "2026-12-27T19:21:53.873Z",
+      "checkedAt": "2026-12-27T20:29:53.799Z",
       "missedSweeps": 0
     },
     {
@@ -3737,7 +3711,7 @@
         "inputs": [
           {
             "file": "data/devpost-candidates.json",
-            "sha256": "2789f662f1cad1c6750c37ca647d1b73bdbe40a03b282a9881e2e36d1d078192"
+            "sha256": "537ef00e9f4a3aeaa8a219b59d83d8361f3671232652d91a399953f7505b2ad0"
           }
         ],
         "contentSha256": "5474e5b819976989bf1fbac6dadfb04f491bcd16fcfc99b427507e8299568c4d"
@@ -3772,7 +3746,7 @@
         "freshness": 92
       },
       "discoveredVia": "https://devpost.com/api/hackathons",
-      "checkedAt": "2026-12-27T19:21:56.279Z",
+      "checkedAt": "2026-12-27T20:29:56.212Z",
       "missedSweeps": 0
     },
     {
@@ -3783,7 +3757,7 @@
         "inputs": [
           {
             "file": "data/devpost-candidates.json",
-            "sha256": "2789f662f1cad1c6750c37ca647d1b73bdbe40a03b282a9881e2e36d1d078192"
+            "sha256": "537ef00e9f4a3aeaa8a219b59d83d8361f3671232652d91a399953f7505b2ad0"
           }
         ],
         "contentSha256": "dce87c4eecfd1482bb64515f94c1c0d7ea1601ce3f6741c73cd098ea2b144e9e"
@@ -3818,7 +3792,7 @@
         "freshness": 92
       },
       "discoveredVia": "https://devpost.com/api/hackathons",
-      "checkedAt": "2026-12-27T19:21:50.673Z",
+      "checkedAt": "2026-12-27T20:29:50.591Z",
       "missedSweeps": 0
     },
     {
@@ -3829,7 +3803,7 @@
         "inputs": [
           {
             "file": "data/devpost-candidates.json",
-            "sha256": "2789f662f1cad1c6750c37ca647d1b73bdbe40a03b282a9881e2e36d1d078192"
+            "sha256": "537ef00e9f4a3aeaa8a219b59d83d8361f3671232652d91a399953f7505b2ad0"
           }
         ],
         "contentSha256": "d3d2b6e5eab1b53b5848e73cf5f084d960dce89fecc457c3524ff7156c86f71b"
@@ -3864,7 +3838,7 @@
         "freshness": 92
       },
       "discoveredVia": "https://devpost.com/api/hackathons",
-      "checkedAt": "2026-12-27T19:21:48.271Z",
+      "checkedAt": "2026-12-27T20:29:48.194Z",
       "missedSweeps": 0
     },
     {
@@ -3875,10 +3849,10 @@
         "inputs": [
           {
             "file": "data/luma-api.json",
-            "sha256": "23a280331bb4c29446133f9bf8e96fe781cee9b39f4e266558a5cfef714e9766"
+            "sha256": "afb39540317add58989818bbc7f281c40bcbc4093ca7404bae449b34a113e825"
           }
         ],
-        "contentSha256": "9a687aaae8841174d96072d756a530fd7f7e85f41eb8553af84694787a2a3d43"
+        "contentSha256": "06e58d8688a1589a438e37c77920f99721d47b68a308d20e835cb7614e3fb202"
       },
       "platform": "luma",
       "category": "hackathon",
@@ -3910,7 +3884,7 @@
         "freshness": 84
       },
       "discoveredVia": "https://luma.com/aisafety-sf",
-      "checkedAt": "2026-12-26T09:20:02.829Z",
+      "checkedAt": "2026-12-27T20:20:04.421Z",
       "missedSweeps": 0
     },
     {
@@ -3921,7 +3895,7 @@
         "inputs": [
           {
             "file": "data/luma-api.json",
-            "sha256": "23a280331bb4c29446133f9bf8e96fe781cee9b39f4e266558a5cfef714e9766"
+            "sha256": "afb39540317add58989818bbc7f281c40bcbc4093ca7404bae449b34a113e825"
           }
         ],
         "contentSha256": "252a82a2d17c2471bfc23b438f0a1c4cc9f236add8fe68aa7cb92d704b279d27"
@@ -3958,7 +3932,7 @@
         "freshness": 70
       },
       "discoveredVia": "https://luma.com/discover/sf/tech",
-      "checkedAt": "2026-12-26T09:20:03.078Z",
+      "checkedAt": "2026-12-27T20:20:04.646Z",
       "missedSweeps": 0
     },
     {
@@ -3969,7 +3943,7 @@
         "inputs": [
           {
             "file": "data/devpost-candidates.json",
-            "sha256": "2789f662f1cad1c6750c37ca647d1b73bdbe40a03b282a9881e2e36d1d078192"
+            "sha256": "537ef00e9f4a3aeaa8a219b59d83d8361f3671232652d91a399953f7505b2ad0"
           }
         ],
         "contentSha256": "7c22854ce06abd26d370c4a66236a18d0624fcf69024bd8306cd23baf2c74936"
@@ -4006,7 +3980,7 @@
         "freshness": 84
       },
       "discoveredVia": "https://devpost.com/api/hackathons",
-      "checkedAt": "2026-12-27T19:21:55.072Z",
+      "checkedAt": "2026-12-27T20:29:55.007Z",
       "missedSweeps": 0
     },
     {
@@ -4017,7 +3991,7 @@
         "inputs": [
           {
             "file": "data/eventbrite-candidates.json",
-            "sha256": "07cc13f22bf10c41b7701db25cec60edb4badc3ec178a486f4680b087e19ddef"
+            "sha256": "7c16a4dca4c1169433f3ec21e4f7786c3eeed2c250ff46977009cbde60c74bcb"
           }
         ],
         "contentSha256": "9b77995a360b3e96d3da65d13a10a3d539631de78ab498dab68ee294e71f905c"
@@ -4065,7 +4039,7 @@
         "inputs": [
           {
             "file": "data/devpost-candidates.json",
-            "sha256": "2789f662f1cad1c6750c37ca647d1b73bdbe40a03b282a9881e2e36d1d078192"
+            "sha256": "537ef00e9f4a3aeaa8a219b59d83d8361f3671232652d91a399953f7505b2ad0"
           }
         ],
         "contentSha256": "d1252f29935c9c4196b0098ca3b83f5ce43e75cea347d55c2e3ed1813bb36d03"
@@ -4100,7 +4074,7 @@
         "freshness": 70
       },
       "discoveredVia": "https://devpost.com/api/hackathons",
-      "checkedAt": "2026-12-27T19:21:24.674Z",
+      "checkedAt": "2026-12-27T20:29:24.595Z",
       "missedSweeps": 0
     },
     {
@@ -4111,7 +4085,7 @@
         "inputs": [
           {
             "file": "data/mlh-candidates.json",
-            "sha256": "35b848e08e05dea61cde5f8f2e614f3dc67cb11448980fbb56211886adf6c377"
+            "sha256": "625be63ed458b5a84473674e549844afc0cd9e972488b8ea27597b35b914281c"
           }
         ],
         "contentSha256": "145fec8e0f01802b1b6f826088b313ce93559e47fc47c7ca01cdf0b28fa16700"
@@ -4146,7 +4120,7 @@
         "freshness": 70
       },
       "discoveredVia": "https://www.mlh.com/seasons",
-      "checkedAt": "2026-12-27T19:21:56.891Z",
+      "checkedAt": "2026-12-27T20:29:56.825Z",
       "missedSweeps": 0
     },
     {
@@ -4157,7 +4131,7 @@
         "inputs": [
           {
             "file": "data/devpost-candidates.json",
-            "sha256": "2789f662f1cad1c6750c37ca647d1b73bdbe40a03b282a9881e2e36d1d078192"
+            "sha256": "537ef00e9f4a3aeaa8a219b59d83d8361f3671232652d91a399953f7505b2ad0"
           }
         ],
         "contentSha256": "5cefe13ac3b15536e8cda09a7a5e70ce536b8e7b2efe5c0c2d92684eb4fe0a6c"
@@ -4194,7 +4168,7 @@
         "freshness": 40
       },
       "discoveredVia": "https://devpost.com/api/hackathons",
-      "checkedAt": "2026-12-27T19:21:54.675Z",
+      "checkedAt": "2026-12-27T20:29:54.596Z",
       "missedSweeps": 0
     },
     {
@@ -4205,7 +4179,7 @@
         "inputs": [
           {
             "file": "data/devpost-candidates.json",
-            "sha256": "2789f662f1cad1c6750c37ca647d1b73bdbe40a03b282a9881e2e36d1d078192"
+            "sha256": "537ef00e9f4a3aeaa8a219b59d83d8361f3671232652d91a399953f7505b2ad0"
           }
         ],
         "contentSha256": "1659cf86cc69756240ee95aad8924fd161f5e0be6cf302b45b3ea518f557ee5a"
@@ -4240,7 +4214,7 @@
         "freshness": 40
       },
       "discoveredVia": "https://devpost.com/api/hackathons",
-      "checkedAt": "2026-12-27T19:21:45.075Z",
+      "checkedAt": "2026-12-27T20:29:44.993Z",
       "missedSweeps": 0
     },
     {
@@ -4251,10 +4225,10 @@
         "inputs": [
           {
             "file": "data/devpost-candidates.json",
-            "sha256": "2789f662f1cad1c6750c37ca647d1b73bdbe40a03b282a9881e2e36d1d078192"
+            "sha256": "537ef00e9f4a3aeaa8a219b59d83d8361f3671232652d91a399953f7505b2ad0"
           }
         ],
-        "contentSha256": "2e0263f65b25c970fc5fdf17e0dc1b063011107ca8c5c3ac19c0cfa4e9c1e328"
+        "contentSha256": "b04e8fc25976048d4efe7155beebb08945999d5618d9d394a7b619043c19f91c"
       },
       "platform": "external",
       "category": "hackathon",
@@ -4275,7 +4249,7 @@
       "status": "Open",
       "prize": "Not listed",
       "tags": [],
-      "going": 173,
+      "going": 174,
       "why": "33-day build with a submission deadline.",
       "score": 63,
       "confidence": 36,
@@ -4286,7 +4260,7 @@
         "freshness": 96
       },
       "discoveredVia": "https://devpost.com/api/hackathons",
-      "checkedAt": "2026-12-27T19:21:34.675Z",
+      "checkedAt": "2026-12-27T20:29:34.586Z",
       "missedSweeps": 0
     },
     {
@@ -4297,7 +4271,7 @@
         "inputs": [
           {
             "file": "data/devpost-candidates.json",
-            "sha256": "2789f662f1cad1c6750c37ca647d1b73bdbe40a03b282a9881e2e36d1d078192"
+            "sha256": "537ef00e9f4a3aeaa8a219b59d83d8361f3671232652d91a399953f7505b2ad0"
           }
         ],
         "contentSha256": "10167d5c335521143d39bd4b83183c0ed02b621c3e33d6b83868793f9f254e98"
@@ -4334,7 +4308,7 @@
         "freshness": 96
       },
       "discoveredVia": "https://devpost.com/api/hackathons",
-      "checkedAt": "2026-12-27T19:21:34.273Z",
+      "checkedAt": "2026-12-27T20:29:34.197Z",
       "missedSweeps": 0
     },
     {
@@ -4345,10 +4319,10 @@
         "inputs": [
           {
             "file": "data/devpost-candidates.json",
-            "sha256": "2789f662f1cad1c6750c37ca647d1b73bdbe40a03b282a9881e2e36d1d078192"
+            "sha256": "537ef00e9f4a3aeaa8a219b59d83d8361f3671232652d91a399953f7505b2ad0"
           }
         ],
-        "contentSha256": "def145101060f2c591c5e68b61edbd227c2eab823044fdce07937cca18e64023"
+        "contentSha256": "78c96d9d93b556b38cd3ee75c8b82ae5d1a94d6b16bbbbb114d4d8d9460a97ec"
       },
       "platform": "external",
       "category": "hackathon",
@@ -4369,7 +4343,7 @@
       "status": "Open",
       "prize": "Not listed",
       "tags": [],
-      "going": 302,
+      "going": 303,
       "why": "27-day build with a submission deadline.",
       "score": 63,
       "confidence": 36,
@@ -4380,7 +4354,7 @@
         "freshness": 96
       },
       "discoveredVia": "https://devpost.com/api/hackathons",
-      "checkedAt": "2026-12-27T19:21:33.471Z",
+      "checkedAt": "2026-12-27T20:29:33.405Z",
       "missedSweeps": 0
     },
     {
@@ -4391,10 +4365,10 @@
         "inputs": [
           {
             "file": "data/devpost-candidates.json",
-            "sha256": "2789f662f1cad1c6750c37ca647d1b73bdbe40a03b282a9881e2e36d1d078192"
+            "sha256": "537ef00e9f4a3aeaa8a219b59d83d8361f3671232652d91a399953f7505b2ad0"
           }
         ],
-        "contentSha256": "ec7d0d657ea5aeef53b1ad41f68461313888fa08f32589cb28c08f55fa3df242"
+        "contentSha256": "f2da37599dd37a34d6dd9683999824121d2147cb571749284c5aa60a0f4e351f"
       },
       "platform": "external",
       "category": "hackathon",
@@ -4415,7 +4389,7 @@
       "status": "Open",
       "prize": "Not listed",
       "tags": [],
-      "going": 242,
+      "going": 243,
       "why": "26-day build with a submission deadline.",
       "score": 63,
       "confidence": 36,
@@ -4426,7 +4400,7 @@
         "freshness": 96
       },
       "discoveredVia": "https://devpost.com/api/hackathons",
-      "checkedAt": "2026-12-27T19:21:32.675Z",
+      "checkedAt": "2026-12-27T20:29:32.600Z",
       "missedSweeps": 0
     },
     {
@@ -4437,7 +4411,7 @@
         "inputs": [
           {
             "file": "data/devpost-candidates.json",
-            "sha256": "2789f662f1cad1c6750c37ca647d1b73bdbe40a03b282a9881e2e36d1d078192"
+            "sha256": "537ef00e9f4a3aeaa8a219b59d83d8361f3671232652d91a399953f7505b2ad0"
           }
         ],
         "contentSha256": "af8fa236fb09cda05d2e97bcdf6751a38500521d91ec563fde312352e87ad806"
@@ -4474,7 +4448,7 @@
         "freshness": 70
       },
       "discoveredVia": "https://devpost.com/api/hackathons",
-      "checkedAt": "2026-12-27T19:21:46.274Z",
+      "checkedAt": "2026-12-27T20:29:46.190Z",
       "missedSweeps": 0
     },
     {
@@ -4485,7 +4459,7 @@
         "inputs": [
           {
             "file": "data/devpost-candidates.json",
-            "sha256": "2789f662f1cad1c6750c37ca647d1b73bdbe40a03b282a9881e2e36d1d078192"
+            "sha256": "537ef00e9f4a3aeaa8a219b59d83d8361f3671232652d91a399953f7505b2ad0"
           }
         ],
         "contentSha256": "a569082e79ec8cbfefd6041ed35d488001f46eba3ae75cf9aa5db0a9fefc056a"
@@ -4520,7 +4494,7 @@
         "freshness": 70
       },
       "discoveredVia": "https://devpost.com/api/hackathons",
-      "checkedAt": "2026-12-27T19:21:44.675Z",
+      "checkedAt": "2026-12-27T20:29:44.604Z",
       "missedSweeps": 0
     },
     {
@@ -4531,7 +4505,7 @@
         "inputs": [
           {
             "file": "data/eventbrite-candidates.json",
-            "sha256": "07cc13f22bf10c41b7701db25cec60edb4badc3ec178a486f4680b087e19ddef"
+            "sha256": "7c16a4dca4c1169433f3ec21e4f7786c3eeed2c250ff46977009cbde60c74bcb"
           }
         ],
         "contentSha256": "989af761fea940f4d4c49d42ad0e0fbd76bbb5173a7d1891354ef120f7671eaf"
@@ -4577,7 +4551,7 @@
         "inputs": [
           {
             "file": "data/devpost-candidates.json",
-            "sha256": "2789f662f1cad1c6750c37ca647d1b73bdbe40a03b282a9881e2e36d1d078192"
+            "sha256": "537ef00e9f4a3aeaa8a219b59d83d8361f3671232652d91a399953f7505b2ad0"
           }
         ],
         "contentSha256": "a6e8ac63fcc5e35f737bd1a3087aa6b21bdc19a0fad5185b7a071029964bbfd4"
@@ -4614,7 +4588,7 @@
         "freshness": 70
       },
       "discoveredVia": "https://devpost.com/api/hackathons",
-      "checkedAt": "2026-12-27T19:21:49.471Z",
+      "checkedAt": "2026-12-27T20:29:48.991Z",
       "missedSweeps": 0
     },
     {
@@ -4625,7 +4599,7 @@
         "inputs": [
           {
             "file": "data/devpost-candidates.json",
-            "sha256": "2789f662f1cad1c6750c37ca647d1b73bdbe40a03b282a9881e2e36d1d078192"
+            "sha256": "537ef00e9f4a3aeaa8a219b59d83d8361f3671232652d91a399953f7505b2ad0"
           }
         ],
         "contentSha256": "93ff4360482e957b26e56a3ddafd935c6f6b69bd7f02ce3d42d360bec46cda66"
@@ -4662,7 +4636,7 @@
         "freshness": 55
       },
       "discoveredVia": "https://devpost.com/api/hackathons",
-      "checkedAt": "2026-12-27T19:21:51.472Z",
+      "checkedAt": "2026-12-27T20:29:51.411Z",
       "missedSweeps": 0
     },
     {
@@ -4673,10 +4647,10 @@
         "inputs": [
           {
             "file": "data/devpost-candidates.json",
-            "sha256": "2789f662f1cad1c6750c37ca647d1b73bdbe40a03b282a9881e2e36d1d078192"
+            "sha256": "537ef00e9f4a3aeaa8a219b59d83d8361f3671232652d91a399953f7505b2ad0"
           }
         ],
-        "contentSha256": "9691efe4eff93770383fffa89378fb853b806dcd52e59aa440363175c0c095d6"
+        "contentSha256": "43e6a738ac49635a339ff38f16a4959dc16d36a048620526d50ef20d0a5e53b8"
       },
       "platform": "external",
       "category": "hackathon",
@@ -4697,7 +4671,7 @@
       "status": "Check page",
       "prize": "$10,000 prizes",
       "tags": [],
-      "going": 363,
+      "going": 365,
       "why": "3-day build with a submission deadline; $10,000 prizes.",
       "score": 61,
       "confidence": 52,
@@ -4708,7 +4682,7 @@
         "freshness": 55
       },
       "discoveredVia": "https://devpost.com/api/hackathons",
-      "checkedAt": "2026-12-27T19:21:55.473Z",
+      "checkedAt": "2026-12-27T20:29:55.392Z",
       "missedSweeps": 0
     },
     {
@@ -4719,10 +4693,10 @@
         "inputs": [
           {
             "file": "data/devpost-candidates.json",
-            "sha256": "2789f662f1cad1c6750c37ca647d1b73bdbe40a03b282a9881e2e36d1d078192"
+            "sha256": "537ef00e9f4a3aeaa8a219b59d83d8361f3671232652d91a399953f7505b2ad0"
           }
         ],
-        "contentSha256": "2272c848e2822f34aab5fa2acd2b96d94a6d2e2800538dc195d6efe7fb7869d4"
+        "contentSha256": "41d9cc5b1ac311e5b73a23db529cbe26e48b17ee3e191fc4b38c0ec23de154cd"
       },
       "platform": "external",
       "category": "hackathon",
@@ -4743,7 +4717,7 @@
       "status": "Check page",
       "prize": "$4,590 prizes",
       "tags": [],
-      "going": 144,
+      "going": 145,
       "why": "8-day build with a submission deadline; $4,590 prizes.",
       "score": 61,
       "confidence": 52,
@@ -4754,7 +4728,7 @@
         "freshness": 55
       },
       "discoveredVia": "https://devpost.com/api/hackathons",
-      "checkedAt": "2026-12-27T19:21:49.072Z",
+      "checkedAt": "2026-12-27T20:29:49.402Z",
       "missedSweeps": 0
     },
     {
@@ -4765,10 +4739,10 @@
         "inputs": [
           {
             "file": "data/devpost-candidates.json",
-            "sha256": "2789f662f1cad1c6750c37ca647d1b73bdbe40a03b282a9881e2e36d1d078192"
+            "sha256": "537ef00e9f4a3aeaa8a219b59d83d8361f3671232652d91a399953f7505b2ad0"
           }
         ],
-        "contentSha256": "2c6255f169ddeaed32f2827bb4bee8e36420b0d496a2609e9cdbfd56e3bb482f"
+        "contentSha256": "576fb3a3ad24f8ca099f3185e81e75267e33fff7140dd103be3b97b9c8e0f15b"
       },
       "platform": "external",
       "category": "hackathon",
@@ -4791,7 +4765,7 @@
       "tags": [
         "Social impact"
       ],
-      "going": 199,
+      "going": 200,
       "why": "8-day build with a submission deadline; $10,200 prizes.",
       "score": 61,
       "confidence": 52,
@@ -4802,7 +4776,7 @@
         "freshness": 55
       },
       "discoveredVia": "https://devpost.com/api/hackathons",
-      "checkedAt": "2026-12-27T19:21:53.474Z",
+      "checkedAt": "2026-12-27T20:29:53.395Z",
       "missedSweeps": 0
     },
     {
@@ -4813,10 +4787,10 @@
         "inputs": [
           {
             "file": "data/devpost-candidates.json",
-            "sha256": "2789f662f1cad1c6750c37ca647d1b73bdbe40a03b282a9881e2e36d1d078192"
+            "sha256": "537ef00e9f4a3aeaa8a219b59d83d8361f3671232652d91a399953f7505b2ad0"
           }
         ],
-        "contentSha256": "aa98ada958986525b861d6f446e1cecc5d285d3c1ab8da97e6534fe924e5945f"
+        "contentSha256": "54b6ee7ebf5b03f6c7e46412808c85e26458007019a4eac37ea12528b048a730"
       },
       "platform": "external",
       "category": "hackathon",
@@ -4839,7 +4813,7 @@
       "tags": [
         "Social impact"
       ],
-      "going": 19,
+      "going": 20,
       "why": "2-day build with a submission deadline; $100 prizes.",
       "score": 59,
       "confidence": 52,
@@ -4850,7 +4824,7 @@
         "freshness": 40
       },
       "discoveredVia": "https://devpost.com/api/hackathons",
-      "checkedAt": "2026-12-27T19:21:45.472Z",
+      "checkedAt": "2026-12-27T20:29:45.792Z",
       "missedSweeps": 0
     },
     {
@@ -4861,10 +4835,10 @@
         "inputs": [
           {
             "file": "data/devpost-candidates.json",
-            "sha256": "2789f662f1cad1c6750c37ca647d1b73bdbe40a03b282a9881e2e36d1d078192"
+            "sha256": "537ef00e9f4a3aeaa8a219b59d83d8361f3671232652d91a399953f7505b2ad0"
           }
         ],
-        "contentSha256": "7cbb113a1c9b7462aeb6638d73c8a39e3924d7513570cbe9e4d8019332f1a5ca"
+        "contentSha256": "3b585cbbb0d762b359cffe9d182c957d8ec01f63a1d64c4590b1da25b746a75a"
       },
       "platform": "external",
       "category": "hackathon",
@@ -4885,7 +4859,7 @@
       "status": "Check page",
       "prize": "$100 prizes",
       "tags": [],
-      "going": 44,
+      "going": 45,
       "why": "3-day build with a submission deadline; $100 prizes.",
       "score": 59,
       "confidence": 52,
@@ -4896,7 +4870,7 @@
         "freshness": 40
       },
       "discoveredVia": "https://devpost.com/api/hackathons",
-      "checkedAt": "2026-12-27T19:21:51.872Z",
+      "checkedAt": "2026-12-27T20:29:51.790Z",
       "missedSweeps": 0
     },
     {
@@ -4907,7 +4881,7 @@
         "inputs": [
           {
             "file": "data/devpost-candidates.json",
-            "sha256": "2789f662f1cad1c6750c37ca647d1b73bdbe40a03b282a9881e2e36d1d078192"
+            "sha256": "537ef00e9f4a3aeaa8a219b59d83d8361f3671232652d91a399953f7505b2ad0"
           }
         ],
         "contentSha256": "1c01f1c872f19cad6227dd0301be96a49ada8b984784b20e44409373f8e17cfd"
@@ -4942,7 +4916,7 @@
         "freshness": 40
       },
       "discoveredVia": "https://devpost.com/api/hackathons",
-      "checkedAt": "2026-12-27T19:21:55.873Z",
+      "checkedAt": "2026-12-27T20:29:55.796Z",
       "missedSweeps": 0
     },
     {
@@ -4953,7 +4927,7 @@
         "inputs": [
           {
             "file": "data/devpost-candidates.json",
-            "sha256": "2789f662f1cad1c6750c37ca647d1b73bdbe40a03b282a9881e2e36d1d078192"
+            "sha256": "537ef00e9f4a3aeaa8a219b59d83d8361f3671232652d91a399953f7505b2ad0"
           }
         ],
         "contentSha256": "d5d6fc3efb8103059f797f26c195510e8395bb311fe4028803278f1bfcbf3e45"
@@ -4990,7 +4964,7 @@
         "freshness": 92
       },
       "discoveredVia": "https://devpost.com/api/hackathons",
-      "checkedAt": "2026-12-27T19:21:50.272Z",
+      "checkedAt": "2026-12-27T20:29:50.189Z",
       "missedSweeps": 0
     },
     {
@@ -5001,7 +4975,7 @@
         "inputs": [
           {
             "file": "data/devpost-candidates.json",
-            "sha256": "2789f662f1cad1c6750c37ca647d1b73bdbe40a03b282a9881e2e36d1d078192"
+            "sha256": "537ef00e9f4a3aeaa8a219b59d83d8361f3671232652d91a399953f7505b2ad0"
           }
         ],
         "contentSha256": "c892e7c6c9e14d10786a791c85fe7b4bd47697e9d32380b9334d568fe4e164f8"
@@ -5038,7 +5012,7 @@
         "freshness": 92
       },
       "discoveredVia": "https://devpost.com/api/hackathons",
-      "checkedAt": "2026-12-27T19:21:48.674Z",
+      "checkedAt": "2026-12-27T20:29:48.595Z",
       "missedSweeps": 0
     },
     {
@@ -5049,7 +5023,7 @@
         "inputs": [
           {
             "file": "data/devpost-candidates.json",
-            "sha256": "2789f662f1cad1c6750c37ca647d1b73bdbe40a03b282a9881e2e36d1d078192"
+            "sha256": "537ef00e9f4a3aeaa8a219b59d83d8361f3671232652d91a399953f7505b2ad0"
           }
         ],
         "contentSha256": "d37f66120be11025bd7ef1a61c9758193f5db927f8a14776fb15164c2967e8cc"
@@ -5086,7 +5060,7 @@
         "freshness": 84
       },
       "discoveredVia": "https://devpost.com/api/hackathons",
-      "checkedAt": "2026-12-27T19:21:46.672Z",
+      "checkedAt": "2026-12-27T20:29:46.608Z",
       "missedSweeps": 0
     },
     {
@@ -5097,7 +5071,7 @@
         "inputs": [
           {
             "file": "data/devpost-candidates.json",
-            "sha256": "2789f662f1cad1c6750c37ca647d1b73bdbe40a03b282a9881e2e36d1d078192"
+            "sha256": "537ef00e9f4a3aeaa8a219b59d83d8361f3671232652d91a399953f7505b2ad0"
           }
         ],
         "contentSha256": "4721ad09fff489f2e3c1c687daf4560a136e79e3c9ced6ddbad96c8d6a9fb899"
@@ -5134,7 +5108,7 @@
         "freshness": 84
       },
       "discoveredVia": "https://devpost.com/api/hackathons",
-      "checkedAt": "2026-12-27T19:21:47.477Z",
+      "checkedAt": "2026-12-27T20:29:47.389Z",
       "missedSweeps": 0
     },
     {
@@ -5145,7 +5119,7 @@
         "inputs": [
           {
             "file": "data/devpost-candidates.json",
-            "sha256": "2789f662f1cad1c6750c37ca647d1b73bdbe40a03b282a9881e2e36d1d078192"
+            "sha256": "537ef00e9f4a3aeaa8a219b59d83d8361f3671232652d91a399953f7505b2ad0"
           }
         ],
         "contentSha256": "ba43242a789bb865b3b77205fd1a4ff4a861f11b1e7c93706b3eb2528ad3759f"
@@ -5180,7 +5154,7 @@
         "freshness": 70
       },
       "discoveredVia": "https://devpost.com/api/hackathons",
-      "checkedAt": "2026-12-27T19:21:11.476Z",
+      "checkedAt": "2026-12-27T20:29:11.411Z",
       "missedSweeps": 0
     },
     {
@@ -5191,7 +5165,7 @@
         "inputs": [
           {
             "file": "data/devpost-candidates.json",
-            "sha256": "2789f662f1cad1c6750c37ca647d1b73bdbe40a03b282a9881e2e36d1d078192"
+            "sha256": "537ef00e9f4a3aeaa8a219b59d83d8361f3671232652d91a399953f7505b2ad0"
           }
         ],
         "contentSha256": "7ade5089b5114b802626941d7c2f8bf56c62811144a5ff073b6ed3fe5bb19dc8"
@@ -5226,7 +5200,7 @@
         "freshness": 70
       },
       "discoveredVia": "https://devpost.com/api/hackathons",
-      "checkedAt": "2026-12-27T19:21:51.071Z",
+      "checkedAt": "2026-12-27T20:29:51.010Z",
       "missedSweeps": 0
     },
     {
@@ -5237,7 +5211,7 @@
         "inputs": [
           {
             "file": "data/devpost-candidates.json",
-            "sha256": "2789f662f1cad1c6750c37ca647d1b73bdbe40a03b282a9881e2e36d1d078192"
+            "sha256": "537ef00e9f4a3aeaa8a219b59d83d8361f3671232652d91a399953f7505b2ad0"
           }
         ],
         "contentSha256": "f743a46a5671471a57be482efba4a7e87d36241b07a1a87690d04f3f74675b29"
@@ -5274,7 +5248,7 @@
         "freshness": 55
       },
       "discoveredVia": "https://devpost.com/api/hackathons",
-      "checkedAt": "2026-12-27T19:21:47.873Z",
+      "checkedAt": "2026-12-27T20:29:47.792Z",
       "missedSweeps": 0
     },
     {
@@ -5285,7 +5259,7 @@
         "inputs": [
           {
             "file": "data/devpost-candidates.json",
-            "sha256": "2789f662f1cad1c6750c37ca647d1b73bdbe40a03b282a9881e2e36d1d078192"
+            "sha256": "537ef00e9f4a3aeaa8a219b59d83d8361f3671232652d91a399953f7505b2ad0"
           }
         ],
         "contentSha256": "6849bb298e408cc21e76b09047e10c376035c001f7c0ae8b782f8cbb6bcf41ec"
@@ -5320,7 +5294,7 @@
         "freshness": 40
       },
       "discoveredVia": "https://devpost.com/api/hackathons",
-      "checkedAt": "2026-12-27T19:21:13.889Z",
+      "checkedAt": "2026-12-27T20:29:13.799Z",
       "missedSweeps": 0
     },
     {
@@ -5331,10 +5305,10 @@
         "inputs": [
           {
             "file": "data/devpost-candidates.json",
-            "sha256": "2789f662f1cad1c6750c37ca647d1b73bdbe40a03b282a9881e2e36d1d078192"
+            "sha256": "537ef00e9f4a3aeaa8a219b59d83d8361f3671232652d91a399953f7505b2ad0"
           }
         ],
-        "contentSha256": "5deab26d4ff43190ad366f291f2f531ccc1f5d0a710f1c03c752adf024be9576"
+        "contentSha256": "2783af80f455868341bb502e68fb2a7f6918bb9974e36ac143241179e7e7ec55"
       },
       "platform": "external",
       "category": "hackathon",
@@ -5355,7 +5329,7 @@
       "status": "Check page",
       "prize": "Not listed",
       "tags": [],
-      "going": 8,
+      "going": 9,
       "why": "3-day build with a submission deadline.",
       "score": 49,
       "confidence": 36,
@@ -5366,7 +5340,7 @@
         "freshness": 40
       },
       "discoveredVia": "https://devpost.com/api/hackathons",
-      "checkedAt": "2026-12-27T19:21:43.071Z",
+      "checkedAt": "2026-12-27T20:29:42.999Z",
       "missedSweeps": 0
     },
     {
@@ -5377,7 +5351,7 @@
         "inputs": [
           {
             "file": "data/devpost-candidates.json",
-            "sha256": "2789f662f1cad1c6750c37ca647d1b73bdbe40a03b282a9881e2e36d1d078192"
+            "sha256": "537ef00e9f4a3aeaa8a219b59d83d8361f3671232652d91a399953f7505b2ad0"
           }
         ],
         "contentSha256": "2f86b88bec97f98e78a1596c99b9fe34c61292be8c1e89c8617fc387e4eb8555"
@@ -5412,7 +5386,7 @@
         "freshness": 40
       },
       "discoveredVia": "https://devpost.com/api/hackathons",
-      "checkedAt": "2026-12-27T19:21:52.675Z",
+      "checkedAt": "2026-12-27T20:29:52.602Z",
       "missedSweeps": 0
     },
     {
@@ -5423,7 +5397,7 @@
         "inputs": [
           {
             "file": "data/devpost-candidates.json",
-            "sha256": "2789f662f1cad1c6750c37ca647d1b73bdbe40a03b282a9881e2e36d1d078192"
+            "sha256": "537ef00e9f4a3aeaa8a219b59d83d8361f3671232652d91a399953f7505b2ad0"
           }
         ],
         "contentSha256": "c29e552392465d3bc8df5335de383f1756592de7b07f54aa8fa243b3b100b0e3"
@@ -5458,8 +5432,216 @@
         "freshness": 40
       },
       "discoveredVia": "https://devpost.com/api/hackathons",
-      "checkedAt": "2026-12-27T19:21:47.073Z",
+      "checkedAt": "2026-12-27T20:29:47.002Z",
       "missedSweeps": 0
+    },
+    {
+      "id": "HTW27",
+      "url": "https://luma.com/HTW27",
+      "provenance": {
+        "kind": "observed",
+        "inputs": [
+          {
+            "file": "data/discovery-output.json",
+            "sha256": "67d3328919e96da7aa59793a4a89f94bfdc1443e6d37e4bd748ff54fac6df3d8"
+          },
+          {
+            "file": "data/luma-api.json",
+            "sha256": "afb39540317add58989818bbc7f281c40bcbc4093ca7404bae449b34a113e825"
+          }
+        ],
+        "contentSha256": "06ae17d3f08d6b4c4e420bd15f0d01a5322456c03f5811f5d4d78a824afc7750"
+      },
+      "platform": "luma",
+      "category": "adjacent",
+      "adjacentReason": "title names a non-hackathon format",
+      "title": "⚕️ HealthTech Week 2027 Passport & Expo Hall Access (1/13-15)⚕️@ JPM",
+      "organizer": "⚕️SF HealthTech Week⚕️ Events",
+      "venue": null,
+      "city": "San Francisco",
+      "area": "SF",
+      "region": "bay-area",
+      "regionLabel": "Bay Area",
+      "start": "2027-01-09T08:00:00-08:00",
+      "end": "2027-01-15T21:00:00-08:00",
+      "timezone": "America/Los_Angeles",
+      "dateLabel": "JAN 09",
+      "dateDetail": "Sat–Fri · 7 days",
+      "timeUnverified": false,
+      "status": "Open",
+      "prize": "Not listed",
+      "tags": [],
+      "going": 974,
+      "why": "7-day build with demos.",
+      "score": 86,
+      "confidence": 94,
+      "scores": {
+        "confidence": 94,
+        "builderValue": 65,
+        "accessibility": 100,
+        "freshness": 84
+      },
+      "discoveredVia": "https://cerebralvalley.ai/events?locations=BAY_AREA&type=HACKATHON",
+      "checkedAt": "2026-12-27T20:21:21.145Z",
+      "missedSweeps": 0
+    },
+    {
+      "id": "agenticaihackathon",
+      "url": "https://luma.com/agenticaihackathon",
+      "provenance": {
+        "kind": "carried-forward",
+        "inputs": [
+          {
+            "file": "data/history/sweep-2026-12-27T09-52-40-094Z.json",
+            "sha256": "1027496c9ebd9d3620b0df3c86c78dfbfa1782265ebce110b269420b7e42271f"
+          }
+        ],
+        "contentSha256": "ad5c5c7357165dd44ee486631282ede673bc0d16909524f4b8a02892c3483096",
+        "carriedFrom": {
+          "file": "data/history/sweep-2026-12-27T09-52-40-094Z.json",
+          "sweepCompletedAt": "2026-12-27T09:52:40.094Z"
+        },
+        "lastConfirmedAt": "2026-12-27T09:52:40.094Z"
+      },
+      "platform": "luma",
+      "category": "hackathon",
+      "adjacentReason": null,
+      "title": "Agentic AI Hackathon",
+      "organizer": "TatianaSF",
+      "venue": null,
+      "city": "San Francisco",
+      "area": "SF",
+      "region": "bay-area",
+      "regionLabel": "Bay Area",
+      "start": "2027-01-14T17:30:00-08:00",
+      "end": "2027-01-15T21:00:00-08:00",
+      "timezone": "America/Los_Angeles",
+      "dateLabel": "JAN 14",
+      "dateDetail": "Thu–Fri · 2 days",
+      "timeUnverified": false,
+      "status": "Open",
+      "prize": "Prizes listed",
+      "tags": [
+        "AI",
+        "Agents"
+      ],
+      "going": 55,
+      "why": "2-day build with judging, demos, team formation, a submission deadline; prizes listed.",
+      "score": 91,
+      "confidence": 94,
+      "scores": {
+        "confidence": 94,
+        "builderValue": 92,
+        "accessibility": 100,
+        "freshness": 70
+      },
+      "discoveredVia": "https://luma.com/tatianasf",
+      "checkedAt": "2026-12-27T19:20:44.178Z",
+      "missedSweeps": 1
+    },
+    {
+      "id": "6dpnq6rm",
+      "url": "https://luma.com/6dpnq6rm",
+      "provenance": {
+        "kind": "carried-forward",
+        "inputs": [
+          {
+            "file": "data/history/sweep-2026-12-27T09-52-40-094Z.json",
+            "sha256": "1027496c9ebd9d3620b0df3c86c78dfbfa1782265ebce110b269420b7e42271f"
+          }
+        ],
+        "contentSha256": "19dfe6171597208c630e05bc6edf80be5b651210f2406858d952d8fbacf4f1c3",
+        "carriedFrom": {
+          "file": "data/history/sweep-2026-12-27T09-52-40-094Z.json",
+          "sweepCompletedAt": "2026-12-27T09:52:40.094Z"
+        },
+        "lastConfirmedAt": "2026-12-27T09:52:40.094Z"
+      },
+      "platform": "luma",
+      "category": "hackathon",
+      "adjacentReason": null,
+      "title": "HACK THE MEMORY - Hiring Hackathon",
+      "organizer": "RocketRide",
+      "venue": null,
+      "city": null,
+      "area": "Online",
+      "region": "online",
+      "regionLabel": "Online",
+      "start": "2027-01-08T12:00:00-08:00",
+      "end": "2027-01-08T21:30:00-08:00",
+      "timezone": "America/Los_Angeles",
+      "dateLabel": "JAN 08",
+      "dateDetail": "Fri · 12pm–9:30pm",
+      "timeUnverified": false,
+      "status": "Open",
+      "prize": "Prizes listed",
+      "tags": [
+        "Agents"
+      ],
+      "going": 39,
+      "why": "10-hour build with demos, team formation; prizes listed.",
+      "score": 88,
+      "confidence": 94,
+      "scores": {
+        "confidence": 94,
+        "builderValue": 79,
+        "accessibility": 92,
+        "freshness": 84
+      },
+      "discoveredVia": "https://luma.com/6dpnq6rm",
+      "checkedAt": "2026-12-27T19:20:44.414Z",
+      "missedSweeps": 1
+    },
+    {
+      "id": "08tivqwt",
+      "url": "https://luma.com/08tivqwt",
+      "provenance": {
+        "kind": "carried-forward",
+        "inputs": [
+          {
+            "file": "data/history/sweep-2026-12-27T09-52-40-094Z.json",
+            "sha256": "1027496c9ebd9d3620b0df3c86c78dfbfa1782265ebce110b269420b7e42271f"
+          }
+        ],
+        "contentSha256": "967d596b4ed7df545286eb4369492ee3e9ff4ccad4a8d44deef86d878b8e4dca",
+        "carriedFrom": {
+          "file": "data/history/sweep-2026-12-27T09-52-40-094Z.json",
+          "sweepCompletedAt": "2026-12-27T09:52:40.094Z"
+        },
+        "lastConfirmedAt": "2026-12-27T09:52:40.094Z"
+      },
+      "platform": "luma",
+      "category": "hackathon",
+      "adjacentReason": null,
+      "title": "Hardware Hack Night & Fixit Clinic",
+      "organizer": "SudoRoom",
+      "venue": "sudoroom",
+      "city": "Oakland",
+      "area": "East Bay",
+      "region": "bay-area",
+      "regionLabel": "Bay Area",
+      "start": "2026-12-29T19:30:00-08:00",
+      "end": "2026-12-29T23:45:00-08:00",
+      "timezone": "America/Los_Angeles",
+      "dateLabel": "DEC 29",
+      "dateDetail": "Tue · 7:30pm–11:45pm",
+      "timeUnverified": false,
+      "status": "Check page",
+      "prize": "Not listed",
+      "tags": [],
+      "going": null,
+      "why": "4-hour build.",
+      "score": 71,
+      "confidence": 78,
+      "scores": {
+        "confidence": 78,
+        "builderValue": 55,
+        "accessibility": 63,
+        "freshness": 92
+      },
+      "discoveredVia": "https://luma.com/discover/sf/tech",
+      "checkedAt": "2026-12-27T09:44:08.465Z",
+      "missedSweeps": 1
     },
     {
       "id": "external-gil-math-modeling-devpost-com--849825d2",
@@ -5468,14 +5650,14 @@
         "kind": "carried-forward",
         "inputs": [
           {
-            "file": "data/history/sweep-2026-12-26T19-25-33-377Z.json",
-            "sha256": "c569086bbd74770cc92304a2b36586412ce5197eff5661b91500067001fdbdfc"
+            "file": "data/history/sweep-2026-12-27T09-52-40-094Z.json",
+            "sha256": "1027496c9ebd9d3620b0df3c86c78dfbfa1782265ebce110b269420b7e42271f"
           }
         ],
         "contentSha256": "8812b579bbb206abacb7069104ac94eaf5065aa2596a421874a5324e34311bf1",
         "carriedFrom": {
-          "file": "data/history/sweep-2026-12-26T19-25-33-377Z.json",
-          "sweepCompletedAt": "2026-12-26T19:25:33.377Z"
+          "file": "data/history/sweep-2026-12-27T09-52-40-094Z.json",
+          "sweepCompletedAt": "2026-12-27T09:52:40.094Z"
         },
         "lastConfirmedAt": "2026-12-26T19:25:33.377Z"
       },
@@ -5510,7 +5692,7 @@
       },
       "discoveredVia": "https://devpost.com/api/hackathons",
       "checkedAt": "2026-12-26T19:26:10.568Z",
-      "missedSweeps": 1
+      "missedSweeps": 2
     },
     {
       "id": "external-global-fintech-2026-devpost-com--1c673cef",
@@ -5519,14 +5701,14 @@
         "kind": "carried-forward",
         "inputs": [
           {
-            "file": "data/history/sweep-2026-12-26T19-25-33-377Z.json",
-            "sha256": "c569086bbd74770cc92304a2b36586412ce5197eff5661b91500067001fdbdfc"
+            "file": "data/history/sweep-2026-12-27T09-52-40-094Z.json",
+            "sha256": "1027496c9ebd9d3620b0df3c86c78dfbfa1782265ebce110b269420b7e42271f"
           }
         ],
         "contentSha256": "243cc9332b1e813228a8e08c8a61fa94f0118701679b9f3c9302ef58d50dcbde",
         "carriedFrom": {
-          "file": "data/history/sweep-2026-12-26T19-25-33-377Z.json",
-          "sweepCompletedAt": "2026-12-26T19:25:33.377Z"
+          "file": "data/history/sweep-2026-12-27T09-52-40-094Z.json",
+          "sweepCompletedAt": "2026-12-27T09:52:40.094Z"
         },
         "lastConfirmedAt": "2026-12-26T19:25:33.377Z"
       },
@@ -5561,7 +5743,7 @@
       },
       "discoveredVia": "https://devpost.com/api/hackathons",
       "checkedAt": "2026-12-26T19:26:13.757Z",
-      "missedSweeps": 1
+      "missedSweeps": 2
     },
     {
       "id": "external-forgehacks-december-2026-devpost-com--3bfe1fad",
@@ -5570,14 +5752,14 @@
         "kind": "carried-forward",
         "inputs": [
           {
-            "file": "data/history/sweep-2026-12-26T19-25-33-377Z.json",
-            "sha256": "c569086bbd74770cc92304a2b36586412ce5197eff5661b91500067001fdbdfc"
+            "file": "data/history/sweep-2026-12-27T09-52-40-094Z.json",
+            "sha256": "1027496c9ebd9d3620b0df3c86c78dfbfa1782265ebce110b269420b7e42271f"
           }
         ],
         "contentSha256": "07b7b94720f9e9d964240f14c13942d8c56abf3cc82a780c0f112d16a3e289d9",
         "carriedFrom": {
-          "file": "data/history/sweep-2026-12-26T19-25-33-377Z.json",
-          "sweepCompletedAt": "2026-12-26T19:25:33.377Z"
+          "file": "data/history/sweep-2026-12-27T09-52-40-094Z.json",
+          "sweepCompletedAt": "2026-12-27T09:52:40.094Z"
         },
         "lastConfirmedAt": "2026-12-26T19:25:33.377Z"
       },
@@ -5614,7 +5796,7 @@
       },
       "discoveredVia": "https://devpost.com/api/hackathons",
       "checkedAt": "2026-12-26T19:26:15.367Z",
-      "missedSweeps": 1
+      "missedSweeps": 2
     },
     {
       "id": "external-checkpoint-x-lineage-devpost-com--ff2b3696",
@@ -5623,14 +5805,14 @@
         "kind": "carried-forward",
         "inputs": [
           {
-            "file": "data/history/sweep-2026-12-26T19-25-33-377Z.json",
-            "sha256": "c569086bbd74770cc92304a2b36586412ce5197eff5661b91500067001fdbdfc"
+            "file": "data/history/sweep-2026-12-27T09-52-40-094Z.json",
+            "sha256": "1027496c9ebd9d3620b0df3c86c78dfbfa1782265ebce110b269420b7e42271f"
           }
         ],
         "contentSha256": "d6fd2ae39fcbeba94c3819f6df531edb1f9c26eff2796db08f2baa20f915c484",
         "carriedFrom": {
-          "file": "data/history/sweep-2026-12-26T19-25-33-377Z.json",
-          "sweepCompletedAt": "2026-12-26T19:25:33.377Z"
+          "file": "data/history/sweep-2026-12-27T09-52-40-094Z.json",
+          "sweepCompletedAt": "2026-12-27T09:52:40.094Z"
         },
         "lastConfirmedAt": "2026-12-26T19:25:33.377Z"
       },
@@ -5665,7 +5847,7 @@
       },
       "discoveredVia": "https://devpost.com/api/hackathons",
       "checkedAt": "2026-12-26T19:26:11.355Z",
-      "missedSweeps": 1
+      "missedSweeps": 2
     },
     {
       "id": "external-ai-for-humanity-devpost-com--b38619b7",
@@ -5674,14 +5856,14 @@
         "kind": "carried-forward",
         "inputs": [
           {
-            "file": "data/history/sweep-2026-12-26T19-25-33-377Z.json",
-            "sha256": "c569086bbd74770cc92304a2b36586412ce5197eff5661b91500067001fdbdfc"
+            "file": "data/history/sweep-2026-12-27T09-52-40-094Z.json",
+            "sha256": "1027496c9ebd9d3620b0df3c86c78dfbfa1782265ebce110b269420b7e42271f"
           }
         ],
         "contentSha256": "5d5133fb0a18b9efd614b21610ba0c276aab069fd06959dcb925ffbf9195d437",
         "carriedFrom": {
-          "file": "data/history/sweep-2026-12-26T19-25-33-377Z.json",
-          "sweepCompletedAt": "2026-12-26T19:25:33.377Z"
+          "file": "data/history/sweep-2026-12-27T09-52-40-094Z.json",
+          "sweepCompletedAt": "2026-12-27T09:52:40.094Z"
         },
         "lastConfirmedAt": "2026-12-26T19:25:33.377Z"
       },
@@ -5718,7 +5900,7 @@
       },
       "discoveredVia": "https://devpost.com/api/hackathons",
       "checkedAt": "2026-12-26T19:26:16.575Z",
-      "missedSweeps": 1
+      "missedSweeps": 2
     }
   ]
 }
