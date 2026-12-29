@@ -1,0 +1,5487 @@
+{
+  "meta": {
+    "city": "San Francisco",
+    "defaultRegion": "bay-area",
+    "regions": [
+      {
+        "key": "bay-area",
+        "label": "Bay Area",
+        "coreArea": "SF",
+        "boardName": "Hacklist SF",
+        "lumaUrl": "https://luma.com/hacklist-sf",
+        "timezone": "America/Los_Angeles",
+        "count": 57,
+        "hackathonCount": 57
+      },
+      {
+        "key": "san-diego",
+        "label": "San Diego",
+        "coreArea": "San Diego",
+        "boardName": "Hacklist San Diego",
+        "lumaUrl": "https://luma.com/hacklist-sd",
+        "timezone": "America/Los_Angeles",
+        "count": 2,
+        "hackathonCount": 2
+      },
+      {
+        "key": "online",
+        "label": "Online",
+        "coreArea": null,
+        "boardName": "Hacklist Online",
+        "lumaUrl": null,
+        "timezone": "America/Los_Angeles",
+        "count": 54,
+        "hackathonCount": 54
+      }
+    ],
+    "timezone": "America/Los_Angeles",
+    "sweepCompletedAt": "2026-12-29T22:09:31.172Z",
+    "publishedAt": "2026-12-29T22:11:00.714Z",
+    "pagesVisited": 511,
+    "candidatesFound": 1,
+    "publishedCount": 113,
+    "hackathonCount": 113,
+    "adjacentCount": 0,
+    "organizerCount": 90,
+    "sourceCount": 18,
+    "seedCount": 29,
+    "inputs": [
+      {
+        "file": "data/devpost-candidates.json",
+        "sha256": "e9b16cc6edd8ad58081a3c06f9ada10e2b2047764164e5f94ae68128491a2fb8",
+        "bytes": 62437
+      },
+      {
+        "file": "data/discovery-output.json",
+        "sha256": "921d309d0d2d101b7ec48ffd8393c249cf2f8269a7e2b6a1a22ce46d245ac45d",
+        "bytes": 2423
+      },
+      {
+        "file": "data/dorahacks-candidates.json",
+        "sha256": "5018068578e70cc421c610d3855be9244a0693008579227ba0ceaae61718389c",
+        "bytes": 10571
+      },
+      {
+        "file": "data/ethglobal-candidates.json",
+        "sha256": "dad2e0ff3ab99445d5be26c89679d01e53fad71a6906ee01c78fb37f05270cc1",
+        "bytes": 827
+      },
+      {
+        "file": "data/eventbrite-candidates.json",
+        "sha256": "1f680f2f9f686993899b871e917d325f1afac3cc2f87b092c9dc01a037c92bf5",
+        "bytes": 6913
+      },
+      {
+        "file": "data/hackerrank-candidates.json",
+        "sha256": "fae1d74d4a8cdaa6dbac27ee1a3103122f85973b1f0701de4279dc70a405eb4f",
+        "bytes": 2407
+      },
+      {
+        "file": "data/history/sweep-2026-12-29T10-29-58-942Z.json",
+        "sha256": "86b22f72fba0862959192933665a67f14959093a5794e57e6b46363dec5dda4c",
+        "bytes": 171152
+      },
+      {
+        "file": "data/lablab-candidates.json",
+        "sha256": "c1294cd195d936b98658cb385b2d91f4d5e2e50f91eafff125983d71b93ea23e",
+        "bytes": 657
+      },
+      {
+        "file": "data/luma-api.json",
+        "sha256": "20f318ef3a9b0a472ef91eeca87b55aa5623b723d0f3288ff3a373d5e26a410a",
+        "bytes": 2916162
+      },
+      {
+        "file": "data/meetup-candidates.json",
+        "sha256": "dd0891621e37c422a85d7d7697cd4dbe0a343ecc6d78481671d70f5744350d75",
+        "bytes": 780
+      },
+      {
+        "file": "data/mlh-candidates.json",
+        "sha256": "c46ae5d9a56e1428246350998ab278207d6c601c36b7623d27f561263b6a790d",
+        "bytes": 2106
+      },
+      {
+        "file": "data/yc-candidates.json",
+        "sha256": "8413bc9a2927f060db8fea224b70ada0235ffbc3edcece12247ab29ec65db3be",
+        "bytes": 397
+      }
+    ],
+    "deletedCount": 0,
+    "redactedCount": 0,
+    "externalCount": 61
+  },
+  "events": [
+    {
+      "id": "yak07534",
+      "url": "https://luma.com/yak07534",
+      "provenance": {
+        "kind": "observed",
+        "inputs": [
+          {
+            "file": "data/luma-api.json",
+            "sha256": "20f318ef3a9b0a472ef91eeca87b55aa5623b723d0f3288ff3a373d5e26a410a"
+          }
+        ],
+        "contentSha256": "860902f3ae7ea5694112218d795a007e71fc6931f871461810e8f4df135537b5"
+      },
+      "platform": "luma",
+      "category": "hackathon",
+      "adjacentReason": null,
+      "title": "Robot Hackathon: Sim to Real (West Coast)",
+      "organizer": "Viam",
+      "venue": "Robotics Center of Silicon Valley",
+      "city": "San Francisco",
+      "area": "SF",
+      "region": "bay-area",
+      "regionLabel": "Bay Area",
+      "start": "2027-01-14T09:00:00-08:00",
+      "end": "2027-01-15T18:00:00-08:00",
+      "timezone": "America/Los_Angeles",
+      "dateLabel": "JAN 14",
+      "dateDetail": "Thu–Fri · 2 days",
+      "timeUnverified": false,
+      "status": "Open",
+      "prize": "$500 prizes",
+      "tags": [
+        "AI",
+        "Agents",
+        "Infra"
+      ],
+      "going": 0,
+      "why": "2-day build with judging, demos, team formation; $500 prizes.",
+      "score": 93,
+      "confidence": 94,
+      "scores": {
+        "confidence": 94,
+        "builderValue": 99,
+        "accessibility": 100,
+        "freshness": 70
+      },
+      "discoveredVia": "https://cerebralvalley.ai/events?locations=BAY_AREA&type=HACKATHON",
+      "checkedAt": "2026-12-29T22:01:21.767Z",
+      "missedSweeps": 0
+    },
+    {
+      "id": "4yopi5px",
+      "url": "https://luma.com/4yopi5px",
+      "provenance": {
+        "kind": "observed",
+        "inputs": [
+          {
+            "file": "data/luma-api.json",
+            "sha256": "20f318ef3a9b0a472ef91eeca87b55aa5623b723d0f3288ff3a373d5e26a410a"
+          }
+        ],
+        "contentSha256": "d7a7b24b9647d95c6520a033a4d28b4a79e7de79c2066625e1b7f0e16adae3fc"
+      },
+      "platform": "luma",
+      "category": "hackathon",
+      "adjacentReason": null,
+      "title": "Agentic AI Hackathon 3.0",
+      "organizer": "Devnovate",
+      "venue": null,
+      "city": "San Francisco",
+      "area": "SF",
+      "region": "bay-area",
+      "regionLabel": "Bay Area",
+      "start": "2027-01-08T09:30:00-08:00",
+      "end": "2027-01-08T19:00:00-08:00",
+      "timezone": "America/Los_Angeles",
+      "dateLabel": "JAN 08",
+      "dateDetail": "Fri · 9:30am–7pm",
+      "timeUnverified": false,
+      "status": "Open",
+      "prize": "Prizes listed",
+      "tags": [
+        "AI",
+        "Agents"
+      ],
+      "going": 90,
+      "why": "10-hour build with judging, demos, team formation, a submission deadline; prizes listed.",
+      "score": 92,
+      "confidence": 94,
+      "scores": {
+        "confidence": 94,
+        "builderValue": 87,
+        "accessibility": 100,
+        "freshness": 84
+      },
+      "discoveredVia": "https://api.lu.ma/calendar/get-items",
+      "checkedAt": "2026-12-29T22:01:20.270Z",
+      "missedSweeps": 0
+    },
+    {
+      "id": "agenticaihackathon",
+      "url": "https://luma.com/agenticaihackathon",
+      "provenance": {
+        "kind": "observed",
+        "inputs": [
+          {
+            "file": "data/luma-api.json",
+            "sha256": "20f318ef3a9b0a472ef91eeca87b55aa5623b723d0f3288ff3a373d5e26a410a"
+          }
+        ],
+        "contentSha256": "756e8fb78b26db1b1660a17acf9c5411d8991c5774cdc554d2a8650096a27c30"
+      },
+      "platform": "luma",
+      "category": "hackathon",
+      "adjacentReason": null,
+      "title": "Agentic AI Hackathon",
+      "organizer": "TatianaSF",
+      "venue": null,
+      "city": "San Francisco",
+      "area": "SF",
+      "region": "bay-area",
+      "regionLabel": "Bay Area",
+      "start": "2027-01-14T17:30:00-08:00",
+      "end": "2027-01-15T21:00:00-08:00",
+      "timezone": "America/Los_Angeles",
+      "dateLabel": "JAN 14",
+      "dateDetail": "Thu–Fri · 2 days",
+      "timeUnverified": false,
+      "status": "Open",
+      "prize": "Prizes listed",
+      "tags": [
+        "AI",
+        "Agents"
+      ],
+      "going": 55,
+      "why": "2-day build with judging, demos, team formation, a submission deadline; prizes listed.",
+      "score": 91,
+      "confidence": 94,
+      "scores": {
+        "confidence": 94,
+        "builderValue": 92,
+        "accessibility": 100,
+        "freshness": 70
+      },
+      "discoveredVia": "https://luma.com/tatianasf",
+      "checkedAt": "2026-12-29T22:01:22.008Z",
+      "missedSweeps": 0
+    },
+    {
+      "id": "external-zyrelyx-global-ai-hackathon-devpost-com--d8a189fd",
+      "url": "https://zyrelyx-global-ai-hackathon.devpost.com",
+      "provenance": {
+        "kind": "observed",
+        "inputs": [
+          {
+            "file": "data/devpost-candidates.json",
+            "sha256": "e9b16cc6edd8ad58081a3c06f9ada10e2b2047764164e5f94ae68128491a2fb8"
+          }
+        ],
+        "contentSha256": "7201b26616feebc6054d3a03cba5c835c06dd3ab99c3c0c19a105d2bddf6edc7"
+      },
+      "platform": "external",
+      "category": "hackathon",
+      "adjacentReason": null,
+      "title": "Zyrelyx Global AI Hackathon",
+      "organizer": "Zyrelyx",
+      "venue": null,
+      "city": null,
+      "area": "Online",
+      "region": "online",
+      "regionLabel": "Online",
+      "start": "2026-12-01T00:00:00-08:00",
+      "end": "2026-12-31T23:59:00-08:00",
+      "timezone": "America/Los_Angeles",
+      "dateLabel": "DEC 01",
+      "dateDetail": "Time on event page",
+      "timeUnverified": true,
+      "status": "Open",
+      "prize": "$15,000 prizes",
+      "tags": [],
+      "going": 1738,
+      "why": "31-day build with a submission deadline; $15,000 prizes.",
+      "score": 90,
+      "confidence": 94,
+      "scores": {
+        "confidence": 94,
+        "builderValue": 80,
+        "accessibility": 92,
+        "freshness": 96
+      },
+      "discoveredVia": "https://devpost.com/api/hackathons",
+      "checkedAt": "2026-12-29T22:10:13.512Z",
+      "missedSweeps": 0
+    },
+    {
+      "id": "external-dorahacks-io-hackathon-visionpsy-b6a4ac2d",
+      "url": "https://dorahacks.io/hackathon/visionpsy/",
+      "provenance": {
+        "kind": "observed",
+        "inputs": [
+          {
+            "file": "data/dorahacks-candidates.json",
+            "sha256": "5018068578e70cc421c610d3855be9244a0693008579227ba0ceaae61718389c"
+          }
+        ],
+        "contentSha256": "4d64fe361aba37502e5789da184556c2dc139190e2988966a1a3a8c466a5fe81"
+      },
+      "platform": "external",
+      "category": "hackathon",
+      "adjacentReason": null,
+      "title": "VisionPsy Hackathon: Build Agents That See",
+      "organizer": "Tether",
+      "venue": null,
+      "city": null,
+      "area": "Online",
+      "region": "online",
+      "regionLabel": "Online",
+      "start": "2026-12-18T01:53:00-08:00",
+      "end": "2027-01-17T08:00:00-08:00",
+      "timezone": "America/Los_Angeles",
+      "dateLabel": "DEC 18",
+      "dateDetail": "Time on event page",
+      "timeUnverified": true,
+      "status": "Open",
+      "prize": "$2,750 prizes",
+      "tags": [
+        "Agents"
+      ],
+      "going": 539,
+      "why": "31-day build; $2,750 prizes.",
+      "score": 90,
+      "confidence": 94,
+      "scores": {
+        "confidence": 94,
+        "builderValue": 80,
+        "accessibility": 92,
+        "freshness": 96
+      },
+      "discoveredVia": "https://dorahacks.io/hackathon",
+      "checkedAt": "2026-12-29T22:10:43.071Z",
+      "missedSweeps": 0
+    },
+    {
+      "id": "anthropic-postman-SF-hackathon",
+      "url": "https://luma.com/anthropic-postman-SF-hackathon",
+      "provenance": {
+        "kind": "observed",
+        "inputs": [
+          {
+            "file": "data/luma-api.json",
+            "sha256": "20f318ef3a9b0a472ef91eeca87b55aa5623b723d0f3288ff3a373d5e26a410a"
+          }
+        ],
+        "contentSha256": "a94c738bddf0af4c99dcf23cb168c324a537e13b6b796126e837d0b411d610be"
+      },
+      "platform": "luma",
+      "category": "hackathon",
+      "adjacentReason": null,
+      "title": "Agents & APIs Hackathon - Postman x Anthropic",
+      "organizer": "Postman Developer Events",
+      "venue": null,
+      "city": "San Francisco",
+      "area": "SF",
+      "region": "bay-area",
+      "regionLabel": "Bay Area",
+      "start": "2027-01-29T09:30:00-08:00",
+      "end": "2027-01-29T19:00:00-08:00",
+      "timezone": "America/Los_Angeles",
+      "dateLabel": "JAN 29",
+      "dateDetail": "Fri · 9:30am–7pm",
+      "timeUnverified": false,
+      "status": "Open",
+      "prize": "$20,000+ cash",
+      "tags": [
+        "AI",
+        "Agents"
+      ],
+      "going": 0,
+      "why": "10-hour build with judging, demos, team formation; $20,000+ cash.",
+      "score": 89,
+      "confidence": 94,
+      "scores": {
+        "confidence": 94,
+        "builderValue": 94,
+        "accessibility": 100,
+        "freshness": 55
+      },
+      "discoveredVia": "https://api.lu.ma/calendar/get-items",
+      "checkedAt": "2026-12-02T12:48:43.109Z",
+      "missedSweeps": 0
+    },
+    {
+      "id": "6dpnq6rm",
+      "url": "https://luma.com/6dpnq6rm",
+      "provenance": {
+        "kind": "observed",
+        "inputs": [
+          {
+            "file": "data/luma-api.json",
+            "sha256": "20f318ef3a9b0a472ef91eeca87b55aa5623b723d0f3288ff3a373d5e26a410a"
+          }
+        ],
+        "contentSha256": "05f07fb0514165bc93220a7fcc88febfadb3e90daf2491ac5e747994d7a4f3a4"
+      },
+      "platform": "luma",
+      "category": "hackathon",
+      "adjacentReason": null,
+      "title": "HACK THE MEMORY",
+      "organizer": "RocketRide",
+      "venue": null,
+      "city": null,
+      "area": "Online",
+      "region": "online",
+      "regionLabel": "Online",
+      "start": "2027-01-08T12:00:00-08:00",
+      "end": "2027-01-08T21:30:00-08:00",
+      "timezone": "America/Los_Angeles",
+      "dateLabel": "JAN 08",
+      "dateDetail": "Fri · 12pm–9:30pm",
+      "timeUnverified": false,
+      "status": "Open",
+      "prize": "Prizes listed",
+      "tags": [],
+      "going": 39,
+      "why": "10-hour build with demos, team formation; prizes listed.",
+      "score": 88,
+      "confidence": 94,
+      "scores": {
+        "confidence": 94,
+        "builderValue": 79,
+        "accessibility": 92,
+        "freshness": 84
+      },
+      "discoveredVia": "https://luma.com/6dpnq6rm",
+      "checkedAt": "2026-12-29T22:01:22.269Z",
+      "missedSweeps": 0
+    },
+    {
+      "id": "telem-9k55",
+      "url": "https://luma.com/telem-9k55",
+      "provenance": {
+        "kind": "observed",
+        "inputs": [
+          {
+            "file": "data/luma-api.json",
+            "sha256": "20f318ef3a9b0a472ef91eeca87b55aa5623b723d0f3288ff3a373d5e26a410a"
+          }
+        ],
+        "contentSha256": "5faa43005414dd18544eb2c556269c1529ecaeca16eb291024a57f31983e80f5"
+      },
+      "platform": "luma",
+      "category": "hackathon",
+      "adjacentReason": null,
+      "title": "Hack the Web",
+      "organizer": "Telem AI Events",
+      "venue": null,
+      "city": "San Francisco",
+      "area": "SF",
+      "region": "bay-area",
+      "regionLabel": "Bay Area",
+      "start": "2027-02-19T10:00:00-08:00",
+      "end": "2027-02-19T18:00:00-08:00",
+      "timezone": "America/Los_Angeles",
+      "dateLabel": "FEB 19",
+      "dateDetail": "Fri · 10am–6pm",
+      "timeUnverified": false,
+      "status": "Open",
+      "prize": "$1000 cash",
+      "tags": [
+        "Agents",
+        "Infra"
+      ],
+      "going": 0,
+      "why": "8-hour build with judging, demos, team formation, a submission deadline; $1000 cash.",
+      "score": 88,
+      "confidence": 94,
+      "scores": {
+        "confidence": 94,
+        "builderValue": 88,
+        "accessibility": 100,
+        "freshness": 55
+      },
+      "discoveredVia": "https://api.lu.ma/calendar/get-items",
+      "checkedAt": "2026-12-29T22:01:15.389Z",
+      "missedSweeps": 0
+    },
+    {
+      "id": "zxpdxy3k",
+      "url": "https://luma.com/zxpdxy3k",
+      "provenance": {
+        "kind": "observed",
+        "inputs": [
+          {
+            "file": "data/luma-api.json",
+            "sha256": "20f318ef3a9b0a472ef91eeca87b55aa5623b723d0f3288ff3a373d5e26a410a"
+          }
+        ],
+        "contentSha256": "a9a20a40868b8e2557dc147475f0bedcf7de60934fc61f06dac9ecfd0e0e6806"
+      },
+      "platform": "luma",
+      "category": "hackathon",
+      "adjacentReason": null,
+      "title": "LPC Hacks",
+      "organizer": "LPChacks",
+      "venue": "Las Positas College",
+      "city": "Livermore",
+      "area": "East Bay",
+      "region": "bay-area",
+      "regionLabel": "Bay Area",
+      "start": "2027-02-20T10:00:00-08:00",
+      "end": "2027-02-20T18:00:00-08:00",
+      "timezone": "America/Los_Angeles",
+      "dateLabel": "FEB 20",
+      "dateDetail": "Sat · 10am–6pm",
+      "timeUnverified": false,
+      "status": "Open",
+      "prize": "Prizes listed",
+      "tags": [
+        "Tech"
+      ],
+      "going": 65,
+      "why": "8-hour build with judging, team formation; prizes listed.",
+      "score": 88,
+      "confidence": 94,
+      "scores": {
+        "confidence": 94,
+        "builderValue": 92,
+        "accessibility": 95,
+        "freshness": 55
+      },
+      "discoveredVia": "https://luma.com/discover/sf/tech",
+      "checkedAt": "2026-12-29T22:01:22.489Z",
+      "missedSweeps": 0
+    },
+    {
+      "id": "g2ki3p8k",
+      "url": "https://luma.com/g2ki3p8k",
+      "provenance": {
+        "kind": "observed",
+        "inputs": [
+          {
+            "file": "data/luma-api.json",
+            "sha256": "20f318ef3a9b0a472ef91eeca87b55aa5623b723d0f3288ff3a373d5e26a410a"
+          }
+        ],
+        "contentSha256": "46d7c9a35645908ee349eded3e8af18130cb17e6bc9c511a47879d16984ac0a2"
+      },
+      "platform": "luma",
+      "category": "hackathon",
+      "adjacentReason": null,
+      "title": "GrandHacks Overnight Hackathon",
+      "organizer": "Personal",
+      "venue": null,
+      "city": "San Francisco",
+      "area": "SF",
+      "region": "bay-area",
+      "regionLabel": "Bay Area",
+      "start": "2027-06-12T08:30:00-07:00",
+      "end": "2027-06-13T13:00:00-07:00",
+      "timezone": "America/Los_Angeles",
+      "dateLabel": "JUN 12",
+      "dateDetail": "Sat–Sun · 2 days",
+      "timeUnverified": false,
+      "status": "Open",
+      "prize": "$10,000+ prizes",
+      "tags": [
+        "Tech"
+      ],
+      "going": 7,
+      "why": "2-day build with judging, team formation; $10,000+ prizes.",
+      "score": 88,
+      "confidence": 94,
+      "scores": {
+        "confidence": 94,
+        "builderValue": 99,
+        "accessibility": 100,
+        "freshness": 40
+      },
+      "discoveredVia": "https://api.lu.ma/calendar/get-items",
+      "checkedAt": "2026-12-29T22:01:16.175Z",
+      "missedSweeps": 0
+    },
+    {
+      "id": "hacknight-secured-agents",
+      "url": "https://luma.com/hacknight-secured-agents",
+      "provenance": {
+        "kind": "observed",
+        "inputs": [
+          {
+            "file": "data/luma-api.json",
+            "sha256": "20f318ef3a9b0a472ef91eeca87b55aa5623b723d0f3288ff3a373d5e26a410a"
+          }
+        ],
+        "contentSha256": "d3f7154b8b608dc66a060348c3a508cd9d6cbaeb708a38d58920f5439574b65d"
+      },
+      "platform": "luma",
+      "category": "hackathon",
+      "adjacentReason": null,
+      "title": "HackNight - Secured Agents - Members +3",
+      "organizer": "Frontier Tower SF",
+      "venue": "Frontier Tower @ Spaceship 995 Market Street",
+      "city": "San Francisco",
+      "area": "SF",
+      "region": "bay-area",
+      "regionLabel": "Bay Area",
+      "start": "2027-01-26T16:30:00-08:00",
+      "end": "2027-01-26T20:30:00-08:00",
+      "timezone": "America/Los_Angeles",
+      "dateLabel": "JAN 26",
+      "dateDetail": "Tue · 4:30pm–8:30pm",
+      "timeUnverified": false,
+      "status": "Open",
+      "prize": "Prizes listed",
+      "tags": [
+        "AI",
+        "Agents"
+      ],
+      "going": 0,
+      "why": "4-hour build with judging, demos, team formation; prizes listed.",
+      "score": 87,
+      "confidence": 94,
+      "scores": {
+        "confidence": 94,
+        "builderValue": 77,
+        "accessibility": 100,
+        "freshness": 70
+      },
+      "discoveredVia": "https://api.lu.ma/calendar/get-items",
+      "checkedAt": "2026-12-29T22:01:18.809Z",
+      "missedSweeps": 0
+    },
+    {
+      "id": "sxb7ae0h",
+      "url": "https://luma.com/sxb7ae0h",
+      "provenance": {
+        "kind": "observed",
+        "inputs": [
+          {
+            "file": "data/eventbrite-candidates.json",
+            "sha256": "1f680f2f9f686993899b871e917d325f1afac3cc2f87b092c9dc01a037c92bf5"
+          },
+          {
+            "file": "data/luma-api.json",
+            "sha256": "20f318ef3a9b0a472ef91eeca87b55aa5623b723d0f3288ff3a373d5e26a410a"
+          }
+        ],
+        "contentSha256": "27160a35749b8093b5822f828806a6803e2e63c33ba0a9ba49e5f2af39a54237"
+      },
+      "platform": "luma",
+      "category": "hackathon",
+      "adjacentReason": null,
+      "title": "AI Genesis Hacks 2027",
+      "organizer": "Ragavardhini pattangi",
+      "venue": "San José State University",
+      "city": "San Jose",
+      "area": "South Bay",
+      "region": "bay-area",
+      "regionLabel": "Bay Area",
+      "start": "2027-02-13T08:30:00-08:00",
+      "end": "2027-02-13T19:30:00-08:00",
+      "timezone": "America/Los_Angeles",
+      "dateLabel": "FEB 13",
+      "dateDetail": "Sat · 8:30am–7:30pm",
+      "timeUnverified": false,
+      "status": "Open",
+      "prize": "Prizes listed",
+      "tags": [
+        "AI"
+      ],
+      "going": 109,
+      "why": "11-hour build with judging, team formation, a submission deadline; prizes listed.",
+      "score": 87,
+      "confidence": 94,
+      "scores": {
+        "confidence": 94,
+        "builderValue": 92,
+        "accessibility": 92,
+        "freshness": 55
+      },
+      "discoveredVia": "https://cerebralvalley.ai/events?locations=BAY_AREA&type=HACKATHON",
+      "checkedAt": "2026-12-29T22:01:22.741Z",
+      "missedSweeps": 0
+    },
+    {
+      "id": "flkqiur5",
+      "url": "https://luma.com/flkqiur5",
+      "provenance": {
+        "kind": "observed",
+        "inputs": [
+          {
+            "file": "data/luma-api.json",
+            "sha256": "20f318ef3a9b0a472ef91eeca87b55aa5623b723d0f3288ff3a373d5e26a410a"
+          }
+        ],
+        "contentSha256": "a02733d82a7dc55efbf17a1ae245a10a21e999b1250b459f1287497c48f250f6"
+      },
+      "platform": "luma",
+      "category": "hackathon",
+      "adjacentReason": null,
+      "title": "Agentic AI Hackathon",
+      "organizer": "TatianaSF",
+      "venue": null,
+      "city": "San Francisco",
+      "area": "SF",
+      "region": "bay-area",
+      "regionLabel": "Bay Area",
+      "start": "2027-03-25T17:30:00-07:00",
+      "end": "2027-03-26T21:00:00-07:00",
+      "timezone": "America/Los_Angeles",
+      "dateLabel": "MAR 25",
+      "dateDetail": "Thu–Fri · 2 days",
+      "timeUnverified": false,
+      "status": "Open",
+      "prize": "Prizes listed",
+      "tags": [
+        "AI",
+        "Agents"
+      ],
+      "going": 2,
+      "why": "2-day build with judging, demos, team formation, a submission deadline; prizes listed.",
+      "score": 87,
+      "confidence": 94,
+      "scores": {
+        "confidence": 94,
+        "builderValue": 92,
+        "accessibility": 100,
+        "freshness": 40
+      },
+      "discoveredVia": "https://luma.com/tatianasf",
+      "checkedAt": "2026-12-29T22:01:22.986Z",
+      "missedSweeps": 0
+    },
+    {
+      "id": "securityhack",
+      "url": "https://luma.com/securityhack",
+      "provenance": {
+        "kind": "observed",
+        "inputs": [
+          {
+            "file": "data/luma-api.json",
+            "sha256": "20f318ef3a9b0a472ef91eeca87b55aa5623b723d0f3288ff3a373d5e26a410a"
+          }
+        ],
+        "contentSha256": "9c5d2a201928ab0b7004f4581495cc33c9ac7fc678598d01a5d6ac68f5f318b5"
+      },
+      "platform": "luma",
+      "category": "hackathon",
+      "adjacentReason": null,
+      "title": "AI Security & Encryption Hack",
+      "organizer": "Capgemini Applied Innovation Exchange, San Francisco",
+      "venue": null,
+      "city": "San Francisco",
+      "area": "SF",
+      "region": "bay-area",
+      "regionLabel": "Bay Area",
+      "start": "2027-01-15T09:00:00-08:00",
+      "end": "2027-01-15T19:00:00-08:00",
+      "timezone": "America/Los_Angeles",
+      "dateLabel": "JAN 15",
+      "dateDetail": "Fri · 9am–7pm",
+      "timeUnverified": false,
+      "status": "Open",
+      "prize": "Not listed",
+      "tags": [
+        "AI",
+        "Token economy"
+      ],
+      "going": 0,
+      "why": "10-hour build with judging, demos, team formation, a submission deadline.",
+      "score": 86,
+      "confidence": 94,
+      "scores": {
+        "confidence": 94,
+        "builderValue": 73,
+        "accessibility": 100,
+        "freshness": 70
+      },
+      "discoveredVia": "https://api.lu.ma/calendar/get-items",
+      "checkedAt": "2026-12-29T22:01:13.500Z",
+      "missedSweeps": 0
+    },
+    {
+      "id": "physicalhack",
+      "url": "https://luma.com/physicalhack",
+      "provenance": {
+        "kind": "observed",
+        "inputs": [
+          {
+            "file": "data/luma-api.json",
+            "sha256": "20f318ef3a9b0a472ef91eeca87b55aa5623b723d0f3288ff3a373d5e26a410a"
+          }
+        ],
+        "contentSha256": "16bb012618795b40e53dede6b37b3f953d2c3d42f64b497cd4fa75d2d6472e90"
+      },
+      "platform": "luma",
+      "category": "hackathon",
+      "adjacentReason": null,
+      "title": "Physical AI Hack",
+      "organizer": "tokens&",
+      "venue": null,
+      "city": "San Francisco",
+      "area": "SF",
+      "region": "bay-area",
+      "regionLabel": "Bay Area",
+      "start": "2027-01-16T09:30:00-08:00",
+      "end": "2027-01-16T19:30:00-08:00",
+      "timezone": "America/Los_Angeles",
+      "dateLabel": "JAN 16",
+      "dateDetail": "Sat · 9:30am–7:30pm",
+      "timeUnverified": false,
+      "status": "Open",
+      "prize": "Not listed",
+      "tags": [
+        "AI",
+        "Token economy"
+      ],
+      "going": 0,
+      "why": "10-hour build with judging, demos, team formation, a submission deadline.",
+      "score": 86,
+      "confidence": 94,
+      "scores": {
+        "confidence": 94,
+        "builderValue": 73,
+        "accessibility": 100,
+        "freshness": 70
+      },
+      "discoveredVia": "https://api.lu.ma/calendar/get-items",
+      "checkedAt": "2026-12-29T22:01:15.195Z",
+      "missedSweeps": 0
+    },
+    {
+      "id": "7mabba7v",
+      "url": "https://luma.com/7mabba7v",
+      "provenance": {
+        "kind": "observed",
+        "inputs": [
+          {
+            "file": "data/luma-api.json",
+            "sha256": "20f318ef3a9b0a472ef91eeca87b55aa5623b723d0f3288ff3a373d5e26a410a"
+          }
+        ],
+        "contentSha256": "bdbbe91474730f4b43e9ec55fdaedfa3b8d84c413d56f5b1fc5520d048eb04e1"
+      },
+      "platform": "luma",
+      "category": "hackathon",
+      "adjacentReason": null,
+      "title": "SF Enterprise Hackthon 3.0",
+      "organizer": "Devnovate",
+      "venue": null,
+      "city": "San Francisco",
+      "area": "SF",
+      "region": "bay-area",
+      "regionLabel": "Bay Area",
+      "start": "2027-01-21T09:30:00-08:00",
+      "end": "2027-01-21T19:00:00-08:00",
+      "timezone": "America/Los_Angeles",
+      "dateLabel": "JAN 21",
+      "dateDetail": "Thu · 9:30am–7pm",
+      "timeUnverified": false,
+      "status": "Approval",
+      "prize": "Prizes listed",
+      "tags": [
+        "AI"
+      ],
+      "going": 3,
+      "why": "10-hour build with judging, demos, team formation, a submission deadline; prizes listed.",
+      "score": 86,
+      "confidence": 94,
+      "scores": {
+        "confidence": 94,
+        "builderValue": 87,
+        "accessibility": 82,
+        "freshness": 70
+      },
+      "discoveredVia": "https://api.lu.ma/calendar/get-items",
+      "checkedAt": "2026-12-29T22:01:20.771Z",
+      "missedSweeps": 0
+    },
+    {
+      "id": "jslnmugk",
+      "url": "https://luma.com/jslnmugk",
+      "provenance": {
+        "kind": "observed",
+        "inputs": [
+          {
+            "file": "data/luma-api.json",
+            "sha256": "20f318ef3a9b0a472ef91eeca87b55aa5623b723d0f3288ff3a373d5e26a410a"
+          }
+        ],
+        "contentSha256": "426a6fd1f89e928da7d15891cab21cc4b183a07bde1d56f83931b20886ca7873"
+      },
+      "platform": "luma",
+      "category": "hackathon",
+      "adjacentReason": null,
+      "title": "Zero-Human Company Hackathon by Terac",
+      "organizer": "Terac",
+      "venue": "Humanmade",
+      "city": "San Francisco",
+      "area": "SF",
+      "region": "bay-area",
+      "regionLabel": "Bay Area",
+      "start": "2027-01-23T08:30:00-08:00",
+      "end": "2027-01-23T20:30:00-08:00",
+      "timezone": "America/Los_Angeles",
+      "dateLabel": "JAN 23",
+      "dateDetail": "Sat · 8:30am–8:30pm",
+      "timeUnverified": false,
+      "status": "Approval",
+      "prize": "Not listed",
+      "tags": [
+        "AI"
+      ],
+      "going": null,
+      "why": "12-hour build with judging, team formation.",
+      "score": 86,
+      "confidence": 94,
+      "scores": {
+        "confidence": 94,
+        "builderValue": 84,
+        "accessibility": 82,
+        "freshness": 70
+      },
+      "discoveredVia": "https://cerebralvalley.ai/events?locations=BAY_AREA&type=HACKATHON",
+      "checkedAt": "2026-12-29T22:01:23.254Z",
+      "missedSweeps": 0
+    },
+    {
+      "id": "g2b20h2b",
+      "url": "https://luma.com/g2b20h2b",
+      "provenance": {
+        "kind": "observed",
+        "inputs": [
+          {
+            "file": "data/luma-api.json",
+            "sha256": "20f318ef3a9b0a472ef91eeca87b55aa5623b723d0f3288ff3a373d5e26a410a"
+          }
+        ],
+        "contentSha256": "67475aeb784e046b04cdb318699534d358cc3d8bd8133c652cd00956f1bf977c"
+      },
+      "platform": "luma",
+      "category": "hackathon",
+      "adjacentReason": null,
+      "title": "Earth Hacks 2027 - Stripe x Base44",
+      "organizer": "CodeStarters",
+      "venue": "400 Alabama St",
+      "city": "San Francisco",
+      "area": "SF",
+      "region": "bay-area",
+      "regionLabel": "Bay Area",
+      "start": "2027-01-23T09:00:00-08:00",
+      "end": "2027-01-23T20:30:00-08:00",
+      "timezone": "America/Los_Angeles",
+      "dateLabel": "JAN 23",
+      "dateDetail": "Sat · 9am–8:30pm",
+      "timeUnverified": false,
+      "status": "Approval",
+      "prize": "Not listed",
+      "tags": [
+        "Tech"
+      ],
+      "going": 301,
+      "why": "12-hour build with judging, team formation.",
+      "score": 86,
+      "confidence": 94,
+      "scores": {
+        "confidence": 94,
+        "builderValue": 84,
+        "accessibility": 82,
+        "freshness": 70
+      },
+      "discoveredVia": "https://api.lu.ma/calendar/get-items",
+      "checkedAt": "2026-12-29T22:01:11.941Z",
+      "missedSweeps": 0
+    },
+    {
+      "id": "sfxmit-peptides-staged",
+      "url": "https://luma.com/sfxmit-peptides-staged",
+      "provenance": {
+        "kind": "observed",
+        "inputs": [
+          {
+            "file": "data/luma-api.json",
+            "sha256": "20f318ef3a9b0a472ef91eeca87b55aa5623b723d0f3288ff3a373d5e26a410a"
+          }
+        ],
+        "contentSha256": "15056b3c3d965913748a16b00d19ce5bb05054db6ffc4aa4c6306a02d8538084"
+      },
+      "platform": "luma",
+      "category": "hackathon",
+      "adjacentReason": null,
+      "title": "SF × MIT Hack Day: Peptides - Claims vs Evidence",
+      "organizer": "Ascension - by AGI House SF",
+      "venue": null,
+      "city": "San Francisco",
+      "area": "SF",
+      "region": "bay-area",
+      "regionLabel": "Bay Area",
+      "start": "2027-01-23T10:00:00-08:00",
+      "end": "2027-01-23T20:00:00-08:00",
+      "timezone": "America/Los_Angeles",
+      "dateLabel": "JAN 23",
+      "dateDetail": "Sat · 10am–8pm",
+      "timeUnverified": false,
+      "status": "Open",
+      "prize": "Not listed",
+      "tags": [
+        "AI"
+      ],
+      "going": 0,
+      "why": "10-hour build with demos, team formation.",
+      "score": 86,
+      "confidence": 94,
+      "scores": {
+        "confidence": 94,
+        "builderValue": 70,
+        "accessibility": 100,
+        "freshness": 70
+      },
+      "discoveredVia": "https://luma.com/rsihouse",
+      "checkedAt": "2026-12-29T22:01:23.523Z",
+      "missedSweeps": 0
+    },
+    {
+      "id": "z93jj7oa",
+      "url": "https://luma.com/z93jj7oa",
+      "provenance": {
+        "kind": "observed",
+        "inputs": [
+          {
+            "file": "data/luma-api.json",
+            "sha256": "20f318ef3a9b0a472ef91eeca87b55aa5623b723d0f3288ff3a373d5e26a410a"
+          }
+        ],
+        "contentSha256": "066beca7eab782b3eea88e9e8fcb2ebe3c303feafca9b58becb9860521e80ac3"
+      },
+      "platform": "luma",
+      "category": "hackathon",
+      "adjacentReason": null,
+      "title": "Mission Control Hackathon",
+      "organizer": "Spacefast",
+      "venue": null,
+      "city": "San Francisco",
+      "area": "SF",
+      "region": "bay-area",
+      "regionLabel": "Bay Area",
+      "start": "2027-01-09T10:00:00-08:00",
+      "end": "2027-01-09T17:00:00-08:00",
+      "timezone": "America/Los_Angeles",
+      "dateLabel": "JAN 09",
+      "dateDetail": "Sat · 10am–5pm",
+      "timeUnverified": false,
+      "status": "Open",
+      "prize": "Not listed",
+      "tags": [
+        "AI"
+      ],
+      "going": 63,
+      "why": "7-hour build.",
+      "score": 85,
+      "confidence": 94,
+      "scores": {
+        "confidence": 94,
+        "builderValue": 60,
+        "accessibility": 100,
+        "freshness": 84
+      },
+      "discoveredVia": "https://cerebralvalley.ai/events?locations=BAY_AREA&type=HACKATHON",
+      "checkedAt": "2026-12-15T22:28:34.060Z",
+      "missedSweeps": 0
+    },
+    {
+      "id": "equitech-hackathon-01-12-27",
+      "url": "https://luma.com/equitech-hackathon-01-12-27",
+      "provenance": {
+        "kind": "observed",
+        "inputs": [
+          {
+            "file": "data/luma-api.json",
+            "sha256": "20f318ef3a9b0a472ef91eeca87b55aa5623b723d0f3288ff3a373d5e26a410a"
+          }
+        ],
+        "contentSha256": "6a34973d47d98b3316e0fa89f3a8fe8c4e63850b6400bcebc7a6f01fc0ab52e9"
+      },
+      "platform": "luma",
+      "category": "hackathon",
+      "adjacentReason": null,
+      "title": "Monthly Hackathon: AI Agent Hackathon Series",
+      "organizer": "Equitech AI - Silicon Valley",
+      "venue": "135 Constitution Dr",
+      "city": "Menlo Park",
+      "area": "Peninsula",
+      "region": "bay-area",
+      "regionLabel": "Bay Area",
+      "start": "2027-01-12T13:30:00-08:00",
+      "end": "2027-01-12T17:00:00-08:00",
+      "timezone": "America/Los_Angeles",
+      "dateLabel": "JAN 12",
+      "dateDetail": "Tue · 1:30pm–5pm",
+      "timeUnverified": false,
+      "status": "Open",
+      "prize": "Not listed",
+      "tags": [
+        "AI",
+        "Agents"
+      ],
+      "going": 82,
+      "why": "4-hour build with judging, demos, team formation, a submission deadline.",
+      "score": 85,
+      "confidence": 94,
+      "scores": {
+        "confidence": 94,
+        "builderValue": 63,
+        "accessibility": 95,
+        "freshness": 84
+      },
+      "discoveredVia": "https://cerebralvalley.ai/events?locations=BAY_AREA&type=HACKATHON",
+      "checkedAt": "2026-12-29T22:01:24.752Z",
+      "missedSweeps": 0
+    },
+    {
+      "id": "HT27Pitch",
+      "url": "https://luma.com/HT27Pitch",
+      "provenance": {
+        "kind": "observed",
+        "inputs": [
+          {
+            "file": "data/luma-api.json",
+            "sha256": "20f318ef3a9b0a472ef91eeca87b55aa5623b723d0f3288ff3a373d5e26a410a"
+          }
+        ],
+        "contentSha256": "f443fbbd459078944913556f2ca687f125667443bd2cfaf71bd79765447baec3"
+      },
+      "platform": "luma",
+      "category": "hackathon",
+      "adjacentReason": null,
+      "title": "⚕️ HealthTech Week ⚕️ Startup Pitch Competition (@JPM) with MedStartr & Synexis",
+      "organizer": "⚕️SF HealthTech Week⚕️ Events",
+      "venue": "The Foundry SF",
+      "city": "San Francisco",
+      "area": "SF",
+      "region": "bay-area",
+      "regionLabel": "Bay Area",
+      "start": "2027-01-12T17:00:00-08:00",
+      "end": "2027-01-12T20:00:00-08:00",
+      "timezone": "America/Los_Angeles",
+      "dateLabel": "JAN 12",
+      "dateDetail": "Tue · 5pm–8pm",
+      "timeUnverified": false,
+      "status": "Open",
+      "prize": "Not listed",
+      "tags": [],
+      "going": null,
+      "why": "3-hour build with judging, demos.",
+      "score": 85,
+      "confidence": 94,
+      "scores": {
+        "confidence": 94,
+        "builderValue": 68,
+        "accessibility": 100,
+        "freshness": 70
+      },
+      "discoveredVia": "https://cerebralvalley.ai/events?locations=BAY_AREA&type=HACKATHON",
+      "checkedAt": "2026-12-28T10:42:46.049Z",
+      "missedSweeps": 0
+    },
+    {
+      "id": "7oxslbic",
+      "url": "https://luma.com/7oxslbic",
+      "provenance": {
+        "kind": "observed",
+        "inputs": [
+          {
+            "file": "data/luma-api.json",
+            "sha256": "20f318ef3a9b0a472ef91eeca87b55aa5623b723d0f3288ff3a373d5e26a410a"
+          }
+        ],
+        "contentSha256": "a563594f4f71219e29a130ae377e36a4d4e84b22b071380c2ce508bcd5014ed4"
+      },
+      "platform": "luma",
+      "category": "hackathon",
+      "adjacentReason": null,
+      "title": "Exea Labs - All In Hackathon",
+      "organizer": "Wesley Wong",
+      "venue": null,
+      "city": "Pleasanton",
+      "area": "East Bay",
+      "region": "bay-area",
+      "regionLabel": "Bay Area",
+      "start": "2027-01-30T08:30:00-08:00",
+      "end": "2027-01-30T20:30:00-08:00",
+      "timezone": "America/Los_Angeles",
+      "dateLabel": "JAN 30",
+      "dateDetail": "Sat · 8:30am–8:30pm",
+      "timeUnverified": false,
+      "status": "Open",
+      "prize": "$1,900 cash",
+      "tags": [
+        "AI"
+      ],
+      "going": 89,
+      "why": "12-hour build with demos, team formation; $1,900 cash.",
+      "score": 85,
+      "confidence": 94,
+      "scores": {
+        "confidence": 94,
+        "builderValue": 80,
+        "accessibility": 95,
+        "freshness": 55
+      },
+      "discoveredVia": "https://cerebralvalley.ai/events?locations=BAY_AREA&type=HACKATHON",
+      "checkedAt": "2026-12-29T22:01:23.982Z",
+      "missedSweeps": 0
+    },
+    {
+      "id": "deep-l8ri",
+      "url": "https://luma.com/deep-l8ri",
+      "provenance": {
+        "kind": "observed",
+        "inputs": [
+          {
+            "file": "data/luma-api.json",
+            "sha256": "20f318ef3a9b0a472ef91eeca87b55aa5623b723d0f3288ff3a373d5e26a410a"
+          }
+        ],
+        "contentSha256": "dda419824182bf07c67a083ee1d8358e8bbb259ae7db424990d30403e9fd9b30"
+      },
+      "platform": "luma",
+      "category": "hackathon",
+      "adjacentReason": null,
+      "title": "USS Hornet Defense Tech Hackathon",
+      "organizer": "Deep Tech Week",
+      "venue": "707 W Hornet Ave",
+      "city": "Alameda",
+      "area": "East Bay",
+      "region": "bay-area",
+      "regionLabel": "Bay Area",
+      "start": "2027-01-30T09:00:00-08:00",
+      "end": "2027-01-31T22:00:00-08:00",
+      "timezone": "America/Los_Angeles",
+      "dateLabel": "JAN 30",
+      "dateDetail": "Sat–Sun · 2 days",
+      "timeUnverified": false,
+      "status": "Open",
+      "prize": "Not listed",
+      "tags": [
+        "Tech"
+      ],
+      "going": 11,
+      "why": "2-day build with judging, demos, team formation.",
+      "score": 85,
+      "confidence": 94,
+      "scores": {
+        "confidence": 94,
+        "builderValue": 79,
+        "accessibility": 95,
+        "freshness": 55
+      },
+      "discoveredVia": "https://luma.com/deep-tech-week",
+      "checkedAt": "2026-12-29T22:01:24.261Z",
+      "missedSweeps": 0
+    },
+    {
+      "id": "external-dorahacks-io-hackathon-stellar-hacks-full-orbit-09c3b625",
+      "url": "https://dorahacks.io/hackathon/stellar-hacks-full-orbit/",
+      "provenance": {
+        "kind": "observed",
+        "inputs": [
+          {
+            "file": "data/dorahacks-candidates.json",
+            "sha256": "5018068578e70cc421c610d3855be9244a0693008579227ba0ceaae61718389c"
+          }
+        ],
+        "contentSha256": "861d935dfa8a02a202011aa955874f589814ccb5a5306729661da6e1c253bf7a"
+      },
+      "platform": "external",
+      "category": "hackathon",
+      "adjacentReason": null,
+      "title": "Stellar Hacks: Full Orbit",
+      "organizer": "Stellar Development Foundation",
+      "venue": null,
+      "city": null,
+      "area": "Online",
+      "region": "online",
+      "regionLabel": "Online",
+      "start": "2026-12-10T08:00:00-08:00",
+      "end": "2027-01-01T09:00:00-08:00",
+      "timezone": "America/Los_Angeles",
+      "dateLabel": "DEC 10",
+      "dateDetail": "Thu–Fri · 23 days",
+      "timeUnverified": false,
+      "status": "Open",
+      "prize": "$10,000 prizes",
+      "tags": [
+        "Agents"
+      ],
+      "going": 2601,
+      "why": "23-day build; $10,000 prizes.",
+      "score": 84,
+      "confidence": 78,
+      "scores": {
+        "confidence": 78,
+        "builderValue": 80,
+        "accessibility": 92,
+        "freshness": 96
+      },
+      "discoveredVia": "https://dorahacks.io/hackathon",
+      "checkedAt": "2026-12-29T22:10:43.071Z",
+      "missedSweeps": 0
+    },
+    {
+      "id": "external-dorahacks-io-hackathon-bytex-trading-engine-bb098dee",
+      "url": "https://dorahacks.io/hackathon/bytex-trading-engine/",
+      "provenance": {
+        "kind": "observed",
+        "inputs": [
+          {
+            "file": "data/dorahacks-candidates.json",
+            "sha256": "5018068578e70cc421c610d3855be9244a0693008579227ba0ceaae61718389c"
+          }
+        ],
+        "contentSha256": "7be9e83278fbc76837bbdc5396d28182c1cdf6fcb29a1e8f28f05128e45e11fe"
+      },
+      "platform": "external",
+      "category": "hackathon",
+      "adjacentReason": null,
+      "title": "Bytex Open-Source Trading Engine Hackathon",
+      "organizer": "Bytex",
+      "venue": null,
+      "city": null,
+      "area": "Online",
+      "region": "online",
+      "regionLabel": "Online",
+      "start": "2026-12-12T16:00:00-08:00",
+      "end": "2027-01-06T15:59:00-08:00",
+      "timezone": "America/Los_Angeles",
+      "dateLabel": "DEC 12",
+      "dateDetail": "Sat–Wed · 26 days",
+      "timeUnverified": false,
+      "status": "Open",
+      "prize": "$1,500 prizes",
+      "tags": [],
+      "going": 780,
+      "why": "25-day build; $1,500 prizes.",
+      "score": 84,
+      "confidence": 78,
+      "scores": {
+        "confidence": 78,
+        "builderValue": 80,
+        "accessibility": 92,
+        "freshness": 96
+      },
+      "discoveredVia": "https://dorahacks.io/hackathon",
+      "checkedAt": "2026-12-29T22:10:43.071Z",
+      "missedSweeps": 0
+    },
+    {
+      "id": "external-dorahacks-io-hackathon-solieum-testnet-bounty-ffd625c9",
+      "url": "https://dorahacks.io/hackathon/solieum-testnet-bounty/",
+      "provenance": {
+        "kind": "observed",
+        "inputs": [
+          {
+            "file": "data/dorahacks-candidates.json",
+            "sha256": "5018068578e70cc421c610d3855be9244a0693008579227ba0ceaae61718389c"
+          }
+        ],
+        "contentSha256": "bda69b36ab8cf104911419ec4d8e2b6057f0ee7e06f396fef7aca6319bbc4446"
+      },
+      "platform": "external",
+      "category": "hackathon",
+      "adjacentReason": null,
+      "title": "Solieum - Solana Layer2 Testnet Builder Bounty",
+      "organizer": "Solieum",
+      "venue": null,
+      "city": null,
+      "area": "Online",
+      "region": "online",
+      "regionLabel": "Online",
+      "start": "2026-12-23T07:30:00-08:00",
+      "end": "2027-01-25T10:29:00-08:00",
+      "timezone": "America/Los_Angeles",
+      "dateLabel": "DEC 23",
+      "dateDetail": "Wed–Mon · 34 days",
+      "timeUnverified": false,
+      "status": "Open",
+      "prize": "$300 prizes",
+      "tags": [],
+      "going": 122,
+      "why": "34-day build; $300 prizes.",
+      "score": 84,
+      "confidence": 78,
+      "scores": {
+        "confidence": 78,
+        "builderValue": 80,
+        "accessibility": 92,
+        "freshness": 96
+      },
+      "discoveredVia": "https://dorahacks.io/hackathon",
+      "checkedAt": "2026-12-29T22:10:43.071Z",
+      "missedSweeps": 0
+    },
+    {
+      "id": "vikzbuyz",
+      "url": "https://luma.com/vikzbuyz",
+      "provenance": {
+        "kind": "observed",
+        "inputs": [
+          {
+            "file": "data/luma-api.json",
+            "sha256": "20f318ef3a9b0a472ef91eeca87b55aa5623b723d0f3288ff3a373d5e26a410a"
+          }
+        ],
+        "contentSha256": "738bbb6aeb27281f766e59170858be864ba93caf7748dbb2027da2b75cbbfb58"
+      },
+      "platform": "luma",
+      "category": "hackathon",
+      "adjacentReason": null,
+      "title": "GSE's IRW Hackathon",
+      "organizer": "Samuel Enrique Camacho",
+      "venue": "Stanford University - Graduate School of Education",
+      "city": "Stanford",
+      "area": "Peninsula",
+      "region": "bay-area",
+      "regionLabel": "Bay Area",
+      "start": "2027-02-25T17:00:00-08:00",
+      "end": "2027-02-26T18:00:00-08:00",
+      "timezone": "America/Los_Angeles",
+      "dateLabel": "FEB 25",
+      "dateDetail": "Thu–Fri · 2 days",
+      "timeUnverified": false,
+      "status": "Open",
+      "prize": "Prizes listed",
+      "tags": [
+        "Tech"
+      ],
+      "going": 10,
+      "why": "2-day build; prizes listed.",
+      "score": 84,
+      "confidence": 94,
+      "scores": {
+        "confidence": 94,
+        "builderValue": 78,
+        "accessibility": 95,
+        "freshness": 55
+      },
+      "discoveredVia": "https://luma.com/discover/sf/tech",
+      "checkedAt": "2026-12-29T22:01:24.488Z",
+      "missedSweeps": 0
+    },
+    {
+      "id": "76vrdyux",
+      "url": "https://luma.com/76vrdyux",
+      "provenance": {
+        "kind": "observed",
+        "inputs": [
+          {
+            "file": "data/luma-api.json",
+            "sha256": "20f318ef3a9b0a472ef91eeca87b55aa5623b723d0f3288ff3a373d5e26a410a"
+          }
+        ],
+        "contentSha256": "a5d7f007fa9d06ab4e90e366d358d6142f399c288f61f7b459ae8965a33f464c"
+      },
+      "platform": "luma",
+      "category": "hackathon",
+      "adjacentReason": null,
+      "title": "OffScript — Bay Area Hackathon",
+      "organizer": "Personal",
+      "venue": null,
+      "city": "San Francisco",
+      "area": "SF",
+      "region": "bay-area",
+      "regionLabel": "Bay Area",
+      "start": "2027-02-07T09:00:00-08:00",
+      "end": "2027-02-07T18:00:00-08:00",
+      "timezone": "America/Los_Angeles",
+      "dateLabel": "FEB 07",
+      "dateDetail": "Sun · 9am–6pm",
+      "timeUnverified": false,
+      "status": "Approval",
+      "prize": "Prizes listed",
+      "tags": [
+        "Tech"
+      ],
+      "going": 0,
+      "why": "9-hour build; prizes listed.",
+      "score": 83,
+      "confidence": 94,
+      "scores": {
+        "confidence": 94,
+        "builderValue": 84,
+        "accessibility": 82,
+        "freshness": 55
+      },
+      "discoveredVia": "https://api.lu.ma/calendar/get-items",
+      "checkedAt": "2026-12-29T22:01:14.888Z",
+      "missedSweeps": 0
+    },
+    {
+      "id": "external-dorahacks-io-hackathon-algobharat-regional-hack-893d334e",
+      "url": "https://dorahacks.io/hackathon/algobharat-regional-hack/",
+      "provenance": {
+        "kind": "observed",
+        "inputs": [
+          {
+            "file": "data/dorahacks-candidates.json",
+            "sha256": "5018068578e70cc421c610d3855be9244a0693008579227ba0ceaae61718389c"
+          }
+        ],
+        "contentSha256": "071a0c58b99765b50d040a0e973a84ad3c3a5a3781748f3a96967d4021b39aaf"
+      },
+      "platform": "external",
+      "category": "hackathon",
+      "adjacentReason": null,
+      "title": "AlgoBharat Regional Hackathons",
+      "organizer": "Algorand",
+      "venue": null,
+      "city": null,
+      "area": "Online",
+      "region": "online",
+      "regionLabel": "Online",
+      "start": "2026-03-19T11:30:00-07:00",
+      "end": "2026-12-31T10:29:00-08:00",
+      "timezone": "America/Los_Angeles",
+      "dateLabel": "MAR 19",
+      "dateDetail": "Thu–Thu · 288 days",
+      "timeUnverified": false,
+      "status": "Open",
+      "prize": "Prizes listed",
+      "tags": [
+        "Agents"
+      ],
+      "going": 306,
+      "why": "287-day build; prizes listed.",
+      "score": 82,
+      "confidence": 78,
+      "scores": {
+        "confidence": 78,
+        "builderValue": 73,
+        "accessibility": 92,
+        "freshness": 96
+      },
+      "discoveredVia": "https://dorahacks.io/hackathon",
+      "checkedAt": "2026-12-29T22:10:43.071Z",
+      "missedSweeps": 0
+    },
+    {
+      "id": "external-dorahacks-io-hackathon-sshackerteam-7442c328",
+      "url": "https://dorahacks.io/hackathon/sshackerteam/",
+      "provenance": {
+        "kind": "observed",
+        "inputs": [
+          {
+            "file": "data/dorahacks-candidates.json",
+            "sha256": "5018068578e70cc421c610d3855be9244a0693008579227ba0ceaae61718389c"
+          }
+        ],
+        "contentSha256": "9b688515494d41ae5f5997862b87e10053b585b353ef4d6d199ed8ad001b5332"
+      },
+      "platform": "external",
+      "category": "hackathon",
+      "adjacentReason": null,
+      "title": "Cybersecurity & AI Global Challenge 2.0 (2027)",
+      "organizer": "M/s SS HACKER TEAM",
+      "venue": null,
+      "city": null,
+      "area": "Online",
+      "region": "online",
+      "regionLabel": "Online",
+      "start": "2026-12-25T10:29:00-08:00",
+      "end": "2027-05-09T21:30:00-07:00",
+      "timezone": "America/Los_Angeles",
+      "dateLabel": "DEC 25",
+      "dateDetail": "Fri–Sun · 136 days",
+      "timeUnverified": false,
+      "status": "Open",
+      "prize": "Prizes listed",
+      "tags": [],
+      "going": 6,
+      "why": "136-day build with team formation; prizes listed.",
+      "score": 82,
+      "confidence": 78,
+      "scores": {
+        "confidence": 78,
+        "builderValue": 73,
+        "accessibility": 92,
+        "freshness": 96
+      },
+      "discoveredVia": "https://dorahacks.io/hackathon",
+      "checkedAt": "2026-12-29T22:10:43.071Z",
+      "missedSweeps": 0
+    },
+    {
+      "id": "equitech-hackathon-27-0209",
+      "url": "https://luma.com/equitech-hackathon-27-0209",
+      "provenance": {
+        "kind": "observed",
+        "inputs": [
+          {
+            "file": "data/luma-api.json",
+            "sha256": "20f318ef3a9b0a472ef91eeca87b55aa5623b723d0f3288ff3a373d5e26a410a"
+          }
+        ],
+        "contentSha256": "222d9c4246f608027e620028f4bd6474b1c878a5d9bd3c8a2979eb4929ea0d6a"
+      },
+      "platform": "luma",
+      "category": "hackathon",
+      "adjacentReason": null,
+      "title": "Monthly Hackathon: AI Agent Hackathon Series",
+      "organizer": "TechEquity Ai - Silicon Valley",
+      "venue": "135 Constitution Dr",
+      "city": "Menlo Park",
+      "area": "Peninsula",
+      "region": "bay-area",
+      "regionLabel": "Bay Area",
+      "start": "2027-02-09T13:30:00-08:00",
+      "end": "2027-02-09T17:00:00-08:00",
+      "timezone": "America/Los_Angeles",
+      "dateLabel": "FEB 09",
+      "dateDetail": "Tue · 1:30pm–5pm",
+      "timeUnverified": false,
+      "status": "Open",
+      "prize": "Not listed",
+      "tags": [
+        "AI",
+        "Agents"
+      ],
+      "going": 29,
+      "why": "4-hour build with judging, demos, team formation, a submission deadline.",
+      "score": 81,
+      "confidence": 94,
+      "scores": {
+        "confidence": 94,
+        "builderValue": 63,
+        "accessibility": 95,
+        "freshness": 55
+      },
+      "discoveredVia": "https://cerebralvalley.ai/events?locations=BAY_AREA&type=HACKATHON",
+      "checkedAt": "2026-12-29T22:01:25.121Z",
+      "missedSweeps": 0
+    },
+    {
+      "id": "external-305codefestdec2026-devpost-com--e9e92f3f",
+      "url": "https://305codefestdec2026.devpost.com",
+      "provenance": {
+        "kind": "observed",
+        "inputs": [
+          {
+            "file": "data/devpost-candidates.json",
+            "sha256": "e9b16cc6edd8ad58081a3c06f9ada10e2b2047764164e5f94ae68128491a2fb8"
+          }
+        ],
+        "contentSha256": "6b8c8a11a61474936fb25522e302fb7b7fc853aac170027b70556e2b37ad5079"
+      },
+      "platform": "external",
+      "category": "hackathon",
+      "adjacentReason": null,
+      "title": "305 CodeFest Edition December 2026 — 305Hackathons.vercel.app",
+      "organizer": "COLORSTACKatFIU",
+      "venue": null,
+      "city": null,
+      "area": "Online",
+      "region": "online",
+      "regionLabel": "Online",
+      "start": "2026-12-01T00:00:00-08:00",
+      "end": "2026-12-31T23:59:00-08:00",
+      "timezone": "America/Los_Angeles",
+      "dateLabel": "DEC 01",
+      "dateDetail": "Time on event page",
+      "timeUnverified": true,
+      "status": "Open",
+      "prize": "Not listed",
+      "tags": [],
+      "going": 143,
+      "why": "31-day build with a submission deadline.",
+      "score": 80,
+      "confidence": 78,
+      "scores": {
+        "confidence": 78,
+        "builderValue": 65,
+        "accessibility": 92,
+        "freshness": 96
+      },
+      "discoveredVia": "https://devpost.com/api/hackathons",
+      "checkedAt": "2026-12-29T22:10:18.311Z",
+      "missedSweeps": 0
+    },
+    {
+      "id": "b8615otm",
+      "url": "https://luma.com/b8615otm",
+      "provenance": {
+        "kind": "observed",
+        "inputs": [
+          {
+            "file": "data/luma-api.json",
+            "sha256": "20f318ef3a9b0a472ef91eeca87b55aa5623b723d0f3288ff3a373d5e26a410a"
+          }
+        ],
+        "contentSha256": "a5621eb6c148b3c87b1cb15817050fe9b81a5d782294bc1c2c6f22fc4c6ff586"
+      },
+      "platform": "luma",
+      "category": "hackathon",
+      "adjacentReason": null,
+      "title": "Robotics Inference Hackathon (General Instinct x Manifest Ventures)",
+      "organizer": "Sophia Tabibian",
+      "venue": "425 2nd St",
+      "city": "San Francisco",
+      "area": "SF",
+      "region": "bay-area",
+      "regionLabel": "Bay Area",
+      "start": "2027-01-09T09:00:00-08:00",
+      "end": "2027-01-10T09:00:00-08:00",
+      "timezone": "America/Los_Angeles",
+      "dateLabel": "JAN 09",
+      "dateDetail": "Sat–Sun · 2 days",
+      "timeUnverified": false,
+      "status": "Open",
+      "prize": "Not listed",
+      "tags": [
+        "AI"
+      ],
+      "going": 65,
+      "why": "24-hour build with team formation.",
+      "score": 80,
+      "confidence": 78,
+      "scores": {
+        "confidence": 78,
+        "builderValue": 65,
+        "accessibility": 100,
+        "freshness": 84
+      },
+      "discoveredVia": "https://cerebralvalley.ai/events?locations=BAY_AREA&type=HACKATHON",
+      "checkedAt": "2026-12-29T22:01:25.280Z",
+      "missedSweeps": 0
+    },
+    {
+      "id": "external-neighborhood-hacks-access-27-devpost-com--6d9fa3c5",
+      "url": "https://neighborhood-hacks-access-27.devpost.com",
+      "provenance": {
+        "kind": "observed",
+        "inputs": [
+          {
+            "file": "data/devpost-candidates.json",
+            "sha256": "e9b16cc6edd8ad58081a3c06f9ada10e2b2047764164e5f94ae68128491a2fb8"
+          }
+        ],
+        "contentSha256": "dc266b7220c6fc9d6023341569cf8cc8c871f786b4fc17d6c751044f13ea5a0e"
+      },
+      "platform": "external",
+      "category": "hackathon",
+      "adjacentReason": null,
+      "title": "Neighborhood Hacks: Accessibility Challenge 2027",
+      "organizer": "Neighborhood Hacks",
+      "venue": null,
+      "city": null,
+      "area": "Online",
+      "region": "online",
+      "regionLabel": "Online",
+      "start": "2027-01-15T00:00:00-08:00",
+      "end": "2027-01-19T23:59:00-08:00",
+      "timezone": "America/Los_Angeles",
+      "dateLabel": "JAN 15",
+      "dateDetail": "Time on event page",
+      "timeUnverified": true,
+      "status": "Check page",
+      "prize": "$67,391 prizes",
+      "tags": [
+        "Social impact"
+      ],
+      "going": 119,
+      "why": "5-day build with a submission deadline; $67,391 prizes.",
+      "score": 80,
+      "confidence": 94,
+      "scores": {
+        "confidence": 94,
+        "builderValue": 80,
+        "accessibility": 60,
+        "freshness": 70
+      },
+      "discoveredVia": "https://devpost.com/api/hackathons",
+      "checkedAt": "2026-12-29T22:10:21.910Z",
+      "missedSweeps": 0
+    },
+    {
+      "id": "external-developerweek-2027-hackathon-devpost-com--4f1df228",
+      "url": "https://developerweek-2027-hackathon.devpost.com",
+      "provenance": {
+        "kind": "observed",
+        "inputs": [
+          {
+            "file": "data/devpost-candidates.json",
+            "sha256": "e9b16cc6edd8ad58081a3c06f9ada10e2b2047764164e5f94ae68128491a2fb8"
+          },
+          {
+            "file": "data/eventbrite-candidates.json",
+            "sha256": "1f680f2f9f686993899b871e917d325f1afac3cc2f87b092c9dc01a037c92bf5"
+          }
+        ],
+        "contentSha256": "ade013c9cfe13383ae5cb0cfa6397568dcb9060f6b6ae95a881e0aed44a85f91"
+      },
+      "platform": "external",
+      "category": "hackathon",
+      "adjacentReason": null,
+      "title": "DeveloperWeek 2027 Hackathon",
+      "organizer": "DevNetwork",
+      "venue": "Santa Clara Convention Center + Online",
+      "city": "Santa Clara",
+      "area": "South Bay",
+      "region": "bay-area",
+      "regionLabel": "Bay Area",
+      "start": "2027-01-25T00:00:00-08:00",
+      "end": "2027-02-11T23:59:00-08:00",
+      "timezone": "America/Los_Angeles",
+      "dateLabel": "JAN 25",
+      "dateDetail": "Time on event page",
+      "timeUnverified": true,
+      "status": "Check page",
+      "prize": "$15,000 prizes",
+      "tags": [],
+      "going": 1259,
+      "why": "18-day build with a submission deadline; $15,000 prizes.",
+      "score": 80,
+      "confidence": 94,
+      "scores": {
+        "confidence": 94,
+        "builderValue": 80,
+        "accessibility": 60,
+        "freshness": 70
+      },
+      "discoveredVia": "https://devpost.com/api/hackathons",
+      "checkedAt": "2026-12-29T22:10:04.703Z",
+      "missedSweeps": 0
+    },
+    {
+      "id": "external-gnec-hackathon-2027-winter-devpost-com--914353ec",
+      "url": "https://gnec-hackathon-2027-winter.devpost.com",
+      "provenance": {
+        "kind": "observed",
+        "inputs": [
+          {
+            "file": "data/devpost-candidates.json",
+            "sha256": "e9b16cc6edd8ad58081a3c06f9ada10e2b2047764164e5f94ae68128491a2fb8"
+          }
+        ],
+        "contentSha256": "71d4b214131fb10746bf4ab433e5494e862d119f5202f3e7f1785b875df6e87b"
+      },
+      "platform": "external",
+      "category": "hackathon",
+      "adjacentReason": null,
+      "title": "GNEC Hackathon 2027 Winter - Compete For UN-Affiliated/NGO Internships & Prizes",
+      "organizer": "Global NGO Executive Committee",
+      "venue": null,
+      "city": null,
+      "area": "Online",
+      "region": "online",
+      "regionLabel": "Online",
+      "start": "2027-01-26T00:00:00-08:00",
+      "end": "2027-03-26T23:59:00-07:00",
+      "timezone": "America/Los_Angeles",
+      "dateLabel": "JAN 26",
+      "dateDetail": "Time on event page",
+      "timeUnverified": true,
+      "status": "Check page",
+      "prize": "$700 prizes",
+      "tags": [
+        "Social impact"
+      ],
+      "going": 243,
+      "why": "60-day build with a submission deadline; $700 prizes.",
+      "score": 80,
+      "confidence": 94,
+      "scores": {
+        "confidence": 94,
+        "builderValue": 80,
+        "accessibility": 60,
+        "freshness": 70
+      },
+      "discoveredVia": "https://devpost.com/api/hackathons",
+      "checkedAt": "2026-12-29T22:10:30.710Z",
+      "missedSweeps": 0
+    },
+    {
+      "id": "genztea-p2y4",
+      "url": "https://luma.com/genztea-p2y4",
+      "provenance": {
+        "kind": "observed",
+        "inputs": [
+          {
+            "file": "data/luma-api.json",
+            "sha256": "20f318ef3a9b0a472ef91eeca87b55aa5623b723d0f3288ff3a373d5e26a410a"
+          }
+        ],
+        "contentSha256": "c7f4afc261fa9da9555d1558d2daa41cc4d1a44201dad14db74ce9271b8db96a"
+      },
+      "platform": "luma",
+      "category": "hackathon",
+      "adjacentReason": null,
+      "title": "B2B Tech Creator Hackathon: SF Tech Week",
+      "organizer": "GenZtea",
+      "venue": null,
+      "city": "San Francisco",
+      "area": "SF",
+      "region": "bay-area",
+      "regionLabel": "Bay Area",
+      "start": "2027-10-09T09:00:00-07:00",
+      "end": "2027-10-09T18:00:00-07:00",
+      "timezone": "America/Los_Angeles",
+      "dateLabel": "OCT 09",
+      "dateDetail": "Sat · 9am–6pm",
+      "timeUnverified": false,
+      "status": "Approval",
+      "prize": "Prizes listed",
+      "tags": [
+        "AI"
+      ],
+      "going": null,
+      "why": "9-hour build with judging, demos, team formation, a submission deadline; prizes listed.",
+      "score": 80,
+      "confidence": 94,
+      "scores": {
+        "confidence": 94,
+        "builderValue": 81,
+        "accessibility": 82,
+        "freshness": 40
+      },
+      "discoveredVia": "https://cerebralvalley.ai/events?locations=BAY_AREA&type=HACKATHON",
+      "checkedAt": "2026-12-29T22:01:25.541Z",
+      "missedSweeps": 0
+    },
+    {
+      "id": "mg5hhox3",
+      "url": "https://luma.com/mg5hhox3",
+      "provenance": {
+        "kind": "observed",
+        "inputs": [
+          {
+            "file": "data/luma-api.json",
+            "sha256": "20f318ef3a9b0a472ef91eeca87b55aa5623b723d0f3288ff3a373d5e26a410a"
+          }
+        ],
+        "contentSha256": "cc218a8642e347f4b701f43665b66bb1adbe1dbb259360901ba1dbb4be733865"
+      },
+      "platform": "luma",
+      "category": "hackathon",
+      "adjacentReason": null,
+      "title": "Hack Night",
+      "organizer": "Open Circuit SF",
+      "venue": "Sequoia Fabrica Community Workshop",
+      "city": "San Francisco",
+      "area": "SF",
+      "region": "bay-area",
+      "regionLabel": "Bay Area",
+      "start": "2027-01-11T19:00:00-08:00",
+      "end": "2027-01-11T22:00:00-08:00",
+      "timezone": "America/Los_Angeles",
+      "dateLabel": "JAN 11",
+      "dateDetail": "Mon · 7pm–10pm",
+      "timeUnverified": false,
+      "status": "Open",
+      "prize": "Not listed",
+      "tags": [
+        "Tech"
+      ],
+      "going": 7,
+      "why": "3-hour build.",
+      "score": 78,
+      "confidence": 78,
+      "scores": {
+        "confidence": 78,
+        "builderValue": 55,
+        "accessibility": 100,
+        "freshness": 84
+      },
+      "discoveredVia": "https://luma.com/opencircuitsf",
+      "checkedAt": "2026-12-29T22:01:25.806Z",
+      "missedSweeps": 0
+    },
+    {
+      "id": "external-dorahacks-io-hackathon-satnav-388139dc",
+      "url": "https://dorahacks.io/hackathon/satnav/",
+      "provenance": {
+        "kind": "observed",
+        "inputs": [
+          {
+            "file": "data/dorahacks-candidates.json",
+            "sha256": "5018068578e70cc421c610d3855be9244a0693008579227ba0ceaae61718389c"
+          }
+        ],
+        "contentSha256": "b0816cc39843062462b5f6f98e10afb6bc4ad10bb176dea29a4a0bd31b48639d"
+      },
+      "platform": "external",
+      "category": "hackathon",
+      "adjacentReason": null,
+      "title": "GNSS 4 for Space Applications in Africa (G4-SAA)",
+      "organizer": "SATNAV AFRICA JPO",
+      "venue": null,
+      "city": null,
+      "area": "Online",
+      "region": "online",
+      "regionLabel": "Online",
+      "start": "2027-01-14T02:00:00-08:00",
+      "end": "2027-01-31T12:00:00-08:00",
+      "timezone": "America/Los_Angeles",
+      "dateLabel": "JAN 14",
+      "dateDetail": "Time on event page",
+      "timeUnverified": true,
+      "status": "Open",
+      "prize": "Prizes listed",
+      "tags": [],
+      "going": 54,
+      "why": "18-day build; prizes listed.",
+      "score": 78,
+      "confidence": 78,
+      "scores": {
+        "confidence": 78,
+        "builderValue": 73,
+        "accessibility": 92,
+        "freshness": 70
+      },
+      "discoveredVia": "https://dorahacks.io/hackathon",
+      "checkedAt": "2026-12-29T22:10:43.071Z",
+      "missedSweeps": 0
+    },
+    {
+      "id": "external-csaic-hackaithon-devpost-com--dbe61505",
+      "url": "https://csaic-hackaithon.devpost.com",
+      "provenance": {
+        "kind": "observed",
+        "inputs": [
+          {
+            "file": "data/devpost-candidates.json",
+            "sha256": "e9b16cc6edd8ad58081a3c06f9ada10e2b2047764164e5f94ae68128491a2fb8"
+          }
+        ],
+        "contentSha256": "ec7a25b04b13a2e7802b0b9dde6535e164dd7d2d1ddbf8216f2cf8554264753d"
+      },
+      "platform": "external",
+      "category": "hackathon",
+      "adjacentReason": null,
+      "title": "CSAIC Hack-AI-Thon",
+      "organizer": "Computer Science and AI Circle @ IISH",
+      "venue": null,
+      "city": null,
+      "area": "Online",
+      "region": "online",
+      "regionLabel": "Online",
+      "start": "2027-01-20T00:00:00-08:00",
+      "end": "2027-01-24T23:59:00-08:00",
+      "timezone": "America/Los_Angeles",
+      "dateLabel": "JAN 20",
+      "dateDetail": "Time on event page",
+      "timeUnverified": true,
+      "status": "Check page",
+      "prize": "Prizes listed",
+      "tags": [
+        "Social impact"
+      ],
+      "going": 118,
+      "why": "5-day build with a submission deadline; prizes listed.",
+      "score": 78,
+      "confidence": 94,
+      "scores": {
+        "confidence": 94,
+        "builderValue": 73,
+        "accessibility": 60,
+        "freshness": 70
+      },
+      "discoveredVia": "https://devpost.com/api/hackathons",
+      "checkedAt": "2026-12-29T22:10:29.917Z",
+      "missedSweeps": 0
+    },
+    {
+      "id": "35cpjucq",
+      "url": "https://luma.com/35cpjucq",
+      "provenance": {
+        "kind": "observed",
+        "inputs": [
+          {
+            "file": "data/luma-api.json",
+            "sha256": "20f318ef3a9b0a472ef91eeca87b55aa5623b723d0f3288ff3a373d5e26a410a"
+          }
+        ],
+        "contentSha256": "aafdbd999c6f71bca63bdcfa6b4b5631931b083df15eb245b3228f0e40a8cd49"
+      },
+      "platform": "luma",
+      "category": "hackathon",
+      "adjacentReason": null,
+      "title": "Code for the Planet: San Francisco",
+      "organizer": "Hackathons with ProgramEarth",
+      "venue": "AWS Builder Loft",
+      "city": "San Francisco",
+      "area": "SF",
+      "region": "bay-area",
+      "regionLabel": "Bay Area",
+      "start": "2027-02-27T09:00:00-08:00",
+      "end": "2027-02-27T19:00:00-08:00",
+      "timezone": "America/Los_Angeles",
+      "dateLabel": "FEB 27",
+      "dateDetail": "Sat · 9am–7pm",
+      "timeUnverified": false,
+      "status": "Open",
+      "prize": "Not listed",
+      "tags": [
+        "AI",
+        "Climate"
+      ],
+      "going": 24,
+      "why": "10-hour build with demos, team formation.",
+      "score": 78,
+      "confidence": 78,
+      "scores": {
+        "confidence": 78,
+        "builderValue": 76,
+        "accessibility": 100,
+        "freshness": 55
+      },
+      "discoveredVia": "https://luma.com/discover/sf/ai",
+      "checkedAt": "2026-12-29T10:20:38.165Z",
+      "missedSweeps": 0
+    },
+    {
+      "id": "equitech-hackathon-03-05-27",
+      "url": "https://luma.com/equitech-hackathon-03-05-27",
+      "provenance": {
+        "kind": "observed",
+        "inputs": [
+          {
+            "file": "data/luma-api.json",
+            "sha256": "20f318ef3a9b0a472ef91eeca87b55aa5623b723d0f3288ff3a373d5e26a410a"
+          }
+        ],
+        "contentSha256": "cd415d01d6b32677b6ab3a0fa07764bf4a5318e425a68a49af3832bcc7928d75"
+      },
+      "platform": "luma",
+      "category": "hackathon",
+      "adjacentReason": null,
+      "title": "Monthly Hackathon: AI Agent Hackathon Series",
+      "organizer": "Equitech AI - Silicon Valley",
+      "venue": "Sunnyvale City Hall, 456 W. Olive Ave, Sunnyvale, CA 94086",
+      "city": "Sunnyvale",
+      "area": "South Bay",
+      "region": "bay-area",
+      "regionLabel": "Bay Area",
+      "start": "2027-03-05T10:30:00-08:00",
+      "end": "2027-03-05T17:00:00-08:00",
+      "timezone": "America/Los_Angeles",
+      "dateLabel": "MAR 05",
+      "dateDetail": "Fri · 10:30am–5pm",
+      "timeUnverified": false,
+      "status": "Open",
+      "prize": "Not listed",
+      "tags": [
+        "AI",
+        "Agents"
+      ],
+      "going": 5,
+      "why": "7-hour build with judging, demos, team formation, a submission deadline.",
+      "score": 78,
+      "confidence": 94,
+      "scores": {
+        "confidence": 94,
+        "builderValue": 63,
+        "accessibility": 92,
+        "freshness": 40
+      },
+      "discoveredVia": "https://api.lu.ma/calendar/get-items",
+      "checkedAt": "2026-12-29T22:01:26.340Z",
+      "missedSweeps": 0
+    },
+    {
+      "id": "81tm0p8r",
+      "url": "https://luma.com/81tm0p8r",
+      "provenance": {
+        "kind": "observed",
+        "inputs": [
+          {
+            "file": "data/luma-api.json",
+            "sha256": "20f318ef3a9b0a472ef91eeca87b55aa5623b723d0f3288ff3a373d5e26a410a"
+          }
+        ],
+        "contentSha256": "366348d1f124996c07d3c8badc9b33d96abf4f9aa9e9731f5c6363b3476ffb8c"
+      },
+      "platform": "luma",
+      "category": "hackathon",
+      "adjacentReason": null,
+      "title": "PondAI Growthathon",
+      "organizer": "Nihar Manchikalapudi",
+      "venue": null,
+      "city": "San Francisco",
+      "area": "SF",
+      "region": "bay-area",
+      "regionLabel": "Bay Area",
+      "start": "2027-04-01T09:30:00-07:00",
+      "end": "2027-04-01T16:00:00-07:00",
+      "timezone": "America/Los_Angeles",
+      "dateLabel": "APR 01",
+      "dateDetail": "Thu · 9:30am–4pm",
+      "timeUnverified": false,
+      "status": "Approval",
+      "prize": "Prizes listed",
+      "tags": [],
+      "going": null,
+      "why": "7-hour build with judging, team formation, a submission deadline; prizes listed.",
+      "score": 78,
+      "confidence": 94,
+      "scores": {
+        "confidence": 94,
+        "builderValue": 71,
+        "accessibility": 82,
+        "freshness": 40
+      },
+      "discoveredVia": "https://cerebralvalley.ai/events?locations=BAY_AREA&type=HACKATHON",
+      "checkedAt": "2026-12-29T22:01:26.496Z",
+      "missedSweeps": 0
+    },
+    {
+      "id": "56g1004g",
+      "url": "https://luma.com/56g1004g",
+      "provenance": {
+        "kind": "observed",
+        "inputs": [
+          {
+            "file": "data/luma-api.json",
+            "sha256": "20f318ef3a9b0a472ef91eeca87b55aa5623b723d0f3288ff3a373d5e26a410a"
+          }
+        ],
+        "contentSha256": "c738374ed18ed563695f3bdc9b40a983214a070032f6d9274958239fbb2fa05f"
+      },
+      "platform": "luma",
+      "category": "hackathon",
+      "adjacentReason": null,
+      "title": "Hardware Hack Night & Fixit Clinic",
+      "organizer": "SudoRoom",
+      "venue": "sudoroom",
+      "city": "Oakland",
+      "area": "East Bay",
+      "region": "bay-area",
+      "regionLabel": "Bay Area",
+      "start": "2027-01-05T19:30:00-08:00",
+      "end": "2027-01-05T23:45:00-08:00",
+      "timezone": "America/Los_Angeles",
+      "dateLabel": "JAN 05",
+      "dateDetail": "Tue · 7:30pm–11:45pm",
+      "timeUnverified": false,
+      "status": "Open",
+      "prize": "Not listed",
+      "tags": [
+        "Tech"
+      ],
+      "going": 21,
+      "why": "4-hour build.",
+      "score": 77,
+      "confidence": 78,
+      "scores": {
+        "confidence": 78,
+        "builderValue": 55,
+        "accessibility": 95,
+        "freshness": 84
+      },
+      "discoveredVia": "https://luma.com/discover/sf/tech",
+      "checkedAt": "2026-12-29T22:01:26.760Z",
+      "missedSweeps": 0
+    },
+    {
+      "id": "a613ivl5",
+      "url": "https://luma.com/a613ivl5",
+      "provenance": {
+        "kind": "observed",
+        "inputs": [
+          {
+            "file": "data/luma-api.json",
+            "sha256": "20f318ef3a9b0a472ef91eeca87b55aa5623b723d0f3288ff3a373d5e26a410a"
+          }
+        ],
+        "contentSha256": "2bf20d6d68f0cd8c1cb50441e09d60a2ae15059dfa30651100fb01c31dec6aaa"
+      },
+      "platform": "luma",
+      "category": "hackathon",
+      "adjacentReason": null,
+      "title": "Women & Non Binary Hack and do whatever night",
+      "organizer": "SudoRoom",
+      "venue": "sudoroom",
+      "city": "Oakland",
+      "area": "East Bay",
+      "region": "bay-area",
+      "regionLabel": "Bay Area",
+      "start": "2027-01-11T19:00:00-08:00",
+      "end": "2027-01-11T21:00:00-08:00",
+      "timezone": "America/Los_Angeles",
+      "dateLabel": "JAN 11",
+      "dateDetail": "Mon · 7pm–9pm",
+      "timeUnverified": false,
+      "status": "Open",
+      "prize": "Not listed",
+      "tags": [
+        "Tech"
+      ],
+      "going": 1,
+      "why": "2-hour build.",
+      "score": 77,
+      "confidence": 78,
+      "scores": {
+        "confidence": 78,
+        "builderValue": 55,
+        "accessibility": 95,
+        "freshness": 84
+      },
+      "discoveredVia": "https://luma.com/sudoroom",
+      "checkedAt": "2026-12-29T22:01:27.034Z",
+      "missedSweeps": 0
+    },
+    {
+      "id": "03m37vgx",
+      "url": "https://luma.com/03m37vgx",
+      "provenance": {
+        "kind": "observed",
+        "inputs": [
+          {
+            "file": "data/luma-api.json",
+            "sha256": "20f318ef3a9b0a472ef91eeca87b55aa5623b723d0f3288ff3a373d5e26a410a"
+          }
+        ],
+        "contentSha256": "af8af6f7d20aedce91187da65a77d4e59689c1292cf67204cf0b6af5d36cfb6e"
+      },
+      "platform": "luma",
+      "category": "hackathon",
+      "adjacentReason": null,
+      "title": "Beacon Hacks",
+      "organizer": "Personal",
+      "venue": "IOOF",
+      "city": "Cupertino",
+      "area": "South Bay",
+      "region": "bay-area",
+      "regionLabel": "Bay Area",
+      "start": "2027-01-30T08:00:00-08:00",
+      "end": "2027-01-30T22:00:00-08:00",
+      "timezone": "America/Los_Angeles",
+      "dateLabel": "JAN 30",
+      "dateDetail": "Sat · 8am–10pm",
+      "timeUnverified": false,
+      "status": "Waitlist",
+      "prize": "Prizes listed",
+      "tags": [
+        "Tech"
+      ],
+      "going": 0,
+      "why": "14-hour build with judging, demos, team formation; prizes listed.",
+      "score": 77,
+      "confidence": 94,
+      "scores": {
+        "confidence": 94,
+        "builderValue": 87,
+        "accessibility": 45,
+        "freshness": 55
+      },
+      "discoveredVia": "https://api.lu.ma/calendar/get-items",
+      "checkedAt": "2026-12-29T22:01:14.643Z",
+      "missedSweeps": 0
+    },
+    {
+      "id": "external-build-beyond-devpost-com--60815a24",
+      "url": "https://build-beyond.devpost.com",
+      "provenance": {
+        "kind": "observed",
+        "inputs": [
+          {
+            "file": "data/devpost-candidates.json",
+            "sha256": "e9b16cc6edd8ad58081a3c06f9ada10e2b2047764164e5f94ae68128491a2fb8"
+          }
+        ],
+        "contentSha256": "620a9fb335c072bae680c8777dd5f6060a9a385ae5461d33ce5863cfae033c77"
+      },
+      "platform": "external",
+      "category": "hackathon",
+      "adjacentReason": null,
+      "title": "Build Beyond Hackathon",
+      "organizer": "OSC",
+      "venue": null,
+      "city": null,
+      "area": "Online",
+      "region": "online",
+      "regionLabel": "Online",
+      "start": "2027-03-01T00:00:00-08:00",
+      "end": "2027-03-15T23:59:00-07:00",
+      "timezone": "America/Los_Angeles",
+      "dateLabel": "MAR 01",
+      "dateDetail": "Time on event page",
+      "timeUnverified": true,
+      "status": "Check page",
+      "prize": "$5,000 prizes",
+      "tags": [],
+      "going": 253,
+      "why": "15-day build with a submission deadline; $5,000 prizes.",
+      "score": 76,
+      "confidence": 94,
+      "scores": {
+        "confidence": 94,
+        "builderValue": 80,
+        "accessibility": 60,
+        "freshness": 40
+      },
+      "discoveredVia": "https://devpost.com/api/hackathons",
+      "checkedAt": "2026-12-29T22:10:31.904Z",
+      "missedSweeps": 0
+    },
+    {
+      "id": "external-devnetwork-api-hackathon-2027-devpost-com--cc1a62c9",
+      "url": "https://devnetwork-api-hackathon-2027.devpost.com",
+      "provenance": {
+        "kind": "observed",
+        "inputs": [
+          {
+            "file": "data/devpost-candidates.json",
+            "sha256": "e9b16cc6edd8ad58081a3c06f9ada10e2b2047764164e5f94ae68128491a2fb8"
+          }
+        ],
+        "contentSha256": "6d14d3728552ea0fc1f4668a7f17915cddfa4e428cc6024da88261328778450e"
+      },
+      "platform": "external",
+      "category": "hackathon",
+      "adjacentReason": null,
+      "title": "DevNetwork [API + Cloud + AI] Hackathon 2027",
+      "organizer": "DevNetwork",
+      "venue": "Santa Clara Convention Center and Online",
+      "city": "Santa Clara",
+      "area": "South Bay",
+      "region": "bay-area",
+      "regionLabel": "Bay Area",
+      "start": "2027-09-03T00:00:00-07:00",
+      "end": "2027-09-10T23:59:00-07:00",
+      "timezone": "America/Los_Angeles",
+      "dateLabel": "SEP 03",
+      "dateDetail": "Time on event page",
+      "timeUnverified": true,
+      "status": "Check page",
+      "prize": "$12,500 prizes",
+      "tags": [],
+      "going": 57,
+      "why": "8-day build with a submission deadline; $12,500 prizes.",
+      "score": 76,
+      "confidence": 94,
+      "scores": {
+        "confidence": 94,
+        "builderValue": 80,
+        "accessibility": 60,
+        "freshness": 40
+      },
+      "discoveredVia": "https://devpost.com/api/hackathons",
+      "checkedAt": "2026-12-29T22:09:56.717Z",
+      "missedSweeps": 0
+    },
+    {
+      "id": "external-unitedhacksv10-devpost-com--cd936ba2",
+      "url": "https://unitedhacksv10.devpost.com",
+      "provenance": {
+        "kind": "observed",
+        "inputs": [
+          {
+            "file": "data/devpost-candidates.json",
+            "sha256": "e9b16cc6edd8ad58081a3c06f9ada10e2b2047764164e5f94ae68128491a2fb8"
+          }
+        ],
+        "contentSha256": "b88bbc39cf7a4883b23d5b9084cf355d75b7d755454d4e301eafdeb36f280325"
+      },
+      "platform": "external",
+      "category": "hackathon",
+      "adjacentReason": null,
+      "title": "United Hacks V10",
+      "organizer": "Hack United",
+      "venue": null,
+      "city": null,
+      "area": "Online",
+      "region": "online",
+      "regionLabel": "Online",
+      "start": "2028-01-07T00:00:00-08:00",
+      "end": "2028-01-09T23:59:00-08:00",
+      "timezone": "America/Los_Angeles",
+      "dateLabel": "JAN 07",
+      "dateDetail": "Time on event page",
+      "timeUnverified": true,
+      "status": "Check page",
+      "prize": "$1 prizes",
+      "tags": [],
+      "going": 19,
+      "why": "3-day build with a submission deadline; $1 prizes.",
+      "score": 76,
+      "confidence": 94,
+      "scores": {
+        "confidence": 94,
+        "builderValue": 80,
+        "accessibility": 60,
+        "freshness": 40
+      },
+      "discoveredVia": "https://devpost.com/api/hackathons",
+      "checkedAt": "2026-12-29T22:10:22.710Z",
+      "missedSweeps": 0
+    },
+    {
+      "id": "external-bisv-hacks-2027-devpost-com--32bb9e72",
+      "url": "https://bisv-hacks-2027.devpost.com",
+      "provenance": {
+        "kind": "observed",
+        "inputs": [
+          {
+            "file": "data/devpost-candidates.json",
+            "sha256": "e9b16cc6edd8ad58081a3c06f9ada10e2b2047764164e5f94ae68128491a2fb8"
+          }
+        ],
+        "contentSha256": "c82df53ff1a713821d43639809ae4b80ff233760bc5a226213ef683cf41b088e"
+      },
+      "platform": "external",
+      "category": "hackathon",
+      "adjacentReason": null,
+      "title": "BISV Hacks 2027",
+      "organizer": "BASIS Independent Silicon Valley",
+      "venue": null,
+      "city": null,
+      "area": "Bay Area",
+      "region": "bay-area",
+      "regionLabel": "Bay Area",
+      "start": "2027-03-27T00:00:00-07:00",
+      "end": "2027-03-27T23:59:00-07:00",
+      "timezone": "America/Los_Angeles",
+      "dateLabel": "MAR 27",
+      "dateDetail": "Time on event page",
+      "timeUnverified": true,
+      "status": "Check page",
+      "prize": "$250 prizes",
+      "tags": [],
+      "going": 4,
+      "why": "24-hour build with a submission deadline; $250 prizes.",
+      "score": 75,
+      "confidence": 94,
+      "scores": {
+        "confidence": 94,
+        "builderValue": 80,
+        "accessibility": 55,
+        "freshness": 40
+      },
+      "discoveredVia": "https://devpost.com/api/hackathons",
+      "checkedAt": "2026-12-29T22:09:59.538Z",
+      "missedSweeps": 0
+    },
+    {
+      "id": "external-csai-research-winter-26-devpost-com--2d489e68",
+      "url": "https://csai-research-winter-26.devpost.com",
+      "provenance": {
+        "kind": "observed",
+        "inputs": [
+          {
+            "file": "data/devpost-candidates.json",
+            "sha256": "e9b16cc6edd8ad58081a3c06f9ada10e2b2047764164e5f94ae68128491a2fb8"
+          }
+        ],
+        "contentSha256": "fb116161c537523a0d5976a762762762dc031b0eec187a0f1969b4f21a3d2873"
+      },
+      "platform": "external",
+      "category": "hackathon",
+      "adjacentReason": null,
+      "title": "CSAI RESEARCH | WINTER 26",
+      "organizer": "Cal Poly San Luis Obispo",
+      "venue": null,
+      "city": null,
+      "area": "Online",
+      "region": "online",
+      "regionLabel": "Online",
+      "start": "2026-12-08T00:00:00-08:00",
+      "end": "2026-12-31T23:59:00-08:00",
+      "timezone": "America/Los_Angeles",
+      "dateLabel": "DEC 08",
+      "dateDetail": "Time on event page",
+      "timeUnverified": true,
+      "status": "Open",
+      "prize": "$1,000 prizes",
+      "tags": [],
+      "going": 112,
+      "why": "24-day build with a submission deadline; $1,000 prizes.",
+      "score": 74,
+      "confidence": 52,
+      "scores": {
+        "confidence": 52,
+        "builderValue": 80,
+        "accessibility": 92,
+        "freshness": 96
+      },
+      "discoveredVia": "https://devpost.com/api/hackathons",
+      "checkedAt": "2026-12-29T22:10:10.717Z",
+      "missedSweeps": 0
+    },
+    {
+      "id": "external-cracklehacks-devpost-com--2bcd3452",
+      "url": "https://cracklehacks.devpost.com",
+      "provenance": {
+        "kind": "observed",
+        "inputs": [
+          {
+            "file": "data/devpost-candidates.json",
+            "sha256": "e9b16cc6edd8ad58081a3c06f9ada10e2b2047764164e5f94ae68128491a2fb8"
+          }
+        ],
+        "contentSha256": "62103e3737a8d6158ef48a213e97e9ac63e3feb7088cf5222a364dec41b0369f"
+      },
+      "platform": "external",
+      "category": "hackathon",
+      "adjacentReason": null,
+      "title": "CrackleHacks",
+      "organizer": "Hyperlattice",
+      "venue": null,
+      "city": null,
+      "area": "Online",
+      "region": "online",
+      "regionLabel": "Online",
+      "start": "2026-12-20T00:00:00-08:00",
+      "end": "2026-12-30T23:59:00-08:00",
+      "timezone": "America/Los_Angeles",
+      "dateLabel": "DEC 20",
+      "dateDetail": "Time on event page",
+      "timeUnverified": true,
+      "status": "Open",
+      "prize": "$335 prizes",
+      "tags": [],
+      "going": 229,
+      "why": "11-day build with a submission deadline; $335 prizes.",
+      "score": 74,
+      "confidence": 52,
+      "scores": {
+        "confidence": 52,
+        "builderValue": 80,
+        "accessibility": 92,
+        "freshness": 96
+      },
+      "discoveredVia": "https://devpost.com/api/hackathons",
+      "checkedAt": "2026-12-29T22:10:12.702Z",
+      "missedSweeps": 0
+    },
+    {
+      "id": "HTW27",
+      "url": "https://luma.com/HTW27",
+      "provenance": {
+        "kind": "observed",
+        "inputs": [
+          {
+            "file": "data/luma-api.json",
+            "sha256": "20f318ef3a9b0a472ef91eeca87b55aa5623b723d0f3288ff3a373d5e26a410a"
+          }
+        ],
+        "contentSha256": "829581ff49adb94619bccd97e985eaf6ed485a3bf5c2cd61c3647ee2868a7909"
+      },
+      "platform": "luma",
+      "category": "hackathon",
+      "adjacentReason": null,
+      "title": "⚕️ HealthTech Week 2027 Passport & Expo Hall Access (1/13-15)⚕️@ JPM",
+      "organizer": "⚕️SF HealthTech Week⚕️ Events",
+      "venue": null,
+      "city": "San Francisco",
+      "area": "SF",
+      "region": "bay-area",
+      "regionLabel": "Bay Area",
+      "start": "2027-01-09T08:00:00-08:00",
+      "end": "2027-01-15T21:00:00-08:00",
+      "timezone": "America/Los_Angeles",
+      "dateLabel": "JAN 09",
+      "dateDetail": "Sat–Fri · 7 days",
+      "timeUnverified": false,
+      "status": "Open",
+      "prize": "Not listed",
+      "tags": [],
+      "going": 847,
+      "why": "7-day build with demos.",
+      "score": 74,
+      "confidence": 62,
+      "scores": {
+        "confidence": 62,
+        "builderValue": 65,
+        "accessibility": 100,
+        "freshness": 84
+      },
+      "discoveredVia": "https://cerebralvalley.ai/events?locations=BAY_AREA&type=HACKATHON",
+      "checkedAt": "2026-12-27T20:20:00.412Z",
+      "missedSweeps": 0
+    },
+    {
+      "id": "6cbuveea",
+      "url": "https://luma.com/6cbuveea",
+      "provenance": {
+        "kind": "observed",
+        "inputs": [
+          {
+            "file": "data/luma-api.json",
+            "sha256": "20f318ef3a9b0a472ef91eeca87b55aa5623b723d0f3288ff3a373d5e26a410a"
+          }
+        ],
+        "contentSha256": "0dadef11314c93b954aa9e4308aec6f0d4a4f8cebdf3038541185641d2f4ce0c"
+      },
+      "platform": "luma",
+      "category": "hackathon",
+      "adjacentReason": null,
+      "title": "Hardware Hack Night & Fixit Clinic",
+      "organizer": "SudoRoom",
+      "venue": "sudoroom",
+      "city": "Oakland",
+      "area": "East Bay",
+      "region": "bay-area",
+      "regionLabel": "Bay Area",
+      "start": "2027-01-12T19:30:00-08:00",
+      "end": "2027-01-12T23:45:00-08:00",
+      "timezone": "America/Los_Angeles",
+      "dateLabel": "JAN 12",
+      "dateDetail": "Tue · 7:30pm–11:45pm",
+      "timeUnverified": false,
+      "status": "Open",
+      "prize": "Not listed",
+      "tags": [
+        "Tech"
+      ],
+      "going": 11,
+      "why": "4-hour build.",
+      "score": 74,
+      "confidence": 78,
+      "scores": {
+        "confidence": 78,
+        "builderValue": 55,
+        "accessibility": 95,
+        "freshness": 70
+      },
+      "discoveredVia": "https://luma.com/sudoroom",
+      "checkedAt": "2026-12-29T10:20:39.156Z",
+      "missedSweeps": 0
+    },
+    {
+      "id": "2o2npoho",
+      "url": "https://luma.com/2o2npoho",
+      "provenance": {
+        "kind": "observed",
+        "inputs": [
+          {
+            "file": "data/luma-api.json",
+            "sha256": "20f318ef3a9b0a472ef91eeca87b55aa5623b723d0f3288ff3a373d5e26a410a"
+          }
+        ],
+        "contentSha256": "69d2904095dd0d046cacb8dc0aa931ae2261754642a638e18194b578e82f64c6"
+      },
+      "platform": "luma",
+      "category": "hackathon",
+      "adjacentReason": null,
+      "title": "Hardware Hack Night & Fixit Clinic",
+      "organizer": "SudoRoom",
+      "venue": "sudoroom",
+      "city": "Oakland",
+      "area": "East Bay",
+      "region": "bay-area",
+      "regionLabel": "Bay Area",
+      "start": "2027-01-19T19:30:00-08:00",
+      "end": "2027-01-19T23:45:00-08:00",
+      "timezone": "America/Los_Angeles",
+      "dateLabel": "JAN 19",
+      "dateDetail": "Tue · 7:30pm–11:45pm",
+      "timeUnverified": false,
+      "status": "Open",
+      "prize": "Not listed",
+      "tags": [
+        "Tech"
+      ],
+      "going": 4,
+      "why": "4-hour build.",
+      "score": 74,
+      "confidence": 78,
+      "scores": {
+        "confidence": 78,
+        "builderValue": 55,
+        "accessibility": 95,
+        "freshness": 70
+      },
+      "discoveredVia": "https://luma.com/sudoroom",
+      "checkedAt": "2026-12-29T10:20:39.397Z",
+      "missedSweeps": 0
+    },
+    {
+      "id": "woqqrk4x",
+      "url": "https://luma.com/woqqrk4x",
+      "provenance": {
+        "kind": "observed",
+        "inputs": [
+          {
+            "file": "data/luma-api.json",
+            "sha256": "20f318ef3a9b0a472ef91eeca87b55aa5623b723d0f3288ff3a373d5e26a410a"
+          }
+        ],
+        "contentSha256": "f5554145a66f31e03d87a8aa8a2c433fce64c0b369d4b77bbd1d6779e92421ba"
+      },
+      "platform": "luma",
+      "category": "hackathon",
+      "adjacentReason": null,
+      "title": "Women & Non Binary Hack and do whatever night",
+      "organizer": "SudoRoom",
+      "venue": "sudoroom",
+      "city": "Oakland",
+      "area": "East Bay",
+      "region": "bay-area",
+      "regionLabel": "Bay Area",
+      "start": "2027-01-25T19:00:00-08:00",
+      "end": "2027-01-25T21:00:00-08:00",
+      "timezone": "America/Los_Angeles",
+      "dateLabel": "JAN 25",
+      "dateDetail": "Mon · 7pm–9pm",
+      "timeUnverified": false,
+      "status": "Open",
+      "prize": "Not listed",
+      "tags": [
+        "Tech"
+      ],
+      "going": 1,
+      "why": "2-hour build.",
+      "score": 74,
+      "confidence": 78,
+      "scores": {
+        "confidence": 78,
+        "builderValue": 55,
+        "accessibility": 95,
+        "freshness": 70
+      },
+      "discoveredVia": "https://luma.com/sudoroom",
+      "checkedAt": "2026-12-29T10:20:39.659Z",
+      "missedSweeps": 0
+    },
+    {
+      "id": "1zc11vbh",
+      "url": "https://luma.com/1zc11vbh",
+      "provenance": {
+        "kind": "observed",
+        "inputs": [
+          {
+            "file": "data/luma-api.json",
+            "sha256": "20f318ef3a9b0a472ef91eeca87b55aa5623b723d0f3288ff3a373d5e26a410a"
+          }
+        ],
+        "contentSha256": "baed108049e73c147e4575b2b93fa45c93d9aa4b1d5a691afcccf393e160f886"
+      },
+      "platform": "luma",
+      "category": "hackathon",
+      "adjacentReason": null,
+      "title": "Hardware Hack Night & Fixit Clinic",
+      "organizer": "SudoRoom",
+      "venue": "sudoroom",
+      "city": "Oakland",
+      "area": "East Bay",
+      "region": "bay-area",
+      "regionLabel": "Bay Area",
+      "start": "2027-01-26T19:30:00-08:00",
+      "end": "2027-01-26T23:45:00-08:00",
+      "timezone": "America/Los_Angeles",
+      "dateLabel": "JAN 26",
+      "dateDetail": "Tue · 7:30pm–11:45pm",
+      "timeUnverified": false,
+      "status": "Open",
+      "prize": "Not listed",
+      "tags": [
+        "Tech"
+      ],
+      "going": 0,
+      "why": "4-hour build.",
+      "score": 74,
+      "confidence": 78,
+      "scores": {
+        "confidence": 78,
+        "builderValue": 55,
+        "accessibility": 95,
+        "freshness": 70
+      },
+      "discoveredVia": "https://api.lu.ma/calendar/get-items",
+      "checkedAt": "2026-12-29T00:03:12.477Z",
+      "missedSweeps": 0
+    },
+    {
+      "id": "external-hackerrank-com-hackerrank-orchestrate-february27-2e9d6f2f",
+      "url": "https://www.hackerrank.com/hackerrank-orchestrate-february27",
+      "provenance": {
+        "kind": "observed",
+        "inputs": [
+          {
+            "file": "data/hackerrank-candidates.json",
+            "sha256": "fae1d74d4a8cdaa6dbac27ee1a3103122f85973b1f0701de4279dc70a405eb4f"
+          }
+        ],
+        "contentSha256": "2d813d0753f7b3391718759e2f2b4bd321adebf2c8ef1bd201ad17973aa973c1"
+      },
+      "platform": "external",
+      "category": "hackathon",
+      "adjacentReason": null,
+      "title": "HackerRank Orchestrate February 2027",
+      "organizer": "HackerRank",
+      "venue": null,
+      "city": null,
+      "area": "Online",
+      "region": "online",
+      "regionLabel": "Online",
+      "start": "2027-02-06T04:30:00-08:00",
+      "end": "2027-02-07T04:30:00-08:00",
+      "timezone": "America/Los_Angeles",
+      "dateLabel": "FEB 06",
+      "dateDetail": "Time on event page",
+      "timeUnverified": true,
+      "status": "Open",
+      "prize": "Not listed",
+      "tags": [
+        "Agents",
+        "Design"
+      ],
+      "going": 65369,
+      "why": "24-hour build.",
+      "score": 74,
+      "confidence": 78,
+      "scores": {
+        "confidence": 78,
+        "builderValue": 65,
+        "accessibility": 92,
+        "freshness": 55
+      },
+      "discoveredVia": "https://www.hackerrank.com/contests",
+      "checkedAt": "2026-12-29T22:10:37.338Z",
+      "missedSweeps": 0
+    },
+    {
+      "id": "circuit-t1i3",
+      "url": "https://luma.com/circuit-t1i3",
+      "provenance": {
+        "kind": "observed",
+        "inputs": [
+          {
+            "file": "data/luma-api.json",
+            "sha256": "20f318ef3a9b0a472ef91eeca87b55aa5623b723d0f3288ff3a373d5e26a410a"
+          }
+        ],
+        "contentSha256": "062129cfc61cda98035b79dfb824f813b93c82e07c252331a14f16a9c96f85c0"
+      },
+      "platform": "luma",
+      "category": "hackathon",
+      "adjacentReason": null,
+      "title": "Weekend Build #1: Physical AI & Robotics Hackathon",
+      "organizer": "Circuit Launch Calendar",
+      "venue": "599 Fairchild Dr",
+      "city": "Mountain View",
+      "area": "South Bay",
+      "region": "bay-area",
+      "regionLabel": "Bay Area",
+      "start": "2027-02-27T10:00:00-08:00",
+      "end": "2027-02-28T18:00:00-08:00",
+      "timezone": "America/Los_Angeles",
+      "dateLabel": "FEB 27",
+      "dateDetail": "Sat–Sun · 2 days",
+      "timeUnverified": false,
+      "status": "Open",
+      "prize": "Not listed",
+      "tags": [
+        "AI"
+      ],
+      "going": 29,
+      "why": "2-day build with demos.",
+      "score": 74,
+      "confidence": 78,
+      "scores": {
+        "confidence": 78,
+        "builderValue": 65,
+        "accessibility": 92,
+        "freshness": 55
+      },
+      "discoveredVia": "https://api.lu.ma/discover/get-paginated-events",
+      "checkedAt": "2026-12-29T00:03:13.716Z",
+      "missedSweeps": 0
+    },
+    {
+      "id": "08tivqwt",
+      "url": "https://luma.com/08tivqwt",
+      "provenance": {
+        "kind": "observed",
+        "inputs": [
+          {
+            "file": "data/discovery-output.json",
+            "sha256": "921d309d0d2d101b7ec48ffd8393c249cf2f8269a7e2b6a1a22ce46d245ac45d"
+          },
+          {
+            "file": "data/luma-api.json",
+            "sha256": "20f318ef3a9b0a472ef91eeca87b55aa5623b723d0f3288ff3a373d5e26a410a"
+          }
+        ],
+        "contentSha256": "967d596b4ed7df545286eb4369492ee3e9ff4ccad4a8d44deef86d878b8e4dca"
+      },
+      "platform": "luma",
+      "category": "hackathon",
+      "adjacentReason": null,
+      "title": "Hardware Hack Night & Fixit Clinic",
+      "organizer": "SudoRoom",
+      "venue": "sudoroom",
+      "city": "Oakland",
+      "area": "East Bay",
+      "region": "bay-area",
+      "regionLabel": "Bay Area",
+      "start": "2026-12-29T19:30:00-08:00",
+      "end": "2026-12-29T23:45:00-08:00",
+      "timezone": "America/Los_Angeles",
+      "dateLabel": "DEC 29",
+      "dateDetail": "Tue · 7:30pm–11:45pm",
+      "timeUnverified": false,
+      "status": "Check page",
+      "prize": "Not listed",
+      "tags": [],
+      "going": null,
+      "why": "4-hour build.",
+      "score": 73,
+      "confidence": 78,
+      "scores": {
+        "confidence": 78,
+        "builderValue": 55,
+        "accessibility": 63,
+        "freshness": 100
+      },
+      "discoveredVia": "https://luma.com/discover/sf/tech",
+      "checkedAt": "2026-12-29T22:01:49.959Z",
+      "missedSweeps": 0
+    },
+    {
+      "id": "external-scc-healthcare-hackathon-devpost-com--e320662f",
+      "url": "https://scc-healthcare-hackathon.devpost.com",
+      "provenance": {
+        "kind": "observed",
+        "inputs": [
+          {
+            "file": "data/devpost-candidates.json",
+            "sha256": "e9b16cc6edd8ad58081a3c06f9ada10e2b2047764164e5f94ae68128491a2fb8"
+          }
+        ],
+        "contentSha256": "6f6c98df9fa5d6ec648a32b5729fabcd4fc7c322ab58b5faad19c91345a13680"
+      },
+      "platform": "external",
+      "category": "hackathon",
+      "adjacentReason": null,
+      "title": "Steel City Codes Healthcare Hackathon",
+      "organizer": "Steel City Codes",
+      "venue": null,
+      "city": null,
+      "area": "Online",
+      "region": "online",
+      "regionLabel": "Online",
+      "start": "2027-01-01T00:00:00-08:00",
+      "end": "2027-01-15T23:59:00-08:00",
+      "timezone": "America/Los_Angeles",
+      "dateLabel": "JAN 01",
+      "dateDetail": "Time on event page",
+      "timeUnverified": true,
+      "status": "Check page",
+      "prize": "Not listed",
+      "tags": [],
+      "going": 18,
+      "why": "15-day build with a submission deadline.",
+      "score": 73,
+      "confidence": 78,
+      "scores": {
+        "confidence": 78,
+        "builderValue": 65,
+        "accessibility": 60,
+        "freshness": 92
+      },
+      "discoveredVia": "https://devpost.com/api/hackathons",
+      "checkedAt": "2026-12-29T22:10:27.507Z",
+      "missedSweeps": 0
+    },
+    {
+      "id": "m935josz",
+      "url": "https://luma.com/m935josz",
+      "provenance": {
+        "kind": "observed",
+        "inputs": [
+          {
+            "file": "data/luma-api.json",
+            "sha256": "20f318ef3a9b0a472ef91eeca87b55aa5623b723d0f3288ff3a373d5e26a410a"
+          }
+        ],
+        "contentSha256": "9bb187741b0cb736ad6e2907aa461f8dd0d0ea84800eef668711f76b7338b16a"
+      },
+      "platform": "luma",
+      "category": "hackathon",
+      "adjacentReason": null,
+      "title": "Women & Non Binary Hack and do whatever night",
+      "organizer": "SudoRoom",
+      "venue": "sudoroom",
+      "city": "Oakland",
+      "area": "East Bay",
+      "region": "bay-area",
+      "regionLabel": "Bay Area",
+      "start": "2027-02-01T19:00:00-08:00",
+      "end": "2027-02-01T21:00:00-08:00",
+      "timezone": "America/Los_Angeles",
+      "dateLabel": "FEB 01",
+      "dateDetail": "Mon · 7pm–9pm",
+      "timeUnverified": false,
+      "status": "Open",
+      "prize": "Not listed",
+      "tags": [
+        "Tech"
+      ],
+      "going": 4,
+      "why": "2-hour build.",
+      "score": 72,
+      "confidence": 78,
+      "scores": {
+        "confidence": 78,
+        "builderValue": 55,
+        "accessibility": 95,
+        "freshness": 55
+      },
+      "discoveredVia": "https://luma.com/sudoroom",
+      "checkedAt": "2026-12-29T00:03:12.958Z",
+      "missedSweeps": 0
+    },
+    {
+      "id": "o2ptxa5g",
+      "url": "https://luma.com/o2ptxa5g",
+      "provenance": {
+        "kind": "observed",
+        "inputs": [
+          {
+            "file": "data/luma-api.json",
+            "sha256": "20f318ef3a9b0a472ef91eeca87b55aa5623b723d0f3288ff3a373d5e26a410a"
+          }
+        ],
+        "contentSha256": "0d19345b8e7170640d081e7369413f72bd28a92c20c79ba540ef3aa67a32ea20"
+      },
+      "platform": "luma",
+      "category": "hackathon",
+      "adjacentReason": null,
+      "title": "Hardware Hack Night & Fixit Clinic",
+      "organizer": "SudoRoom",
+      "venue": "sudoroom",
+      "city": "Oakland",
+      "area": "East Bay",
+      "region": "bay-area",
+      "regionLabel": "Bay Area",
+      "start": "2027-02-02T19:30:00-08:00",
+      "end": "2027-02-02T23:45:00-08:00",
+      "timezone": "America/Los_Angeles",
+      "dateLabel": "FEB 02",
+      "dateDetail": "Tue · 7:30pm–11:45pm",
+      "timeUnverified": false,
+      "status": "Open",
+      "prize": "Not listed",
+      "tags": [
+        "Tech"
+      ],
+      "going": 3,
+      "why": "4-hour build.",
+      "score": 72,
+      "confidence": 78,
+      "scores": {
+        "confidence": 78,
+        "builderValue": 55,
+        "accessibility": 95,
+        "freshness": 55
+      },
+      "discoveredVia": "https://luma.com/sudoroom",
+      "checkedAt": "2026-12-29T00:03:13.213Z",
+      "missedSweeps": 0
+    },
+    {
+      "id": "ak3uii94",
+      "url": "https://luma.com/ak3uii94",
+      "provenance": {
+        "kind": "observed",
+        "inputs": [
+          {
+            "file": "data/luma-api.json",
+            "sha256": "20f318ef3a9b0a472ef91eeca87b55aa5623b723d0f3288ff3a373d5e26a410a"
+          }
+        ],
+        "contentSha256": "154975f36877875c2788ea0d3bb668cf393e8559146f7d770a934a0644de3d53"
+      },
+      "platform": "luma",
+      "category": "hackathon",
+      "adjacentReason": null,
+      "title": "Women & Non Binary Hack and do whatever night",
+      "organizer": "SudoRoom",
+      "venue": "sudoroom",
+      "city": "Oakland",
+      "area": "East Bay",
+      "region": "bay-area",
+      "regionLabel": "Bay Area",
+      "start": "2027-02-16T19:00:00-08:00",
+      "end": "2027-02-16T21:00:00-08:00",
+      "timezone": "America/Los_Angeles",
+      "dateLabel": "FEB 16",
+      "dateDetail": "Tue · 7pm–9pm",
+      "timeUnverified": false,
+      "status": "Open",
+      "prize": "Not listed",
+      "tags": [
+        "Tech"
+      ],
+      "going": 5,
+      "why": "2-hour build.",
+      "score": 72,
+      "confidence": 78,
+      "scores": {
+        "confidence": 78,
+        "builderValue": 55,
+        "accessibility": 95,
+        "freshness": 55
+      },
+      "discoveredVia": "https://luma.com/sudoroom",
+      "checkedAt": "2026-12-29T00:03:13.459Z",
+      "missedSweeps": 0
+    },
+    {
+      "id": "z4nz4knm",
+      "url": "https://luma.com/z4nz4knm",
+      "provenance": {
+        "kind": "observed",
+        "inputs": [
+          {
+            "file": "data/luma-api.json",
+            "sha256": "20f318ef3a9b0a472ef91eeca87b55aa5623b723d0f3288ff3a373d5e26a410a"
+          }
+        ],
+        "contentSha256": "9a1b08322e4e0471240deaa5712b12dd8cc53ae9fe60cc79ff8b7349ecd55f6e"
+      },
+      "platform": "luma",
+      "category": "hackathon",
+      "adjacentReason": null,
+      "title": "Agentic Startup Hackathon",
+      "organizer": "Open Source for AI",
+      "venue": null,
+      "city": "San Francisco",
+      "area": "SF",
+      "region": "bay-area",
+      "regionLabel": "Bay Area",
+      "start": "2027-05-21T09:30:00-07:00",
+      "end": "2027-05-21T19:00:00-07:00",
+      "timezone": "America/Los_Angeles",
+      "dateLabel": "MAY 21",
+      "dateDetail": "Fri · 9:30am–7pm",
+      "timeUnverified": false,
+      "status": "Approval",
+      "prize": "Not listed",
+      "tags": [
+        "AI",
+        "Agents"
+      ],
+      "going": null,
+      "why": "10-hour build with judging, demos, team formation.",
+      "score": 72,
+      "confidence": 78,
+      "scores": {
+        "confidence": 78,
+        "builderValue": 73,
+        "accessibility": 82,
+        "freshness": 40
+      },
+      "discoveredVia": "https://cerebralvalley.ai/events?locations=BAY_AREA&type=HACKATHON",
+      "checkedAt": "2026-12-29T00:03:13.955Z",
+      "missedSweeps": 0
+    },
+    {
+      "id": "circuit-zt82",
+      "url": "https://luma.com/circuit-zt82",
+      "provenance": {
+        "kind": "observed",
+        "inputs": [
+          {
+            "file": "data/luma-api.json",
+            "sha256": "20f318ef3a9b0a472ef91eeca87b55aa5623b723d0f3288ff3a373d5e26a410a"
+          }
+        ],
+        "contentSha256": "0146ce663c29ead2d2578a4842335957842ebc61f79841130bb046d8c54febc3"
+      },
+      "platform": "luma",
+      "category": "hackathon",
+      "adjacentReason": null,
+      "title": "Weekend Build #2: Physical AI & Robotics Hackathon",
+      "organizer": "Circuit Launch Calendar",
+      "venue": "599 Fairchild Dr",
+      "city": "Mountain View",
+      "area": "South Bay",
+      "region": "bay-area",
+      "regionLabel": "Bay Area",
+      "start": "2027-06-12T10:00:00-07:00",
+      "end": "2027-06-13T18:00:00-07:00",
+      "timezone": "America/Los_Angeles",
+      "dateLabel": "JUN 12",
+      "dateDetail": "Sat–Sun · 2 days",
+      "timeUnverified": false,
+      "status": "Open",
+      "prize": "Not listed",
+      "tags": [
+        "AI"
+      ],
+      "going": 5,
+      "why": "2-day build.",
+      "score": 72,
+      "confidence": 78,
+      "scores": {
+        "confidence": 78,
+        "builderValue": 65,
+        "accessibility": 92,
+        "freshness": 40
+      },
+      "discoveredVia": "https://api.lu.ma/discover/get-paginated-events",
+      "checkedAt": "2026-12-29T00:03:14.200Z",
+      "missedSweeps": 0
+    },
+    {
+      "id": "HT27VIP",
+      "url": "https://luma.com/HT27VIP",
+      "provenance": {
+        "kind": "observed",
+        "inputs": [
+          {
+            "file": "data/luma-api.json",
+            "sha256": "20f318ef3a9b0a472ef91eeca87b55aa5623b723d0f3288ff3a373d5e26a410a"
+          }
+        ],
+        "contentSha256": "309ce0aaacb044d010f8de3b5b576d5480525a71eaddd9d4aaafb9fdb092b2e8"
+      },
+      "platform": "luma",
+      "category": "hackathon",
+      "adjacentReason": null,
+      "title": "⚕️ HealthTech Week VIP Reception (@JPM) ⚕️",
+      "organizer": "⚕️SF HealthTech Week⚕️ Events",
+      "venue": "War Memorial Veterans Building",
+      "city": "San Francisco",
+      "area": "SF",
+      "region": "bay-area",
+      "regionLabel": "Bay Area",
+      "start": "2027-01-11T17:00:00-08:00",
+      "end": "2027-01-11T20:00:00-08:00",
+      "timezone": "America/Los_Angeles",
+      "dateLabel": "JAN 11",
+      "dateDetail": "Mon · 5pm–8pm",
+      "timeUnverified": false,
+      "status": "Open",
+      "prize": "Not listed",
+      "tags": [],
+      "going": null,
+      "why": "3-hour build with demos.",
+      "score": 71,
+      "confidence": 62,
+      "scores": {
+        "confidence": 62,
+        "builderValue": 55,
+        "accessibility": 100,
+        "freshness": 84
+      },
+      "discoveredVia": "https://cerebralvalley.ai/events?locations=BAY_AREA&type=HACKATHON",
+      "checkedAt": "2026-12-28T10:42:47.837Z",
+      "missedSweeps": 0
+    },
+    {
+      "id": "3xql3qae",
+      "url": "https://luma.com/3xql3qae",
+      "provenance": {
+        "kind": "observed",
+        "inputs": [
+          {
+            "file": "data/luma-api.json",
+            "sha256": "20f318ef3a9b0a472ef91eeca87b55aa5623b723d0f3288ff3a373d5e26a410a"
+          }
+        ],
+        "contentSha256": "dc07569c160a04f806192258925361f522f10cd04c6bfc74cba70861cc60f621"
+      },
+      "platform": "luma",
+      "category": "hackathon",
+      "adjacentReason": null,
+      "title": "Punk Software Hack Night: TBD",
+      "organizer": "Imbue Events",
+      "venue": "Civic Center",
+      "city": "San Francisco",
+      "area": "SF",
+      "region": "bay-area",
+      "regionLabel": "Bay Area",
+      "start": "2027-01-14T18:00:00-08:00",
+      "end": "2027-01-14T22:00:00-08:00",
+      "timezone": "America/Los_Angeles",
+      "dateLabel": "JAN 14",
+      "dateDetail": "Thu · 6pm–10pm",
+      "timeUnverified": false,
+      "status": "Open",
+      "prize": "Not listed",
+      "tags": [
+        "Tech"
+      ],
+      "going": 19,
+      "why": "4-hour build with demos, team formation.",
+      "score": 69,
+      "confidence": 62,
+      "scores": {
+        "confidence": 62,
+        "builderValue": 55,
+        "accessibility": 100,
+        "freshness": 70
+      },
+      "discoveredVia": "https://luma.com/imbue_ai",
+      "checkedAt": "2026-12-29T00:03:14.709Z",
+      "missedSweeps": 0
+    },
+    {
+      "id": "external-eventbrite-com-e-hack-the-web-san-francisco-tickets-20-cac93283",
+      "url": "https://www.eventbrite.com/e/hack-the-web-san-francisco-tickets-2007690174357",
+      "provenance": {
+        "kind": "observed",
+        "inputs": [
+          {
+            "file": "data/eventbrite-candidates.json",
+            "sha256": "1f680f2f9f686993899b871e917d325f1afac3cc2f87b092c9dc01a037c92bf5"
+          }
+        ],
+        "contentSha256": "49c6a0127b7140007565c96f3646cc2758914ef671c43d72a561ace74aa4a233"
+      },
+      "platform": "external",
+      "category": "hackathon",
+      "adjacentReason": null,
+      "title": "Hack the Web (San Francisco)",
+      "organizer": "eventbrite.com",
+      "venue": "AWS Builder Loft",
+      "city": "San Francisco",
+      "area": "SF",
+      "region": "bay-area",
+      "regionLabel": "Bay Area",
+      "start": "2027-02-19T00:00:00-08:00",
+      "end": "2027-02-19T23:59:00-08:00",
+      "timezone": "America/Los_Angeles",
+      "dateLabel": "FEB 19",
+      "dateDetail": "Time on event page",
+      "timeUnverified": true,
+      "status": "Check page",
+      "prize": "Not listed",
+      "tags": [],
+      "going": null,
+      "why": "24-hour build.",
+      "score": 69,
+      "confidence": 78,
+      "scores": {
+        "confidence": 78,
+        "builderValue": 65,
+        "accessibility": 68,
+        "freshness": 55
+      },
+      "discoveredVia": "eventbrite",
+      "checkedAt": "2026-12-29T21:44:37.107Z",
+      "missedSweeps": 0
+    },
+    {
+      "id": "antlerus-uu9p",
+      "url": "https://luma.com/antlerus-uu9p",
+      "provenance": {
+        "kind": "observed",
+        "inputs": [
+          {
+            "file": "data/luma-api.json",
+            "sha256": "20f318ef3a9b0a472ef91eeca87b55aa5623b723d0f3288ff3a373d5e26a410a"
+          }
+        ],
+        "contentSha256": "37fce01720a815d7b2b06187d544e47a1005699eda22531d284efe4694afcd17"
+      },
+      "platform": "luma",
+      "category": "hackathon",
+      "adjacentReason": null,
+      "title": "Superbloom x Antler: Launch Party & Hackathon",
+      "organizer": "Antler US",
+      "venue": "China Basin",
+      "city": "San Francisco",
+      "area": "SF",
+      "region": "bay-area",
+      "regionLabel": "Bay Area",
+      "start": "2027-02-20T10:00:00-08:00",
+      "end": "2027-02-20T19:00:00-08:00",
+      "timezone": "America/Los_Angeles",
+      "dateLabel": "FEB 20",
+      "dateDetail": "Sat · 10am–7pm",
+      "timeUnverified": false,
+      "status": "Open",
+      "prize": "Not listed",
+      "tags": [
+        "AI"
+      ],
+      "going": 0,
+      "why": "9-hour build.",
+      "score": 69,
+      "confidence": 62,
+      "scores": {
+        "confidence": 62,
+        "builderValue": 65,
+        "accessibility": 100,
+        "freshness": 55
+      },
+      "discoveredVia": "https://api.lu.ma/discover/get-paginated-events",
+      "checkedAt": "2026-12-29T00:03:14.966Z",
+      "missedSweeps": 0
+    },
+    {
+      "id": "0n0tyziv",
+      "url": "https://luma.com/0n0tyziv",
+      "provenance": {
+        "kind": "observed",
+        "inputs": [
+          {
+            "file": "data/luma-api.json",
+            "sha256": "20f318ef3a9b0a472ef91eeca87b55aa5623b723d0f3288ff3a373d5e26a410a"
+          }
+        ],
+        "contentSha256": "346facf64fb3008d1fb16486477c19903ab07497ac90277901134feff0426f15"
+      },
+      "platform": "luma",
+      "category": "hackathon",
+      "adjacentReason": null,
+      "title": "Almaden Hacks",
+      "organizer": "Personal",
+      "venue": "Almaden",
+      "city": "San Jose",
+      "area": "South Bay",
+      "region": "bay-area",
+      "regionLabel": "Bay Area",
+      "start": "2027-06-05T08:10:00-07:00",
+      "end": "2027-06-05T09:50:00-07:00",
+      "timezone": "America/Los_Angeles",
+      "dateLabel": "JUN 05",
+      "dateDetail": "Sat · 8:10am–9:50am",
+      "timeUnverified": false,
+      "status": "Open",
+      "prize": "Not listed",
+      "tags": [
+        "Tech"
+      ],
+      "going": 25,
+      "why": "2-hour build with demos, team formation.",
+      "score": 69,
+      "confidence": 78,
+      "scores": {
+        "confidence": 78,
+        "builderValue": 55,
+        "accessibility": 92,
+        "freshness": 40
+      },
+      "discoveredVia": "https://api.lu.ma/calendar/get-items",
+      "checkedAt": "2026-12-29T22:01:15.884Z",
+      "missedSweeps": 0
+    },
+    {
+      "id": "external-evensonarisnord-devpost-com--153cc158",
+      "url": "https://evensonarisnord.devpost.com",
+      "provenance": {
+        "kind": "observed",
+        "inputs": [
+          {
+            "file": "data/devpost-candidates.json",
+            "sha256": "e9b16cc6edd8ad58081a3c06f9ada10e2b2047764164e5f94ae68128491a2fb8"
+          }
+        ],
+        "contentSha256": "151215645f9c1e4e934a5770803550c8ed04d07f69ec446fc342da7b8e6e8fdb"
+      },
+      "platform": "external",
+      "category": "hackathon",
+      "adjacentReason": null,
+      "title": "evensonarisnord",
+      "organizer": "HoustonHacks2026",
+      "venue": null,
+      "city": null,
+      "area": "Online",
+      "region": "online",
+      "regionLabel": "Online",
+      "start": "2026-12-31T00:00:00-08:00",
+      "end": "2026-12-31T23:59:00-08:00",
+      "timezone": "America/Los_Angeles",
+      "dateLabel": "DEC 31",
+      "dateDetail": "Time on event page",
+      "timeUnverified": true,
+      "status": "Check page",
+      "prize": "$150 prizes",
+      "tags": [],
+      "going": 209,
+      "why": "24-hour build with a submission deadline; $150 prizes.",
+      "score": 68,
+      "confidence": 52,
+      "scores": {
+        "confidence": 52,
+        "builderValue": 80,
+        "accessibility": 60,
+        "freshness": 100
+      },
+      "discoveredVia": "https://devpost.com/api/hackathons",
+      "checkedAt": "2026-12-29T22:10:33.904Z",
+      "missedSweeps": 0
+    },
+    {
+      "id": "external-playzy-games-hackathon-devpost-com--a32e3de5",
+      "url": "https://playzy-games-hackathon.devpost.com",
+      "provenance": {
+        "kind": "observed",
+        "inputs": [
+          {
+            "file": "data/devpost-candidates.json",
+            "sha256": "e9b16cc6edd8ad58081a3c06f9ada10e2b2047764164e5f94ae68128491a2fb8"
+          }
+        ],
+        "contentSha256": "43a64a9e87489b299928deff41cf4790e690c4f56127a768ca58b58ec24965b4"
+      },
+      "platform": "external",
+      "category": "hackathon",
+      "adjacentReason": null,
+      "title": "Playzy Games Hackathon",
+      "organizer": "Playzy",
+      "venue": null,
+      "city": null,
+      "area": "Online",
+      "region": "online",
+      "regionLabel": "Online",
+      "start": "2027-01-29T00:00:00-08:00",
+      "end": "2027-02-04T23:59:00-08:00",
+      "timezone": "America/Los_Angeles",
+      "dateLabel": "JAN 29",
+      "dateDetail": "Time on event page",
+      "timeUnverified": true,
+      "status": "Check page",
+      "prize": "Not listed",
+      "tags": [],
+      "going": 28,
+      "why": "7-day build with a submission deadline.",
+      "score": 68,
+      "confidence": 78,
+      "scores": {
+        "confidence": 78,
+        "builderValue": 65,
+        "accessibility": 60,
+        "freshness": 55
+      },
+      "discoveredVia": "https://devpost.com/api/hackathons",
+      "checkedAt": "2026-12-29T22:10:21.524Z",
+      "missedSweeps": 0
+    },
+    {
+      "id": "external-megahackathon-27-devpost-com--4485a6e0",
+      "url": "https://megahackathon-27.devpost.com",
+      "provenance": {
+        "kind": "observed",
+        "inputs": [
+          {
+            "file": "data/devpost-candidates.json",
+            "sha256": "e9b16cc6edd8ad58081a3c06f9ada10e2b2047764164e5f94ae68128491a2fb8"
+          }
+        ],
+        "contentSha256": "26c90e08339fa2fa69a9ef845eed107ac92c5ba0112a9444eda17b285b56a492"
+      },
+      "platform": "external",
+      "category": "hackathon",
+      "adjacentReason": null,
+      "title": "MEGA Hackathon 2027",
+      "organizer": "MegaHackathonLeague",
+      "venue": null,
+      "city": null,
+      "area": "Online",
+      "region": "online",
+      "regionLabel": "Online",
+      "start": "2027-02-14T00:00:00-08:00",
+      "end": "2027-02-21T23:59:00-08:00",
+      "timezone": "America/Los_Angeles",
+      "dateLabel": "FEB 14",
+      "dateDetail": "Time on event page",
+      "timeUnverified": true,
+      "status": "Check page",
+      "prize": "Not listed",
+      "tags": [],
+      "going": 58,
+      "why": "8-day build with a submission deadline.",
+      "score": 68,
+      "confidence": 78,
+      "scores": {
+        "confidence": 78,
+        "builderValue": 65,
+        "accessibility": 60,
+        "freshness": 55
+      },
+      "discoveredVia": "https://devpost.com/api/hackathons",
+      "checkedAt": "2026-12-29T22:10:31.514Z",
+      "missedSweeps": 0
+    },
+    {
+      "id": "external-machineage-devpost-com--c0c72b7f",
+      "url": "https://machineage.devpost.com",
+      "provenance": {
+        "kind": "observed",
+        "inputs": [
+          {
+            "file": "data/devpost-candidates.json",
+            "sha256": "e9b16cc6edd8ad58081a3c06f9ada10e2b2047764164e5f94ae68128491a2fb8"
+          }
+        ],
+        "contentSha256": "b724e37632ec2999f5c5876e52eb030cebcd889cacf137a7d0eab40264c827ad"
+      },
+      "platform": "external",
+      "category": "hackathon",
+      "adjacentReason": null,
+      "title": "MACHINE AGE",
+      "organizer": "Paramam",
+      "venue": null,
+      "city": null,
+      "area": "Online",
+      "region": "online",
+      "regionLabel": "Online",
+      "start": "2027-01-01T00:00:00-08:00",
+      "end": "2027-03-31T23:59:00-07:00",
+      "timezone": "America/Los_Angeles",
+      "dateLabel": "JAN 01",
+      "dateDetail": "Time on event page",
+      "timeUnverified": true,
+      "status": "Check page",
+      "prize": "$10,000 prizes",
+      "tags": [],
+      "going": 523,
+      "why": "90-day build with a submission deadline; $10,000 prizes.",
+      "score": 67,
+      "confidence": 52,
+      "scores": {
+        "confidence": 52,
+        "builderValue": 80,
+        "accessibility": 60,
+        "freshness": 92
+      },
+      "discoveredVia": "https://devpost.com/api/hackathons",
+      "checkedAt": "2026-12-29T22:10:28.330Z",
+      "missedSweeps": 0
+    },
+    {
+      "id": "external-frost-byte-devpost-com--3171d83a",
+      "url": "https://frost-byte.devpost.com",
+      "provenance": {
+        "kind": "observed",
+        "inputs": [
+          {
+            "file": "data/devpost-candidates.json",
+            "sha256": "e9b16cc6edd8ad58081a3c06f9ada10e2b2047764164e5f94ae68128491a2fb8"
+          }
+        ],
+        "contentSha256": "d0f50dd151c2de2c7cd885da4fa8bd9d3053acdfcaac07f69e290e27244e0660"
+      },
+      "platform": "external",
+      "category": "hackathon",
+      "adjacentReason": null,
+      "title": "FrostByte",
+      "organizer": "FrostByte",
+      "venue": null,
+      "city": null,
+      "area": "Online",
+      "region": "online",
+      "regionLabel": "Online",
+      "start": "2027-01-02T00:00:00-08:00",
+      "end": "2027-01-17T23:59:00-08:00",
+      "timezone": "America/Los_Angeles",
+      "dateLabel": "JAN 02",
+      "dateDetail": "Time on event page",
+      "timeUnverified": true,
+      "status": "Check page",
+      "prize": "$98,382 prizes",
+      "tags": [],
+      "going": 252,
+      "why": "16-day build with a submission deadline; $98,382 prizes.",
+      "score": 67,
+      "confidence": 52,
+      "scores": {
+        "confidence": 52,
+        "builderValue": 80,
+        "accessibility": 60,
+        "freshness": 92
+      },
+      "discoveredVia": "https://devpost.com/api/hackathons",
+      "checkedAt": "2026-12-29T22:10:25.913Z",
+      "missedSweeps": 0
+    },
+    {
+      "id": "aisafety-iq97",
+      "url": "https://luma.com/aisafety-iq97",
+      "provenance": {
+        "kind": "observed",
+        "inputs": [
+          {
+            "file": "data/luma-api.json",
+            "sha256": "20f318ef3a9b0a472ef91eeca87b55aa5623b723d0f3288ff3a373d5e26a410a"
+          }
+        ],
+        "contentSha256": "06e58d8688a1589a438e37c77920f99721d47b68a308d20e835cb7614e3fb202"
+      },
+      "platform": "luma",
+      "category": "hackathon",
+      "adjacentReason": null,
+      "title": "Project-a-thon: Short Timelines",
+      "organizer": "AI Safety San Francisco",
+      "venue": "Mox",
+      "city": "San Francisco",
+      "area": "SF",
+      "region": "bay-area",
+      "regionLabel": "Bay Area",
+      "start": "2027-01-05T18:30:00-08:00",
+      "end": "2027-01-05T20:30:00-08:00",
+      "timezone": "America/Los_Angeles",
+      "dateLabel": "JAN 05",
+      "dateDetail": "Tue · 6:30pm–8:30pm",
+      "timeUnverified": false,
+      "status": "Sold out",
+      "prize": "Not listed",
+      "tags": [],
+      "going": 86,
+      "why": "2-hour build.",
+      "score": 66,
+      "confidence": 78,
+      "scores": {
+        "confidence": 78,
+        "builderValue": 55,
+        "accessibility": 43,
+        "freshness": 84
+      },
+      "discoveredVia": "https://luma.com/aisafety-sf",
+      "checkedAt": "2026-12-29T00:03:15.207Z",
+      "missedSweeps": 0
+    },
+    {
+      "id": "j95l4cwz",
+      "url": "https://luma.com/j95l4cwz",
+      "provenance": {
+        "kind": "observed",
+        "inputs": [
+          {
+            "file": "data/luma-api.json",
+            "sha256": "20f318ef3a9b0a472ef91eeca87b55aa5623b723d0f3288ff3a373d5e26a410a"
+          }
+        ],
+        "contentSha256": "d72a0ee431ab1acd4510601fb07597677a1a12bfeab4b195aa943bdc1125ea34"
+      },
+      "platform": "luma",
+      "category": "hackathon",
+      "adjacentReason": null,
+      "title": "Mango Hacks",
+      "organizer": "krishay suresh",
+      "venue": null,
+      "city": null,
+      "area": "Online",
+      "region": "online",
+      "regionLabel": "Online",
+      "start": "2027-01-23T08:00:00-08:00",
+      "end": "2027-01-23T20:30:00-08:00",
+      "timezone": "America/Los_Angeles",
+      "dateLabel": "JAN 23",
+      "dateDetail": "Sat · 8am–8:30pm",
+      "timeUnverified": false,
+      "status": "Approval",
+      "prize": "Not listed",
+      "tags": [
+        "Tech"
+      ],
+      "going": 155,
+      "why": "13-hour build.",
+      "score": 66,
+      "confidence": 62,
+      "scores": {
+        "confidence": 62,
+        "builderValue": 65,
+        "accessibility": 74,
+        "freshness": 70
+      },
+      "discoveredVia": "https://luma.com/discover/sf/tech",
+      "checkedAt": "2026-12-29T00:03:15.463Z",
+      "missedSweeps": 0
+    },
+    {
+      "id": "external-checkpoint-1-devpost-com--c5d04e3c",
+      "url": "https://checkpoint-1.devpost.com",
+      "provenance": {
+        "kind": "observed",
+        "inputs": [
+          {
+            "file": "data/devpost-candidates.json",
+            "sha256": "e9b16cc6edd8ad58081a3c06f9ada10e2b2047764164e5f94ae68128491a2fb8"
+          }
+        ],
+        "contentSha256": "fc0cb32daa2aa894159ea057f118e8e9431e197f400b8ab4888c39da52892a03"
+      },
+      "platform": "external",
+      "category": "hackathon",
+      "adjacentReason": null,
+      "title": "checkpoint 1 — games for good",
+      "organizer": "Checkpoint",
+      "venue": null,
+      "city": null,
+      "area": "Online",
+      "region": "online",
+      "regionLabel": "Online",
+      "start": "2027-01-08T00:00:00-08:00",
+      "end": "2027-01-10T23:59:00-08:00",
+      "timezone": "America/Los_Angeles",
+      "dateLabel": "JAN 08",
+      "dateDetail": "Time on event page",
+      "timeUnverified": true,
+      "status": "Check page",
+      "prize": "$18,221 prizes",
+      "tags": [
+        "Social impact"
+      ],
+      "going": 480,
+      "why": "3-day build with a submission deadline; $18,221 prizes.",
+      "score": 65,
+      "confidence": 52,
+      "scores": {
+        "confidence": 52,
+        "builderValue": 80,
+        "accessibility": 60,
+        "freshness": 84
+      },
+      "discoveredVia": "https://devpost.com/api/hackathons",
+      "checkedAt": "2026-12-29T22:10:32.731Z",
+      "missedSweeps": 0
+    },
+    {
+      "id": "external-hackstorm3-devpost-com--af663478",
+      "url": "https://hackstorm3.devpost.com",
+      "provenance": {
+        "kind": "observed",
+        "inputs": [
+          {
+            "file": "data/devpost-candidates.json",
+            "sha256": "e9b16cc6edd8ad58081a3c06f9ada10e2b2047764164e5f94ae68128491a2fb8"
+          }
+        ],
+        "contentSha256": "edeaf3ed1de117c5706a8af8fd2cd138b7a88c0f88b807b2ec00bce36dbf6efd"
+      },
+      "platform": "external",
+      "category": "hackathon",
+      "adjacentReason": null,
+      "title": "HackStorm 3.0: Sense, Think and Act",
+      "organizer": "HackStorm",
+      "venue": "San Francisco, California, USA",
+      "city": "San Francisco",
+      "area": "SF",
+      "region": "bay-area",
+      "regionLabel": "Bay Area",
+      "start": "2027-01-15T00:00:00-08:00",
+      "end": "2027-01-17T23:59:00-08:00",
+      "timezone": "America/Los_Angeles",
+      "dateLabel": "JAN 15",
+      "dateDetail": "Time on event page",
+      "timeUnverified": true,
+      "status": "Check page",
+      "prize": "$5,200 prizes",
+      "tags": [],
+      "going": 85,
+      "why": "3-day build with a submission deadline; $5,200 prizes.",
+      "score": 65,
+      "confidence": 52,
+      "scores": {
+        "confidence": 52,
+        "builderValue": 80,
+        "accessibility": 68,
+        "freshness": 70
+      },
+      "discoveredVia": "https://devpost.com/api/hackathons",
+      "checkedAt": "2026-12-29T22:10:03.505Z",
+      "missedSweeps": 0
+    },
+    {
+      "id": "external-datahacks-ds3ucsd-com--cecb855b",
+      "url": "https://datahacks.ds3ucsd.com",
+      "provenance": {
+        "kind": "observed",
+        "inputs": [
+          {
+            "file": "data/mlh-candidates.json",
+            "sha256": "c46ae5d9a56e1428246350998ab278207d6c601c36b7623d27f561263b6a790d"
+          }
+        ],
+        "contentSha256": "145fec8e0f01802b1b6f826088b313ce93559e47fc47c7ca01cdf0b28fa16700"
+      },
+      "platform": "external",
+      "category": "hackathon",
+      "adjacentReason": null,
+      "title": "DataHacks",
+      "organizer": "Major League Hacking",
+      "venue": null,
+      "city": "La Jolla",
+      "area": "San Diego",
+      "region": "san-diego",
+      "regionLabel": "San Diego",
+      "start": "2027-01-16T05:00:00-08:00",
+      "end": "2027-01-17T15:30:00-08:00",
+      "timezone": "America/Los_Angeles",
+      "dateLabel": "JAN 16",
+      "dateDetail": "Time on event page",
+      "timeUnverified": true,
+      "status": "Check page",
+      "prize": "Not listed",
+      "tags": [],
+      "going": null,
+      "why": "2-day build.",
+      "score": 65,
+      "confidence": 62,
+      "scores": {
+        "confidence": 62,
+        "builderValue": 65,
+        "accessibility": 68,
+        "freshness": 70
+      },
+      "discoveredVia": "https://www.mlh.com/seasons",
+      "checkedAt": "2026-12-29T22:10:34.538Z",
+      "missedSweeps": 0
+    },
+    {
+      "id": "external-wics-hackathon-devpost-com--2d7f6f88",
+      "url": "https://wics-hackathon.devpost.com",
+      "provenance": {
+        "kind": "observed",
+        "inputs": [
+          {
+            "file": "data/devpost-candidates.json",
+            "sha256": "e9b16cc6edd8ad58081a3c06f9ada10e2b2047764164e5f94ae68128491a2fb8"
+          }
+        ],
+        "contentSha256": "5cefe13ac3b15536e8cda09a7a5e70ce536b8e7b2efe5c0c2d92684eb4fe0a6c"
+      },
+      "platform": "external",
+      "category": "hackathon",
+      "adjacentReason": null,
+      "title": "WiCS Hackathon",
+      "organizer": "MLH",
+      "venue": null,
+      "city": null,
+      "area": "Online",
+      "region": "online",
+      "regionLabel": "Online",
+      "start": "2027-02-28T00:00:00-08:00",
+      "end": "2027-03-02T23:59:00-08:00",
+      "timezone": "America/Los_Angeles",
+      "dateLabel": "FEB 28",
+      "dateDetail": "Time on event page",
+      "timeUnverified": true,
+      "status": "Check page",
+      "prize": "Not listed",
+      "tags": [
+        "Design"
+      ],
+      "going": 35,
+      "why": "3-day build with a submission deadline.",
+      "score": 65,
+      "confidence": 78,
+      "scores": {
+        "confidence": 78,
+        "builderValue": 65,
+        "accessibility": 60,
+        "freshness": 40
+      },
+      "discoveredVia": "https://devpost.com/api/hackathons",
+      "checkedAt": "2026-12-29T22:10:32.324Z",
+      "missedSweeps": 0
+    },
+    {
+      "id": "external-medx-hacks-devpost-com--2f12a830",
+      "url": "https://medx-hacks.devpost.com",
+      "provenance": {
+        "kind": "observed",
+        "inputs": [
+          {
+            "file": "data/devpost-candidates.json",
+            "sha256": "e9b16cc6edd8ad58081a3c06f9ada10e2b2047764164e5f94ae68128491a2fb8"
+          }
+        ],
+        "contentSha256": "6c6c40d7749d18cc3f0f7d94178dd30ce0625b4b514650959360d2215c257047"
+      },
+      "platform": "external",
+      "category": "hackathon",
+      "adjacentReason": null,
+      "title": "Health Hacks",
+      "organizer": "Independent Student Organizer",
+      "venue": null,
+      "city": null,
+      "area": "Online",
+      "region": "online",
+      "regionLabel": "Online",
+      "start": "2027-06-02T00:00:00-07:00",
+      "end": "2027-06-17T23:59:00-07:00",
+      "timezone": "America/Los_Angeles",
+      "dateLabel": "JUN 02",
+      "dateDetail": "Time on event page",
+      "timeUnverified": true,
+      "status": "Check page",
+      "prize": "Not listed",
+      "tags": [],
+      "going": 8,
+      "why": "16-day build with a submission deadline.",
+      "score": 65,
+      "confidence": 78,
+      "scores": {
+        "confidence": 78,
+        "builderValue": 65,
+        "accessibility": 60,
+        "freshness": 40
+      },
+      "discoveredVia": "https://devpost.com/api/hackathons",
+      "checkedAt": "2026-12-29T22:10:22.300Z",
+      "missedSweeps": 0
+    },
+    {
+      "id": "external-ecwoc-devpost-com--d3fb2372",
+      "url": "https://ecwoc.devpost.com",
+      "provenance": {
+        "kind": "observed",
+        "inputs": [
+          {
+            "file": "data/devpost-candidates.json",
+            "sha256": "e9b16cc6edd8ad58081a3c06f9ada10e2b2047764164e5f94ae68128491a2fb8"
+          }
+        ],
+        "contentSha256": "8e39b483cf47a50947a1b580cdea379800c059d46c4d9c1180fb229e408bddaa"
+      },
+      "platform": "external",
+      "category": "hackathon",
+      "adjacentReason": null,
+      "title": "Global Open source competition (Elite Coders Winter of Code)",
+      "organizer": "elite coders",
+      "venue": null,
+      "city": null,
+      "area": "Online",
+      "region": "online",
+      "regionLabel": "Online",
+      "start": "2026-11-29T00:00:00-08:00",
+      "end": "2026-12-31T23:59:00-08:00",
+      "timezone": "America/Los_Angeles",
+      "dateLabel": "NOV 29",
+      "dateDetail": "Time on event page",
+      "timeUnverified": true,
+      "status": "Open",
+      "prize": "Not listed",
+      "tags": [],
+      "going": 207,
+      "why": "33-day build with a submission deadline.",
+      "score": 63,
+      "confidence": 36,
+      "scores": {
+        "confidence": 36,
+        "builderValue": 65,
+        "accessibility": 92,
+        "freshness": 96
+      },
+      "discoveredVia": "https://devpost.com/api/hackathons",
+      "checkedAt": "2026-12-29T22:10:12.304Z",
+      "missedSweeps": 0
+    },
+    {
+      "id": "external-neuro-quest-devpost-com--068363aa",
+      "url": "https://neuro-quest.devpost.com",
+      "provenance": {
+        "kind": "observed",
+        "inputs": [
+          {
+            "file": "data/devpost-candidates.json",
+            "sha256": "e9b16cc6edd8ad58081a3c06f9ada10e2b2047764164e5f94ae68128491a2fb8"
+          }
+        ],
+        "contentSha256": "8560dd2185b97a28cb18c53dac2a40f59af13754effec734cd15da74c021fa01"
+      },
+      "platform": "external",
+      "category": "hackathon",
+      "adjacentReason": null,
+      "title": "NeuroQuest - Exploring the Science of the Mind",
+      "organizer": "GlobalInnovationLeague",
+      "venue": null,
+      "city": null,
+      "area": "Online",
+      "region": "online",
+      "regionLabel": "Online",
+      "start": "2026-12-05T00:00:00-08:00",
+      "end": "2026-12-30T23:59:00-08:00",
+      "timezone": "America/Los_Angeles",
+      "dateLabel": "DEC 05",
+      "dateDetail": "Time on event page",
+      "timeUnverified": true,
+      "status": "Open",
+      "prize": "Not listed",
+      "tags": [],
+      "going": 282,
+      "why": "26-day build with a submission deadline.",
+      "score": 63,
+      "confidence": 36,
+      "scores": {
+        "confidence": 36,
+        "builderValue": 65,
+        "accessibility": 92,
+        "freshness": 96
+      },
+      "discoveredVia": "https://devpost.com/api/hackathons",
+      "checkedAt": "2026-12-29T22:10:11.126Z",
+      "missedSweeps": 0
+    },
+    {
+      "id": "external-jerseyjam-devpost-com--bedf7ca4",
+      "url": "https://jerseyjam.devpost.com",
+      "provenance": {
+        "kind": "observed",
+        "inputs": [
+          {
+            "file": "data/devpost-candidates.json",
+            "sha256": "e9b16cc6edd8ad58081a3c06f9ada10e2b2047764164e5f94ae68128491a2fb8"
+          }
+        ],
+        "contentSha256": "1e5bad0231fb6d51186daec8e7478292dc47e44ba68f4be208b52d9ff31c7839"
+      },
+      "platform": "external",
+      "category": "hackathon",
+      "adjacentReason": null,
+      "title": "JerseyJam",
+      "organizer": "NJhackers",
+      "venue": null,
+      "city": null,
+      "area": "Online",
+      "region": "online",
+      "regionLabel": "Online",
+      "start": "2027-01-23T00:00:00-08:00",
+      "end": "2027-01-30T23:59:00-08:00",
+      "timezone": "America/Los_Angeles",
+      "dateLabel": "JAN 23",
+      "dateDetail": "Time on event page",
+      "timeUnverified": true,
+      "status": "Check page",
+      "prize": "$1,000 prizes",
+      "tags": [
+        "Design"
+      ],
+      "going": 32,
+      "why": "8-day build with a submission deadline; $1,000 prizes.",
+      "score": 63,
+      "confidence": 52,
+      "scores": {
+        "confidence": 52,
+        "builderValue": 80,
+        "accessibility": 60,
+        "freshness": 70
+      },
+      "discoveredVia": "https://devpost.com/api/hackathons",
+      "checkedAt": "2026-12-29T22:10:23.901Z",
+      "missedSweeps": 0
+    },
+    {
+      "id": "external-larpable-pitch-competition-devpost-com--2f8dc11c",
+      "url": "https://larpable-pitch-competition.devpost.com",
+      "provenance": {
+        "kind": "observed",
+        "inputs": [
+          {
+            "file": "data/devpost-candidates.json",
+            "sha256": "e9b16cc6edd8ad58081a3c06f9ada10e2b2047764164e5f94ae68128491a2fb8"
+          }
+        ],
+        "contentSha256": "07fac7d481499da3b79973a1b755fa633b7c86ad06858b3fc883d8b731444d5d"
+      },
+      "platform": "external",
+      "category": "hackathon",
+      "adjacentReason": null,
+      "title": "Larpable Pitch Competition",
+      "organizer": "Larpable",
+      "venue": null,
+      "city": null,
+      "area": "Online",
+      "region": "online",
+      "regionLabel": "Online",
+      "start": "2027-01-25T00:00:00-08:00",
+      "end": "2027-02-01T23:59:00-08:00",
+      "timezone": "America/Los_Angeles",
+      "dateLabel": "JAN 25",
+      "dateDetail": "Time on event page",
+      "timeUnverified": true,
+      "status": "Check page",
+      "prize": "$150 prizes",
+      "tags": [],
+      "going": 6,
+      "why": "8-day build with a submission deadline; $150 prizes.",
+      "score": 63,
+      "confidence": 52,
+      "scores": {
+        "confidence": 52,
+        "builderValue": 80,
+        "accessibility": 60,
+        "freshness": 70
+      },
+      "discoveredVia": "https://devpost.com/api/hackathons",
+      "checkedAt": "2026-12-29T22:10:23.512Z",
+      "missedSweeps": 0
+    },
+    {
+      "id": "external-launchlyapp-devpost-com--03aed8b5",
+      "url": "https://launchlyapp.devpost.com",
+      "provenance": {
+        "kind": "observed",
+        "inputs": [
+          {
+            "file": "data/devpost-candidates.json",
+            "sha256": "e9b16cc6edd8ad58081a3c06f9ada10e2b2047764164e5f94ae68128491a2fb8"
+          }
+        ],
+        "contentSha256": "8988856ad4a00def181f3e5f9921cd8d816373794d33f93a8955b6ca9cb602d9"
+      },
+      "platform": "external",
+      "category": "hackathon",
+      "adjacentReason": null,
+      "title": "Launchly Project Sprint",
+      "organizer": "Launchly",
+      "venue": null,
+      "city": null,
+      "area": "Online",
+      "region": "online",
+      "regionLabel": "Online",
+      "start": "2027-01-27T00:00:00-08:00",
+      "end": "2027-02-24T23:59:00-08:00",
+      "timezone": "America/Los_Angeles",
+      "dateLabel": "JAN 27",
+      "dateDetail": "Time on event page",
+      "timeUnverified": true,
+      "status": "Check page",
+      "prize": "$1,500 prizes",
+      "tags": [
+        "Social impact"
+      ],
+      "going": 88,
+      "why": "29-day build with a submission deadline; $1,500 prizes.",
+      "score": 63,
+      "confidence": 52,
+      "scores": {
+        "confidence": 52,
+        "builderValue": 80,
+        "accessibility": 60,
+        "freshness": 70
+      },
+      "discoveredVia": "https://devpost.com/api/hackathons",
+      "checkedAt": "2026-12-29T22:10:29.112Z",
+      "missedSweeps": 0
+    },
+    {
+      "id": "external-eventbrite-com-e-global-game-jam-2027-dg717-tickets-20-1675a5b7",
+      "url": "https://www.eventbrite.com/e/global-game-jam-2027-dg717-tickets-2004924950498",
+      "provenance": {
+        "kind": "observed",
+        "inputs": [
+          {
+            "file": "data/eventbrite-candidates.json",
+            "sha256": "1f680f2f9f686993899b871e917d325f1afac3cc2f87b092c9dc01a037c92bf5"
+          }
+        ],
+        "contentSha256": "989af761fea940f4d4c49d42ad0e0fbd76bbb5173a7d1891354ef120f7671eaf"
+      },
+      "platform": "external",
+      "category": "hackathon",
+      "adjacentReason": null,
+      "title": "Global Game Jam 2027 @ DG717",
+      "organizer": "eventbrite.com",
+      "venue": "717 Market St",
+      "city": "San Francisco",
+      "area": "SF",
+      "region": "bay-area",
+      "regionLabel": "Bay Area",
+      "start": "2027-01-29T00:00:00-08:00",
+      "end": "2027-01-31T23:59:00-08:00",
+      "timezone": "America/Los_Angeles",
+      "dateLabel": "JAN 29",
+      "dateDetail": "Time on event page",
+      "timeUnverified": true,
+      "status": "Check page",
+      "prize": "Not listed",
+      "tags": [],
+      "going": null,
+      "why": "3-day build.",
+      "score": 63,
+      "confidence": 62,
+      "scores": {
+        "confidence": 62,
+        "builderValue": 65,
+        "accessibility": 68,
+        "freshness": 55
+      },
+      "discoveredVia": "eventbrite",
+      "checkedAt": "2026-12-29T21:44:37.106Z",
+      "missedSweeps": 0
+    },
+    {
+      "id": "external-women-in-data-2026-devpost-com--f16cbe89",
+      "url": "https://women-in-data-2026.devpost.com",
+      "provenance": {
+        "kind": "observed",
+        "inputs": [
+          {
+            "file": "data/devpost-candidates.json",
+            "sha256": "e9b16cc6edd8ad58081a3c06f9ada10e2b2047764164e5f94ae68128491a2fb8"
+          }
+        ],
+        "contentSha256": "ff5a429c4c233d9e082bfa6ce4fd0b8783f00818007c62601e547832010aaca1"
+      },
+      "platform": "external",
+      "category": "hackathon",
+      "adjacentReason": null,
+      "title": "Women in Data",
+      "organizer": "women in data",
+      "venue": null,
+      "city": null,
+      "area": "Online",
+      "region": "online",
+      "regionLabel": "Online",
+      "start": "2027-01-20T00:00:00-08:00",
+      "end": "2027-01-23T23:59:00-08:00",
+      "timezone": "America/Los_Angeles",
+      "dateLabel": "JAN 20",
+      "dateDetail": "Time on event page",
+      "timeUnverified": true,
+      "status": "Check page",
+      "prize": "Prizes listed",
+      "tags": [
+        "Data"
+      ],
+      "going": 217,
+      "why": "4-day build with a submission deadline; prizes listed.",
+      "score": 62,
+      "confidence": 52,
+      "scores": {
+        "confidence": 52,
+        "builderValue": 73,
+        "accessibility": 60,
+        "freshness": 70
+      },
+      "discoveredVia": "https://devpost.com/api/hackathons",
+      "checkedAt": "2026-12-29T22:10:26.708Z",
+      "missedSweeps": 0
+    },
+    {
+      "id": "external-hacktitan-devpost-com--9124753b",
+      "url": "https://hacktitan.devpost.com",
+      "provenance": {
+        "kind": "observed",
+        "inputs": [
+          {
+            "file": "data/devpost-candidates.json",
+            "sha256": "e9b16cc6edd8ad58081a3c06f9ada10e2b2047764164e5f94ae68128491a2fb8"
+          }
+        ],
+        "contentSha256": "a249dcb487edc58c77d2f640bfa2539d849158bd7c7f1a2e376ae14426e852bc"
+      },
+      "platform": "external",
+      "category": "hackathon",
+      "adjacentReason": null,
+      "title": "HackTitan",
+      "organizer": "IWU",
+      "venue": null,
+      "city": null,
+      "area": "Online",
+      "region": "online",
+      "regionLabel": "Online",
+      "start": "2027-02-02T00:00:00-08:00",
+      "end": "2027-02-04T23:59:00-08:00",
+      "timezone": "America/Los_Angeles",
+      "dateLabel": "FEB 02",
+      "dateDetail": "Time on event page",
+      "timeUnverified": true,
+      "status": "Check page",
+      "prize": "$10,000 prizes",
+      "tags": [],
+      "going": 377,
+      "why": "3-day build with a submission deadline; $10,000 prizes.",
+      "score": 61,
+      "confidence": 52,
+      "scores": {
+        "confidence": 52,
+        "builderValue": 80,
+        "accessibility": 60,
+        "freshness": 55
+      },
+      "discoveredVia": "https://devpost.com/api/hackathons",
+      "checkedAt": "2026-12-29T22:10:33.107Z",
+      "missedSweeps": 0
+    },
+    {
+      "id": "external-aiforhumanimpact-devpost-com--2e4ea50c",
+      "url": "https://aiforhumanimpact.devpost.com",
+      "provenance": {
+        "kind": "observed",
+        "inputs": [
+          {
+            "file": "data/devpost-candidates.json",
+            "sha256": "e9b16cc6edd8ad58081a3c06f9ada10e2b2047764164e5f94ae68128491a2fb8"
+          }
+        ],
+        "contentSha256": "6322d0848f97e4f6caad51c22862d857711467a960736ff008710013b115bdd2"
+      },
+      "platform": "external",
+      "category": "hackathon",
+      "adjacentReason": null,
+      "title": "AI for Human Impact",
+      "organizer": "AI for Human Impact",
+      "venue": null,
+      "city": null,
+      "area": "Online",
+      "region": "online",
+      "regionLabel": "Online",
+      "start": "2027-02-06T00:00:00-08:00",
+      "end": "2027-02-13T23:59:00-08:00",
+      "timezone": "America/Los_Angeles",
+      "dateLabel": "FEB 06",
+      "dateDetail": "Time on event page",
+      "timeUnverified": true,
+      "status": "Check page",
+      "prize": "$10,200 prizes",
+      "tags": [
+        "Social impact"
+      ],
+      "going": 227,
+      "why": "8-day build with a submission deadline; $10,200 prizes.",
+      "score": 61,
+      "confidence": 52,
+      "scores": {
+        "confidence": 52,
+        "builderValue": 80,
+        "accessibility": 60,
+        "freshness": 55
+      },
+      "discoveredVia": "https://devpost.com/api/hackathons",
+      "checkedAt": "2026-12-29T22:10:31.120Z",
+      "missedSweeps": 0
+    },
+    {
+      "id": "external-devsprint-devpost-com--5a5a66a3",
+      "url": "https://devsprint.devpost.com",
+      "provenance": {
+        "kind": "observed",
+        "inputs": [
+          {
+            "file": "data/devpost-candidates.json",
+            "sha256": "e9b16cc6edd8ad58081a3c06f9ada10e2b2047764164e5f94ae68128491a2fb8"
+          }
+        ],
+        "contentSha256": "085771206de0acd3902bdb5ca4a95773640fd4e3cdc7e4741f13c1808a0f2c65"
+      },
+      "platform": "external",
+      "category": "hackathon",
+      "adjacentReason": null,
+      "title": "Devsprint",
+      "organizer": "devharbour",
+      "venue": null,
+      "city": null,
+      "area": "Online",
+      "region": "online",
+      "regionLabel": "Online",
+      "start": "2027-02-07T00:00:00-08:00",
+      "end": "2027-02-27T23:59:00-08:00",
+      "timezone": "America/Los_Angeles",
+      "dateLabel": "FEB 07",
+      "dateDetail": "Time on event page",
+      "timeUnverified": true,
+      "status": "Check page",
+      "prize": "Prizes listed",
+      "tags": [],
+      "going": 3,
+      "why": "21-day build with a submission deadline; prizes listed.",
+      "score": 59,
+      "confidence": 52,
+      "scores": {
+        "confidence": 52,
+        "builderValue": 73,
+        "accessibility": 60,
+        "freshness": 55
+      },
+      "discoveredVia": "https://devpost.com/api/hackathons",
+      "checkedAt": "2026-12-29T22:10:20.300Z",
+      "missedSweeps": 0
+    },
+    {
+      "id": "external-sourcehacksv2-devpost-com--162f771a",
+      "url": "https://sourcehacksv2.devpost.com",
+      "provenance": {
+        "kind": "observed",
+        "inputs": [
+          {
+            "file": "data/devpost-candidates.json",
+            "sha256": "e9b16cc6edd8ad58081a3c06f9ada10e2b2047764164e5f94ae68128491a2fb8"
+          }
+        ],
+        "contentSha256": "341eb6044a5e4df9c53e26615d96c780bc33cb7af271803eb6ca819f766c652f"
+      },
+      "platform": "external",
+      "category": "hackathon",
+      "adjacentReason": null,
+      "title": "SourceHacks V2",
+      "organizer": "SourceHacks",
+      "venue": null,
+      "city": null,
+      "area": "Online",
+      "region": "online",
+      "regionLabel": "Online",
+      "start": "2027-04-09T00:00:00-07:00",
+      "end": "2027-04-10T23:59:00-07:00",
+      "timezone": "America/Los_Angeles",
+      "dateLabel": "APR 09",
+      "dateDetail": "Time on event page",
+      "timeUnverified": true,
+      "status": "Check page",
+      "prize": "$100 prizes",
+      "tags": [
+        "Social impact"
+      ],
+      "going": 27,
+      "why": "2-day build with a submission deadline; $100 prizes.",
+      "score": 59,
+      "confidence": 52,
+      "scores": {
+        "confidence": 52,
+        "builderValue": 80,
+        "accessibility": 60,
+        "freshness": 40
+      },
+      "discoveredVia": "https://devpost.com/api/hackathons",
+      "checkedAt": "2026-12-29T22:10:23.115Z",
+      "missedSweeps": 0
+    },
+    {
+      "id": "external-knightlytics-devpost-com--209b5bca",
+      "url": "https://knightlytics.devpost.com",
+      "provenance": {
+        "kind": "observed",
+        "inputs": [
+          {
+            "file": "data/devpost-candidates.json",
+            "sha256": "e9b16cc6edd8ad58081a3c06f9ada10e2b2047764164e5f94ae68128491a2fb8"
+          }
+        ],
+        "contentSha256": "6f2328644455def9ec17a453dc958bcc8b1f3ae99f85d92d131cf78e6136c25d"
+      },
+      "platform": "external",
+      "category": "hackathon",
+      "adjacentReason": null,
+      "title": "Knightlytics",
+      "organizer": "UCF",
+      "venue": null,
+      "city": null,
+      "area": "Online",
+      "region": "online",
+      "regionLabel": "Online",
+      "start": "2027-04-09T00:00:00-07:00",
+      "end": "2027-04-11T23:59:00-07:00",
+      "timezone": "America/Los_Angeles",
+      "dateLabel": "APR 09",
+      "dateDetail": "Time on event page",
+      "timeUnverified": true,
+      "status": "Check page",
+      "prize": "$100 prizes",
+      "tags": [],
+      "going": 47,
+      "why": "3-day build with a submission deadline; $100 prizes.",
+      "score": 59,
+      "confidence": 52,
+      "scores": {
+        "confidence": 52,
+        "builderValue": 80,
+        "accessibility": 60,
+        "freshness": 40
+      },
+      "discoveredVia": "https://devpost.com/api/hackathons",
+      "checkedAt": "2026-12-29T22:10:29.506Z",
+      "missedSweeps": 0
+    },
+    {
+      "id": "external-brewing-codes-4-0-devpost-com--b3c2ca9e",
+      "url": "https://brewing-codes-4-0.devpost.com",
+      "provenance": {
+        "kind": "observed",
+        "inputs": [
+          {
+            "file": "data/devpost-candidates.json",
+            "sha256": "e9b16cc6edd8ad58081a3c06f9ada10e2b2047764164e5f94ae68128491a2fb8"
+          }
+        ],
+        "contentSha256": "f06eb0b573814fa1d27c29887e148e904102545c8e7a0e4c0ad24cd44fbca727"
+      },
+      "platform": "external",
+      "category": "hackathon",
+      "adjacentReason": null,
+      "title": "Brewing Codes 4.0",
+      "organizer": "HARD MODE",
+      "venue": null,
+      "city": null,
+      "area": "Online",
+      "region": "online",
+      "regionLabel": "Online",
+      "start": "2028-03-12T00:00:00-08:00",
+      "end": "2028-03-27T23:59:00-07:00",
+      "timezone": "America/Los_Angeles",
+      "dateLabel": "MAR 12",
+      "dateDetail": "Time on event page",
+      "timeUnverified": true,
+      "status": "Check page",
+      "prize": "Prizes listed",
+      "tags": [],
+      "going": 135,
+      "why": "16-day build with a submission deadline; prizes listed.",
+      "score": 57,
+      "confidence": 52,
+      "scores": {
+        "confidence": 52,
+        "builderValue": 73,
+        "accessibility": 60,
+        "freshness": 40
+      },
+      "discoveredVia": "https://devpost.com/api/hackathons",
+      "checkedAt": "2026-12-29T22:10:33.504Z",
+      "missedSweeps": 0
+    },
+    {
+      "id": "external-janhacks-2027-devpost-com--8ddf3ea3",
+      "url": "https://janhacks-2027.devpost.com",
+      "provenance": {
+        "kind": "observed",
+        "inputs": [
+          {
+            "file": "data/devpost-candidates.json",
+            "sha256": "e9b16cc6edd8ad58081a3c06f9ada10e2b2047764164e5f94ae68128491a2fb8"
+          }
+        ],
+        "contentSha256": "af0eb6a944ed58f8e1209e598bdd8107747d6b7fde698edfa56692e4d98ea803"
+      },
+      "platform": "external",
+      "category": "hackathon",
+      "adjacentReason": null,
+      "title": "JanHacks™ 2027",
+      "organizer": "JanHacks",
+      "venue": null,
+      "city": null,
+      "area": "Online",
+      "region": "online",
+      "regionLabel": "Online",
+      "start": "2027-01-01T00:00:00-08:00",
+      "end": "2027-03-01T23:59:00-08:00",
+      "timezone": "America/Los_Angeles",
+      "dateLabel": "JAN 01",
+      "dateDetail": "Time on event page",
+      "timeUnverified": true,
+      "status": "Check page",
+      "prize": "Not listed",
+      "tags": [
+        "Design"
+      ],
+      "going": 53,
+      "why": "60-day build with a submission deadline.",
+      "score": 56,
+      "confidence": 36,
+      "scores": {
+        "confidence": 36,
+        "builderValue": 65,
+        "accessibility": 60,
+        "freshness": 92
+      },
+      "discoveredVia": "https://devpost.com/api/hackathons",
+      "checkedAt": "2026-12-29T22:10:27.900Z",
+      "missedSweeps": 0
+    },
+    {
+      "id": "external-students-in-ai-build-challenge-devpost-com--73184ac9",
+      "url": "https://students-in-ai-build-challenge.devpost.com",
+      "provenance": {
+        "kind": "observed",
+        "inputs": [
+          {
+            "file": "data/devpost-candidates.json",
+            "sha256": "e9b16cc6edd8ad58081a3c06f9ada10e2b2047764164e5f94ae68128491a2fb8"
+          }
+        ],
+        "contentSha256": "8d2104e660969fbd9b2d1a9e2782f9db9cb3f0d2e490cc1e70825aa86b5b9056"
+      },
+      "platform": "external",
+      "category": "hackathon",
+      "adjacentReason": null,
+      "title": "Students in AI Build Challenge",
+      "organizer": "Students in AI",
+      "venue": null,
+      "city": null,
+      "area": "Online",
+      "region": "online",
+      "regionLabel": "Online",
+      "start": "2027-01-09T00:00:00-08:00",
+      "end": "2027-02-01T23:59:00-08:00",
+      "timezone": "America/Los_Angeles",
+      "dateLabel": "JAN 09",
+      "dateDetail": "Time on event page",
+      "timeUnverified": true,
+      "status": "Check page",
+      "prize": "Not listed",
+      "tags": [
+        "Social impact"
+      ],
+      "going": 82,
+      "why": "24-day build with a submission deadline.",
+      "score": 55,
+      "confidence": 36,
+      "scores": {
+        "confidence": 36,
+        "builderValue": 65,
+        "accessibility": 60,
+        "freshness": 84
+      },
+      "discoveredVia": "https://devpost.com/api/hackathons",
+      "checkedAt": "2026-12-29T22:10:25.112Z",
+      "missedSweeps": 0
+    },
+    {
+      "id": "external-innovation-ai-devpost-com--e3eb5fb9",
+      "url": "https://innovation-ai.devpost.com",
+      "provenance": {
+        "kind": "observed",
+        "inputs": [
+          {
+            "file": "data/devpost-candidates.json",
+            "sha256": "e9b16cc6edd8ad58081a3c06f9ada10e2b2047764164e5f94ae68128491a2fb8"
+          }
+        ],
+        "contentSha256": "9afe0a50eea0324922a75e625d084ae4510b6215f642793ecf83693abda2d7fa"
+      },
+      "platform": "external",
+      "category": "hackathon",
+      "adjacentReason": null,
+      "title": "Innovation AI",
+      "organizer": "Butt Networks",
+      "venue": null,
+      "city": null,
+      "area": "Online",
+      "region": "online",
+      "regionLabel": "Online",
+      "start": "2027-01-15T00:00:00-08:00",
+      "end": "2027-01-22T23:59:00-08:00",
+      "timezone": "America/Los_Angeles",
+      "dateLabel": "JAN 15",
+      "dateDetail": "Time on event page",
+      "timeUnverified": true,
+      "status": "Check page",
+      "prize": "Not listed",
+      "tags": [],
+      "going": 87,
+      "why": "8-day build with a submission deadline.",
+      "score": 53,
+      "confidence": 36,
+      "scores": {
+        "confidence": 36,
+        "builderValue": 65,
+        "accessibility": 60,
+        "freshness": 70
+      },
+      "discoveredVia": "https://devpost.com/api/hackathons",
+      "checkedAt": "2026-12-29T22:09:50.306Z",
+      "missedSweeps": 0
+    },
+    {
+      "id": "external-lyfehacks-devpost-com--c4c248f1",
+      "url": "https://lyfehacks.devpost.com",
+      "provenance": {
+        "kind": "observed",
+        "inputs": [
+          {
+            "file": "data/devpost-candidates.json",
+            "sha256": "e9b16cc6edd8ad58081a3c06f9ada10e2b2047764164e5f94ae68128491a2fb8"
+          }
+        ],
+        "contentSha256": "9acb8d39cb6c4d091bf6c0f2c265a27f288c5a63b5c5cb4cb0fe9bd5d3ff5f6c"
+      },
+      "platform": "external",
+      "category": "hackathon",
+      "adjacentReason": null,
+      "title": "LyfeHacks 2027",
+      "organizer": "Nerds Room Singapore",
+      "venue": null,
+      "city": null,
+      "area": "Online",
+      "region": "online",
+      "regionLabel": "Online",
+      "start": "2027-01-22T00:00:00-08:00",
+      "end": "2027-01-24T23:59:00-08:00",
+      "timezone": "America/Los_Angeles",
+      "dateLabel": "JAN 22",
+      "dateDetail": "Time on event page",
+      "timeUnverified": true,
+      "status": "Check page",
+      "prize": "Not listed",
+      "tags": [
+        "Design"
+      ],
+      "going": 17,
+      "why": "3-day build with a submission deadline.",
+      "score": 53,
+      "confidence": 36,
+      "scores": {
+        "confidence": 36,
+        "builderValue": 65,
+        "accessibility": 60,
+        "freshness": 70
+      },
+      "discoveredVia": "https://devpost.com/api/hackathons",
+      "checkedAt": "2026-12-29T22:10:24.340Z",
+      "missedSweeps": 0
+    },
+    {
+      "id": "external-brewhacks-2027-devpost-com--c9c679f3",
+      "url": "https://brewhacks-2027.devpost.com",
+      "provenance": {
+        "kind": "observed",
+        "inputs": [
+          {
+            "file": "data/devpost-candidates.json",
+            "sha256": "e9b16cc6edd8ad58081a3c06f9ada10e2b2047764164e5f94ae68128491a2fb8"
+          }
+        ],
+        "contentSha256": "fde76487c62ba1caddb4e044b9f4aa64d842086527cd145993d08bdd65287750"
+      },
+      "platform": "external",
+      "category": "hackathon",
+      "adjacentReason": null,
+      "title": "BrewHacks 2027",
+      "organizer": "COFFEE at UC Davis",
+      "venue": null,
+      "city": null,
+      "area": "Online",
+      "region": "online",
+      "regionLabel": "Online",
+      "start": "2027-01-23T00:00:00-08:00",
+      "end": "2027-01-23T23:59:00-08:00",
+      "timezone": "America/Los_Angeles",
+      "dateLabel": "JAN 23",
+      "dateDetail": "Time on event page",
+      "timeUnverified": true,
+      "status": "Check page",
+      "prize": "Not listed",
+      "tags": [],
+      "going": 1,
+      "why": "24-hour build with a submission deadline.",
+      "score": 53,
+      "confidence": 36,
+      "scores": {
+        "confidence": 36,
+        "builderValue": 65,
+        "accessibility": 60,
+        "freshness": 70
+      },
+      "discoveredVia": "https://devpost.com/api/hackathons",
+      "checkedAt": "2026-12-29T22:10:20.700Z",
+      "missedSweeps": 0
+    },
+    {
+      "id": "external-morocco-dev-challenge-2027-devpost-com--a2557a76",
+      "url": "https://morocco-dev-challenge-2027.devpost.com",
+      "provenance": {
+        "kind": "observed",
+        "inputs": [
+          {
+            "file": "data/devpost-candidates.json",
+            "sha256": "e9b16cc6edd8ad58081a3c06f9ada10e2b2047764164e5f94ae68128491a2fb8"
+          }
+        ],
+        "contentSha256": "1f4c57b456a09732edb26811d3d734666344f7d682bbc4cc6d4a000bcd8d2372"
+      },
+      "platform": "external",
+      "category": "hackathon",
+      "adjacentReason": null,
+      "title": "MOROCCO DEV CHALLENGE 2027",
+      "organizer": "Independent Student Organizer",
+      "venue": null,
+      "city": null,
+      "area": "Online",
+      "region": "online",
+      "regionLabel": "Online",
+      "start": "2027-01-24T00:00:00-08:00",
+      "end": "2027-01-30T23:59:00-08:00",
+      "timezone": "America/Los_Angeles",
+      "dateLabel": "JAN 24",
+      "dateDetail": "Time on event page",
+      "timeUnverified": true,
+      "status": "Check page",
+      "prize": "Not listed",
+      "tags": [
+        "Design"
+      ],
+      "going": 40,
+      "why": "7-day build with a submission deadline.",
+      "score": 53,
+      "confidence": 36,
+      "scores": {
+        "confidence": 36,
+        "builderValue": 65,
+        "accessibility": 60,
+        "freshness": 70
+      },
+      "discoveredVia": "https://devpost.com/api/hackathons",
+      "checkedAt": "2026-12-29T22:10:26.327Z",
+      "missedSweeps": 0
+    },
+    {
+      "id": "external-sunnyhacks-jan-2027-devpost-com--70217f38",
+      "url": "https://sunnyhacks-jan-2027.devpost.com",
+      "provenance": {
+        "kind": "observed",
+        "inputs": [
+          {
+            "file": "data/devpost-candidates.json",
+            "sha256": "e9b16cc6edd8ad58081a3c06f9ada10e2b2047764164e5f94ae68128491a2fb8"
+          }
+        ],
+        "contentSha256": "b2ec2768a824b30e96f17d62ee872186c85858d16cb8468527b8c92bf6e163b3"
+      },
+      "platform": "external",
+      "category": "hackathon",
+      "adjacentReason": null,
+      "title": "SunnyHacks Jan 2027",
+      "organizer": "SunnyHacks",
+      "venue": null,
+      "city": null,
+      "area": "Online",
+      "region": "online",
+      "regionLabel": "Online",
+      "start": "2027-01-25T00:00:00-08:00",
+      "end": "2027-02-01T23:59:00-08:00",
+      "timezone": "America/Los_Angeles",
+      "dateLabel": "JAN 25",
+      "dateDetail": "Time on event page",
+      "timeUnverified": true,
+      "status": "Check page",
+      "prize": "Not listed",
+      "tags": [],
+      "going": 456,
+      "why": "8-day build with a submission deadline.",
+      "score": 53,
+      "confidence": 36,
+      "scores": {
+        "confidence": 36,
+        "builderValue": 65,
+        "accessibility": 60,
+        "freshness": 70
+      },
+      "discoveredVia": "https://devpost.com/api/hackathons",
+      "checkedAt": "2026-12-29T22:10:28.703Z",
+      "missedSweeps": 0
+    },
+    {
+      "id": "external-hack55-devpost-com--a0a39bf3",
+      "url": "https://hack55.devpost.com",
+      "provenance": {
+        "kind": "observed",
+        "inputs": [
+          {
+            "file": "data/devpost-candidates.json",
+            "sha256": "e9b16cc6edd8ad58081a3c06f9ada10e2b2047764164e5f94ae68128491a2fb8"
+          }
+        ],
+        "contentSha256": "bf8c4a537620e1daf7fd7b523083acf0008a9b24d1aaab3db7e7e87997bbb6d5"
+      },
+      "platform": "external",
+      "category": "hackathon",
+      "adjacentReason": null,
+      "title": "hack55",
+      "organizer": "hack55",
+      "venue": null,
+      "city": null,
+      "area": "Online",
+      "region": "online",
+      "regionLabel": "Online",
+      "start": "2027-01-29T00:00:00-08:00",
+      "end": "2027-02-01T23:59:00-08:00",
+      "timezone": "America/Los_Angeles",
+      "dateLabel": "JAN 29",
+      "dateDetail": "Time on event page",
+      "timeUnverified": true,
+      "status": "Check page",
+      "prize": "Not listed",
+      "tags": [
+        "Social impact"
+      ],
+      "going": 14,
+      "why": "4-day build with a submission deadline.",
+      "score": 51,
+      "confidence": 36,
+      "scores": {
+        "confidence": 36,
+        "builderValue": 65,
+        "accessibility": 60,
+        "freshness": 55
+      },
+      "discoveredVia": "https://devpost.com/api/hackathons",
+      "checkedAt": "2026-12-29T22:10:25.511Z",
+      "missedSweeps": 0
+    },
+    {
+      "id": "external-burhacks-devpost-com--2cd1a72c",
+      "url": "https://burhacks.devpost.com",
+      "provenance": {
+        "kind": "observed",
+        "inputs": [
+          {
+            "file": "data/devpost-candidates.json",
+            "sha256": "e9b16cc6edd8ad58081a3c06f9ada10e2b2047764164e5f94ae68128491a2fb8"
+          }
+        ],
+        "contentSha256": "ca12d6dd65c6f5cd27c32f9c02792c12bb684d9d3a0e67ba44dcae1f7bc48bb8"
+      },
+      "platform": "external",
+      "category": "hackathon",
+      "adjacentReason": null,
+      "title": "BurHacks - AI For The Little Things",
+      "organizer": "BurHacks",
+      "venue": null,
+      "city": null,
+      "area": "Online",
+      "region": "online",
+      "regionLabel": "Online",
+      "start": "2027-02-05T00:00:00-08:00",
+      "end": "2027-02-12T23:59:00-08:00",
+      "timezone": "America/Los_Angeles",
+      "dateLabel": "FEB 05",
+      "dateDetail": "Time on event page",
+      "timeUnverified": true,
+      "status": "Check page",
+      "prize": "Not listed",
+      "tags": [],
+      "going": 167,
+      "why": "8-day build with a submission deadline.",
+      "score": 51,
+      "confidence": 36,
+      "scores": {
+        "confidence": 36,
+        "builderValue": 65,
+        "accessibility": 60,
+        "freshness": 55
+      },
+      "discoveredVia": "https://devpost.com/api/hackathons",
+      "checkedAt": "2026-12-29T22:10:27.107Z",
+      "missedSweeps": 0
+    },
+    {
+      "id": "external-lancerhacks-x-32290-devpost-com--e73ea094",
+      "url": "https://lancerhacks-x-32290.devpost.com",
+      "provenance": {
+        "kind": "observed",
+        "inputs": [
+          {
+            "file": "data/devpost-candidates.json",
+            "sha256": "e9b16cc6edd8ad58081a3c06f9ada10e2b2047764164e5f94ae68128491a2fb8"
+          }
+        ],
+        "contentSha256": "6849bb298e408cc21e76b09047e10c376035c001f7c0ae8b782f8cbb6bcf41ec"
+      },
+      "platform": "external",
+      "category": "hackathon",
+      "adjacentReason": null,
+      "title": "LancerHacks X",
+      "organizer": "Saint Francis High School",
+      "venue": "Mountain View, CA, USA",
+      "city": "Mountain View",
+      "area": "South Bay",
+      "region": "bay-area",
+      "regionLabel": "Bay Area",
+      "start": "2027-02-27T00:00:00-08:00",
+      "end": "2027-02-28T23:59:00-08:00",
+      "timezone": "America/Los_Angeles",
+      "dateLabel": "FEB 27",
+      "dateDetail": "Time on event page",
+      "timeUnverified": true,
+      "status": "Check page",
+      "prize": "Not listed",
+      "tags": [],
+      "going": 4,
+      "why": "2-day build with a submission deadline.",
+      "score": 51,
+      "confidence": 36,
+      "scores": {
+        "confidence": 36,
+        "builderValue": 65,
+        "accessibility": 60,
+        "freshness": 55
+      },
+      "discoveredVia": "https://devpost.com/api/hackathons",
+      "checkedAt": "2026-12-29T22:09:52.700Z",
+      "missedSweeps": 0
+    },
+    {
+      "id": "external-vaulthacks-devpost-com--aacc2812",
+      "url": "https://vaulthacks.devpost.com",
+      "provenance": {
+        "kind": "observed",
+        "inputs": [
+          {
+            "file": "data/devpost-candidates.json",
+            "sha256": "e9b16cc6edd8ad58081a3c06f9ada10e2b2047764164e5f94ae68128491a2fb8"
+          }
+        ],
+        "contentSha256": "22ee3da7b965d00044145554fa6f1860ac03735a700e89454b5042f35ddedca3"
+      },
+      "platform": "external",
+      "category": "hackathon",
+      "adjacentReason": null,
+      "title": "VaultHacks",
+      "organizer": "Mahith Meruva",
+      "venue": null,
+      "city": null,
+      "area": "Online",
+      "region": "online",
+      "regionLabel": "Online",
+      "start": "2027-03-13T00:00:00-08:00",
+      "end": "2027-03-15T23:59:00-07:00",
+      "timezone": "America/Los_Angeles",
+      "dateLabel": "MAR 13",
+      "dateDetail": "Time on event page",
+      "timeUnverified": true,
+      "status": "Check page",
+      "prize": "Not listed",
+      "tags": [],
+      "going": 13,
+      "why": "3-day build with a submission deadline.",
+      "score": 49,
+      "confidence": 36,
+      "scores": {
+        "confidence": 36,
+        "builderValue": 65,
+        "accessibility": 60,
+        "freshness": 40
+      },
+      "discoveredVia": "https://devpost.com/api/hackathons",
+      "checkedAt": "2026-12-29T22:10:21.108Z",
+      "missedSweeps": 0
+    },
+    {
+      "id": "external-keauhackthis-2027-devpost-com--49fe87b8",
+      "url": "https://keauhackthis-2027.devpost.com",
+      "provenance": {
+        "kind": "observed",
+        "inputs": [
+          {
+            "file": "data/devpost-candidates.json",
+            "sha256": "e9b16cc6edd8ad58081a3c06f9ada10e2b2047764164e5f94ae68128491a2fb8"
+          }
+        ],
+        "contentSha256": "2f86b88bec97f98e78a1596c99b9fe34c61292be8c1e89c8617fc387e4eb8555"
+      },
+      "platform": "external",
+      "category": "hackathon",
+      "adjacentReason": null,
+      "title": "KeanUHackThis 2027",
+      "organizer": "Kean University",
+      "venue": null,
+      "city": null,
+      "area": "Online",
+      "region": "online",
+      "regionLabel": "Online",
+      "start": "2027-04-02T00:00:00-07:00",
+      "end": "2027-04-03T23:59:00-07:00",
+      "timezone": "America/Los_Angeles",
+      "dateLabel": "APR 02",
+      "dateDetail": "Time on event page",
+      "timeUnverified": true,
+      "status": "Check page",
+      "prize": "Not listed",
+      "tags": [],
+      "going": 4,
+      "why": "2-day build with a submission deadline.",
+      "score": 49,
+      "confidence": 36,
+      "scores": {
+        "confidence": 36,
+        "builderValue": 65,
+        "accessibility": 60,
+        "freshness": 40
+      },
+      "discoveredVia": "https://devpost.com/api/hackathons",
+      "checkedAt": "2026-12-29T22:10:30.319Z",
+      "missedSweeps": 0
+    },
+    {
+      "id": "external-checkpoint-2-devpost-com--241bfb56",
+      "url": "https://checkpoint-2.devpost.com",
+      "provenance": {
+        "kind": "observed",
+        "inputs": [
+          {
+            "file": "data/devpost-candidates.json",
+            "sha256": "e9b16cc6edd8ad58081a3c06f9ada10e2b2047764164e5f94ae68128491a2fb8"
+          }
+        ],
+        "contentSha256": "7a207de1ef426de76bf5165292e0888110e9239ae0d40aa357a9000f996fee7b"
+      },
+      "platform": "external",
+      "category": "hackathon",
+      "adjacentReason": null,
+      "title": "checkpoint 2 — build it better",
+      "organizer": "Checkpoint",
+      "venue": null,
+      "city": null,
+      "area": "Online",
+      "region": "online",
+      "regionLabel": "Online",
+      "start": "2027-07-09T00:00:00-07:00",
+      "end": "2027-07-11T23:59:00-07:00",
+      "timezone": "America/Los_Angeles",
+      "dateLabel": "JUL 09",
+      "dateDetail": "Time on event page",
+      "timeUnverified": true,
+      "status": "Check page",
+      "prize": "Not listed",
+      "tags": [],
+      "going": 2,
+      "why": "3-day build with a submission deadline.",
+      "score": 49,
+      "confidence": 36,
+      "scores": {
+        "confidence": 36,
+        "builderValue": 65,
+        "accessibility": 60,
+        "freshness": 40
+      },
+      "discoveredVia": "https://devpost.com/api/hackathons",
+      "checkedAt": "2026-12-29T22:10:24.705Z",
+      "missedSweeps": 0
+    },
+    {
+      "id": "external-devwoc-devpost-com--193abe8a",
+      "url": "https://devwoc.devpost.com",
+      "provenance": {
+        "kind": "carried-forward",
+        "inputs": [
+          {
+            "file": "data/history/sweep-2026-12-29T10-29-58-942Z.json",
+            "sha256": "86b22f72fba0862959192933665a67f14959093a5794e57e6b46363dec5dda4c"
+          }
+        ],
+        "contentSha256": "29c481d31e18e432b6c4eceae0ebc7d7df4034e0af5e8e21cd1070acd9db4889",
+        "carriedFrom": {
+          "file": "data/history/sweep-2026-12-29T10-29-58-942Z.json",
+          "sweepCompletedAt": "2026-12-29T10:29:58.942Z"
+        },
+        "lastConfirmedAt": "2026-12-29T10:29:58.942Z"
+      },
+      "platform": "external",
+      "category": "hackathon",
+      "adjacentReason": null,
+      "title": "Dev Winter of Creativity",
+      "organizer": "Hackspire AI",
+      "venue": null,
+      "city": null,
+      "area": "Online",
+      "region": "online",
+      "regionLabel": "Online",
+      "start": "2026-12-02T00:00:00-08:00",
+      "end": "2026-12-29T23:59:00-08:00",
+      "timezone": "America/Los_Angeles",
+      "dateLabel": "DEC 02",
+      "dateDetail": "Time on event page",
+      "timeUnverified": true,
+      "status": "Open",
+      "prize": "Not listed",
+      "tags": [],
+      "going": 344,
+      "why": "28-day build with a submission deadline.",
+      "score": 63,
+      "confidence": 36,
+      "scores": {
+        "confidence": 36,
+        "builderValue": 65,
+        "accessibility": 92,
+        "freshness": 96
+      },
+      "discoveredVia": "https://devpost.com/api/hackathons",
+      "checkedAt": "2026-12-29T21:44:03.939Z",
+      "missedSweeps": 1
+    },
+    {
+      "id": "external-constructed-2026-devpost-com--f74a5b9a",
+      "url": "https://constructed-2026.devpost.com",
+      "provenance": {
+        "kind": "carried-forward",
+        "inputs": [
+          {
+            "file": "data/history/sweep-2026-12-29T10-29-58-942Z.json",
+            "sha256": "86b22f72fba0862959192933665a67f14959093a5794e57e6b46363dec5dda4c"
+          }
+        ],
+        "contentSha256": "ff6096f95d768b3da53919171a48ab4ca87e75b7be82b33d8495e8e0b3a5e77a",
+        "carriedFrom": {
+          "file": "data/history/sweep-2026-12-29T10-29-58-942Z.json",
+          "sweepCompletedAt": "2026-12-29T10:29:58.942Z"
+        },
+        "lastConfirmedAt": "2026-12-29T00:14:17.246Z"
+      },
+      "platform": "external",
+      "category": "hackathon",
+      "adjacentReason": null,
+      "title": "ConstructEd 2026",
+      "organizer": "LeapOn",
+      "venue": null,
+      "city": null,
+      "area": "Online",
+      "region": "online",
+      "regionLabel": "Online",
+      "start": "2026-12-08T00:00:00-08:00",
+      "end": "2026-12-29T23:59:00-08:00",
+      "timezone": "America/Los_Angeles",
+      "dateLabel": "DEC 08",
+      "dateDetail": "Time on event page",
+      "timeUnverified": true,
+      "status": "Open",
+      "prize": "$500 prizes",
+      "tags": [],
+      "going": 1009,
+      "why": "22-day build with a submission deadline; $500 prizes.",
+      "score": 74,
+      "confidence": 52,
+      "scores": {
+        "confidence": 52,
+        "builderValue": 80,
+        "accessibility": 92,
+        "freshness": 96
+      },
+      "discoveredVia": "https://devpost.com/api/hackathons",
+      "checkedAt": "2026-12-29T00:14:56.167Z",
+      "missedSweeps": 2
+    },
+    {
+      "id": "external-eventbrite-com-e-info-session-design-lab-x-stac-microm-63d6c894",
+      "url": "https://www.eventbrite.com/e/info-session-design-lab-x-stac-micromobility-design-a-thon-tickets-2005172045566",
+      "provenance": {
+        "kind": "carried-forward",
+        "inputs": [
+          {
+            "file": "data/history/sweep-2026-12-29T10-29-58-942Z.json",
+            "sha256": "86b22f72fba0862959192933665a67f14959093a5794e57e6b46363dec5dda4c"
+          }
+        ],
+        "contentSha256": "9b77995a360b3e96d3da65d13a10a3d539631de78ab498dab68ee294e71f905c",
+        "carriedFrom": {
+          "file": "data/history/sweep-2026-12-29T10-29-58-942Z.json",
+          "sweepCompletedAt": "2026-12-29T10:29:58.942Z"
+        },
+        "lastConfirmedAt": "2026-12-29T00:14:17.246Z"
+      },
+      "platform": "external",
+      "category": "hackathon",
+      "adjacentReason": null,
+      "title": "Info Session | Design Lab x STAC Micromobility Design-a-thon",
+      "organizer": "eventbrite.com",
+      "venue": "Design and Innovation Building",
+      "city": "San Diego",
+      "area": "San Diego",
+      "region": "san-diego",
+      "regionLabel": "San Diego",
+      "start": "2027-01-14T00:00:00-08:00",
+      "end": "2027-01-14T23:59:00-08:00",
+      "timezone": "America/Los_Angeles",
+      "dateLabel": "JAN 14",
+      "dateDetail": "Time on event page",
+      "timeUnverified": true,
+      "status": "Check page",
+      "prize": "Not listed",
+      "tags": [
+        "Design"
+      ],
+      "going": null,
+      "why": "24-hour build.",
+      "score": 65,
+      "confidence": 62,
+      "scores": {
+        "confidence": 62,
+        "builderValue": 65,
+        "accessibility": 68,
+        "freshness": 70
+      },
+      "discoveredVia": "eventbrite",
+      "checkedAt": "2026-12-27T19:22:14.364Z",
+      "missedSweeps": 2
+    }
+  ]
+}
