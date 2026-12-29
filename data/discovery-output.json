@@ -8,26 +8,26 @@
     "apiCalendarSeeds": 45,
     "linkedinSeeds": 0,
     "linkedinPromising": 0,
-    "pagesVisited": 511,
-    "pagesReadOverHttp": 1,
+    "pagesVisited": 537,
+    "pagesReadOverHttp": 5,
     "pagesReadViaUnlocker": 0,
     "unlockerConfigured": true,
     "unlockerProblem": "Error: unlocker HTTP 401: Token expired",
     "lastDeepSweepAt": "2026-11-02T23:49:06.666Z",
-    "httpFailures": 25,
+    "httpFailures": 26,
     "httpThrottled": 24,
     "httpPauses": 3,
     "httpPausedAtEnd": true,
     "httpPacingMs": 250,
     "externalPagesVisited": 9,
-    "structuredEventsFound": 82,
-    "candidatesFound": 1,
+    "structuredEventsFound": 173,
+    "candidatesFound": 11,
     "heldForReview": 0,
-    "nearMisses": 2,
+    "nearMisses": 1,
     "stoppedOnTimeBudget": false,
-    "browserRestarts": 0,
-    "elapsedSeconds": 481,
-    "secondsPerPage": 0.9421,
+    "browserRestarts": 1,
+    "elapsedSeconds": 661,
+    "secondsPerPage": 1.2307,
     "pageBudget": 870,
     "timeBudgetSeconds": 1200,
     "queueRemaining": 0,
@@ -37,9 +37,82 @@
     "regionPageReserve": {
       "san-diego": 150
     },
-    "completedAt": "2026-12-28T10:50:57.207Z"
+    "completedAt": "2026-12-29T00:14:17.246Z"
   },
   "candidates": [
+    {
+      "url": "https://luma.com/z93jj7oa",
+      "title": "Mission Control Hackathon",
+      "category": "hackathon",
+      "discoveredVia": "https://luma.com/sf",
+      "confidence": 78,
+      "relevance": 71,
+      "signals": {
+        "directHackathonTerm": true,
+        "buildEvidence": true,
+        "competitionEvidence": false,
+        "sfBayAreaEvidence": true,
+        "negativeTitleEvidence": false
+      },
+      "evidence": "Mission Control Hackathon\nSpacefast\nAutomattic Events\nNatalie Roston\nSan Francisco, CA\nSan Francisco\nCalifornia",
+      "structuredEvent": {
+        "url": "https://luma.com/z93jj7oa",
+        "name": "Mission Control Hackathon",
+        "description": null,
+        "startDate": "2027-01-09T10:00:00.000-08:00",
+        "endDate": "2027-01-09T17:00:00.000-08:00",
+        "attendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+        "eventStatus": "https://schema.org/EventScheduled",
+        "location": {
+          "name": "San Francisco, CA",
+          "city": "San Francisco",
+          "region": "California"
+        },
+        "organizers": [
+          "Spacefast",
+          "Automattic Events",
+          "Natalie Roston"
+        ],
+        "offerAvailability": "https://schema.org/InStock"
+      },
+      "checkedAt": "2026-12-29T00:03:22.433Z"
+    },
+    {
+      "url": "https://luma.com/5n6bykt2",
+      "title": "Women & Non Binary Hack and do whatever night",
+      "category": "hackathon",
+      "discoveredVia": "https://luma.com/discover/sf/tech",
+      "confidence": 78,
+      "relevance": 71,
+      "signals": {
+        "directHackathonTerm": true,
+        "buildEvidence": true,
+        "competitionEvidence": false,
+        "sfBayAreaEvidence": true,
+        "negativeTitleEvidence": false
+      },
+      "evidence": "Women & Non Binary Hack and do whatever night\nSudoRoom\nRomy Ilano\nsudoroom\nOakland\nCalifornia",
+      "structuredEvent": {
+        "url": "https://luma.com/5n6bykt2",
+        "name": "Women & Non Binary Hack and do whatever night",
+        "description": null,
+        "startDate": "2026-12-28T19:00:00.000-08:00",
+        "endDate": "2026-12-28T21:00:00.000-08:00",
+        "attendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+        "eventStatus": "https://schema.org/EventScheduled",
+        "location": {
+          "name": "sudoroom",
+          "city": "Oakland",
+          "region": "California"
+        },
+        "organizers": [
+          "SudoRoom",
+          "Romy Ilano"
+        ],
+        "offerAvailability": "https://schema.org/InStock"
+      },
+      "checkedAt": "2026-12-29T00:03:34.531Z"
+    },
     {
       "url": "https://luma.com/08tivqwt",
       "title": "Hardware Hack Night & Fixit Clinic",
@@ -74,9 +147,318 @@
         ],
         "offerAvailability": "https://schema.org/InStock"
       },
-      "checkedAt": "2026-12-28T10:43:13.363Z",
+      "checkedAt": "2026-12-29T00:03:34.531Z",
       "heldBecause": null
+    },
+    {
+      "url": "https://luma.com/securityhack",
+      "title": "AI Security & Encryption Hack",
+      "category": "hackathon",
+      "discoveredVia": "https://luma.com/hackathon_collections",
+      "confidence": 78,
+      "relevance": 71,
+      "signals": {
+        "directHackathonTerm": true,
+        "buildEvidence": true,
+        "competitionEvidence": false,
+        "sfBayAreaEvidence": true,
+        "negativeTitleEvidence": false
+      },
+      "evidence": "AI Security & Encryption Hack\nCapgemini Applied Innovation Exchange, San Francisco\ntokens&\nAlessandro Amenta\nJacopo Piazza\nSoheil Sarmadi\nSan Francisco, CA\nSan Francisco\nCalifornia",
+      "structuredEvent": {
+        "url": "https://luma.com/securityhack",
+        "name": "AI Security & Encryption Hack",
+        "description": null,
+        "startDate": "2027-01-15T09:00:00.000-08:00",
+        "endDate": "2027-01-15T19:00:00.000-08:00",
+        "attendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+        "eventStatus": "https://schema.org/EventScheduled",
+        "location": {
+          "name": "San Francisco, CA",
+          "city": "San Francisco",
+          "region": "California"
+        },
+        "organizers": [
+          "Capgemini Applied Innovation Exchange, San Francisco",
+          "tokens&",
+          "Alessandro Amenta",
+          "Jacopo Piazza",
+          "Soheil Sarmadi"
+        ],
+        "offerAvailability": "https://schema.org/InStock"
+      },
+      "checkedAt": "2026-12-29T00:03:40.734Z"
+    },
+    {
+      "url": "https://luma.com/anthropic-postman-SF-hackathon",
+      "title": "Agents & APIs Hackathon SF - Postman x Claude",
+      "category": "hackathon",
+      "discoveredVia": "https://luma.com/hackathon_collections",
+      "confidence": 78,
+      "relevance": 71,
+      "signals": {
+        "directHackathonTerm": true,
+        "buildEvidence": true,
+        "competitionEvidence": false,
+        "sfBayAreaEvidence": true,
+        "negativeTitleEvidence": false
+      },
+      "evidence": "Agents & APIs Hackathon SF - Postman x Claude\nPostman Developer Events\nQuinton Wall\ntokens&\nAWS Builder Loft\nTalia Kohan\nSan Francisco, CA\nSan Francisco\nCalifornia",
+      "structuredEvent": {
+        "url": "https://luma.com/anthropic-postman-SF-hackathon",
+        "name": "Agents & APIs Hackathon SF - Postman x Claude",
+        "description": null,
+        "startDate": "2027-01-29T09:30:00.000-08:00",
+        "endDate": "2027-01-29T19:00:00.000-08:00",
+        "attendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+        "eventStatus": "https://schema.org/EventScheduled",
+        "location": {
+          "name": "San Francisco, CA",
+          "city": "San Francisco",
+          "region": "California"
+        },
+        "organizers": [
+          "Postman Developer Events",
+          "Quinton Wall",
+          "tokens&",
+          "AWS Builder Loft",
+          "Talia Kohan"
+        ],
+        "offerAvailability": "https://schema.org/InStock"
+      },
+      "checkedAt": "2026-12-29T00:03:40.734Z"
+    },
+    {
+      "url": "https://luma.com/03m37vgx",
+      "title": "Beacon Hacks",
+      "category": "hackathon",
+      "discoveredVia": "https://luma.com/hackathon_collections",
+      "confidence": 78,
+      "relevance": 71,
+      "signals": {
+        "directHackathonTerm": true,
+        "buildEvidence": true,
+        "competitionEvidence": false,
+        "sfBayAreaEvidence": true,
+        "negativeTitleEvidence": false
+      },
+      "evidence": "Beacon Hacks\nAadit Mehta\nAadit Mehta\nKarsten Lee\nNeil Gilani\nIOOF\nCupertino\nCalifornia",
+      "structuredEvent": {
+        "url": "https://luma.com/03m37vgx",
+        "name": "Beacon Hacks",
+        "description": null,
+        "startDate": "2027-01-30T08:00:00.000-08:00",
+        "endDate": "2027-01-30T22:00:00.000-08:00",
+        "attendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+        "eventStatus": "https://schema.org/EventScheduled",
+        "location": {
+          "name": "IOOF",
+          "city": "Cupertino",
+          "region": "California"
+        },
+        "organizers": [
+          "Aadit Mehta",
+          "Aadit Mehta",
+          "Karsten Lee",
+          "Neil Gilani"
+        ],
+        "offerAvailability": "https://schema.org/SoldOut"
+      },
+      "checkedAt": "2026-12-29T00:03:40.735Z"
+    },
+    {
+      "url": "https://luma.com/76vrdyux",
+      "title": "OffScript — Bay Area Hackathon",
+      "category": "hackathon",
+      "discoveredVia": "https://luma.com/hackathon_collections",
+      "confidence": 78,
+      "relevance": 71,
+      "signals": {
+        "directHackathonTerm": true,
+        "buildEvidence": true,
+        "competitionEvidence": false,
+        "sfBayAreaEvidence": true,
+        "negativeTitleEvidence": false
+      },
+      "evidence": "OffScript — Bay Area Hackathon\noffscript\noffscript\nSan Francisco, CA",
+      "structuredEvent": {
+        "url": "https://luma.com/76vrdyux",
+        "name": "OffScript — Bay Area Hackathon",
+        "description": null,
+        "startDate": "2027-02-07T09:00:00.000-08:00",
+        "endDate": "2027-02-07T18:00:00.000-08:00",
+        "attendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+        "eventStatus": "https://schema.org/EventScheduled",
+        "location": {
+          "name": "San Francisco, CA",
+          "city": null,
+          "region": null
+        },
+        "organizers": [
+          "offscript",
+          "offscript"
+        ],
+        "offerAvailability": "https://schema.org/InStock"
+      },
+      "checkedAt": "2026-12-29T00:03:40.735Z"
+    },
+    {
+      "url": "https://luma.com/physicalhack",
+      "title": "Physical AI Hack",
+      "category": "hackathon",
+      "discoveredVia": "https://luma.com/hackathon_collections",
+      "confidence": 78,
+      "relevance": 71,
+      "signals": {
+        "directHackathonTerm": true,
+        "buildEvidence": true,
+        "competitionEvidence": false,
+        "sfBayAreaEvidence": true,
+        "negativeTitleEvidence": false
+      },
+      "evidence": "Physical AI Hack\ntokens&\ntokens&\nAlessandro Amenta\nJacopo Piazza\nSan Francisco, CA\nSan Francisco\nCalifornia",
+      "structuredEvent": {
+        "url": "https://luma.com/physicalhack",
+        "name": "Physical AI Hack",
+        "description": null,
+        "startDate": "2027-02-19T09:30:00.000-08:00",
+        "endDate": "2027-02-19T19:30:00.000-08:00",
+        "attendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+        "eventStatus": "https://schema.org/EventScheduled",
+        "location": {
+          "name": "San Francisco, CA",
+          "city": "San Francisco",
+          "region": "California"
+        },
+        "organizers": [
+          "tokens&",
+          "tokens&",
+          "Alessandro Amenta",
+          "Jacopo Piazza"
+        ],
+        "offerAvailability": "https://schema.org/InStock"
+      },
+      "checkedAt": "2026-12-29T00:03:40.735Z"
+    },
+    {
+      "url": "https://luma.com/telem-9k55",
+      "title": "Hack the Web",
+      "category": "hackathon",
+      "discoveredVia": "https://luma.com/hackathon_collections",
+      "confidence": 78,
+      "relevance": 71,
+      "signals": {
+        "directHackathonTerm": true,
+        "buildEvidence": true,
+        "competitionEvidence": false,
+        "sfBayAreaEvidence": true,
+        "negativeTitleEvidence": false
+      },
+      "evidence": "Hack the Web\nTelem AI Events\nTaliyah Huang\nMohan Zhang\nAWS Builder Loft\nSan Francisco, CA\nSan Francisco\nCalifornia",
+      "structuredEvent": {
+        "url": "https://luma.com/telem-9k55",
+        "name": "Hack the Web",
+        "description": null,
+        "startDate": "2027-02-19T10:00:00.000-08:00",
+        "endDate": "2027-02-19T18:00:00.000-08:00",
+        "attendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+        "eventStatus": "https://schema.org/EventScheduled",
+        "location": {
+          "name": "San Francisco, CA",
+          "city": "San Francisco",
+          "region": "California"
+        },
+        "organizers": [
+          "Telem AI Events",
+          "Taliyah Huang",
+          "Mohan Zhang",
+          "AWS Builder Loft"
+        ],
+        "offerAvailability": "https://schema.org/InStock"
+      },
+      "checkedAt": "2026-12-29T00:03:40.735Z"
+    },
+    {
+      "url": "https://luma.com/0n0tyziv",
+      "title": "Almaden Hacks",
+      "category": "hackathon",
+      "discoveredVia": "https://luma.com/hackathon_collections",
+      "confidence": 78,
+      "relevance": 71,
+      "signals": {
+        "directHackathonTerm": true,
+        "buildEvidence": true,
+        "competitionEvidence": false,
+        "sfBayAreaEvidence": true,
+        "negativeTitleEvidence": false
+      },
+      "evidence": "Almaden Hacks\nRishith Chennupati\nRishith Chennupati\nMario\nVarun Chilukuri\nAlmaden\nSan Jose\nCalifornia",
+      "structuredEvent": {
+        "url": "https://luma.com/0n0tyziv",
+        "name": "Almaden Hacks",
+        "description": null,
+        "startDate": "2027-06-05T08:10:00.000-07:00",
+        "endDate": "2027-06-05T09:50:00.000-07:00",
+        "attendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+        "eventStatus": "https://schema.org/EventScheduled",
+        "location": {
+          "name": "Almaden",
+          "city": "San Jose",
+          "region": "California"
+        },
+        "organizers": [
+          "Rishith Chennupati",
+          "Rishith Chennupati",
+          "Mario",
+          "Varun Chilukuri"
+        ],
+        "offerAvailability": "https://schema.org/InStock"
+      },
+      "checkedAt": "2026-12-29T00:03:40.735Z"
+    },
+    {
+      "url": "https://luma.com/g2ki3p8k",
+      "title": "GrandHacks Overnight Hackathon",
+      "category": "hackathon",
+      "discoveredVia": "https://luma.com/hackathon_collections",
+      "confidence": 78,
+      "relevance": 71,
+      "signals": {
+        "directHackathonTerm": true,
+        "buildEvidence": true,
+        "competitionEvidence": false,
+        "sfBayAreaEvidence": true,
+        "negativeTitleEvidence": false
+      },
+      "evidence": "GrandHacks Overnight Hackathon\nVarun Chilukuri\nVarun Chilukuri\nRishith Chennupati\nHamza Wadera\nSan Francisco\nSan Francisco\nCalifornia",
+      "structuredEvent": {
+        "url": "https://luma.com/g2ki3p8k",
+        "name": "GrandHacks Overnight Hackathon",
+        "description": null,
+        "startDate": "2027-06-12T08:30:00.000-07:00",
+        "endDate": "2027-06-13T13:00:00.000-07:00",
+        "attendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+        "eventStatus": "https://schema.org/EventScheduled",
+        "location": {
+          "name": "San Francisco",
+          "city": "San Francisco",
+          "region": "California"
+        },
+        "organizers": [
+          "Varun Chilukuri",
+          "Varun Chilukuri",
+          "Rishith Chennupati",
+          "Hamza Wadera"
+        ],
+        "offerAvailability": "https://schema.org/InStock"
+      },
+      "checkedAt": "2026-12-29T00:03:40.735Z"
     }
   ],
-  "errors": []
+  "errors": [
+    {
+      "url": "https://www.eventbrite.com/e/tickets-2004620062570",
+      "message": "reading https://www.eventbrite.com/e/tickets-2004620062570 gave no answer in 64s"
+    }
+  ]
 }

@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-28T10:42:36.335Z",
+  "collectedAt": "2026-12-29T00:02:50.686Z",
   "searchProviders": [
     "brightdata"
   ],
@@ -11,17 +11,17 @@
   "problems": [
     {
       "stage": "search",
-      "query": "hackathon \"uc san diego\" OR ucsd 2026 register",
+      "query": "hackathon san diego 2026 lu.ma",
       "error": "brightdata HTTP 401: Token expired"
     },
     {
       "stage": "search",
-      "query": "hackathon \"palo alto\" OR berkeley OR oakland 2026 luma",
+      "query": "hackathon san francisco 2026 lu.ma",
       "error": "brightdata HTTP 401: Token expired"
     },
     {
       "stage": "search",
-      "query": "weekly bay area ai events hackathon 2026",
+      "query": "hackathon \"bay area\" 2026 register luma",
       "error": "brightdata HTTP 401: Token expired"
     }
   ],
