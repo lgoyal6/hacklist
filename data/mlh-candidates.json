@@ -1,13 +1,13 @@
 {
-  "collectedAt": "2026-12-31T21:20:36.785Z",
+  "collectedAt": "2027-01-01T10:43:31.941Z",
   "source": "https://www.mlh.com/seasons",
   "seasons": [
-    2026,
-    2027
+    2027,
+    2028
   ],
-  "eventsSeen": 72,
+  "eventsSeen": 48,
   "skipped": {
-    "past": 48,
+    "past": 24,
     "online": 0,
     "notLocal": 20,
     "notHackathon": 0,
@@ -26,7 +26,12 @@
       }
     ]
   },
-  "problems": [],
+  "problems": [
+    {
+      "season": 2028,
+      "error": "Error: HTTP 404"
+    }
+  ],
   "note": "Major League Hacking's season calendar, read anonymously from the JSON the season page embeds. Real timestamps and a structured venueAddress, so locality is decided on stated fields. Sees further ahead than any calendar source because student hackathons are announced a semester out.",
   "candidates": [
     {
@@ -44,7 +49,7 @@
         "negativeTitleEvidence": false
       },
       "evidence": "DataHacks\nLa Jolla, California, US, La Jolla, California\nJAN 16 - 17\nhackathon\nhttps://datahacks.ds3ucsd.com",
-      "checkedAt": "2026-12-31T21:20:36.784Z",
+      "checkedAt": "2027-01-01T10:43:31.941Z",
       "heldBecause": null,
       "structuredEvent": {
         "url": "https://datahacks.ds3ucsd.com",

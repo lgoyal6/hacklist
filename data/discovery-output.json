@@ -5,10 +5,10 @@
     "personalizedSeeds": 3643,
     "personalizedPromising": 135,
     "searchSeeds": 0,
-    "apiCalendarSeeds": 46,
+    "apiCalendarSeeds": 20,
     "linkedinSeeds": 0,
     "linkedinPromising": 0,
-    "pagesVisited": 512,
+    "pagesVisited": 532,
     "pagesReadOverHttp": 0,
     "pagesReadViaUnlocker": 0,
     "unlockerConfigured": true,
@@ -19,15 +19,15 @@
     "httpPauses": 3,
     "httpPausedAtEnd": true,
     "httpPacingMs": 250,
-    "externalPagesVisited": 7,
-    "structuredEventsFound": 79,
-    "candidatesFound": 1,
+    "externalPagesVisited": 6,
+    "structuredEventsFound": 78,
+    "candidatesFound": 2,
     "heldForReview": 0,
     "nearMisses": 0,
     "stoppedOnTimeBudget": false,
     "browserRestarts": 0,
-    "elapsedSeconds": 526,
-    "secondsPerPage": 1.0265,
+    "elapsedSeconds": 515,
+    "secondsPerPage": 0.9681,
     "pageBudget": 870,
     "timeBudgetSeconds": 1200,
     "queueRemaining": 0,
@@ -37,9 +37,26 @@
     "regionPageReserve": {
       "san-diego": 150
     },
-    "completedAt": "2026-12-31T21:19:28.902Z"
+    "completedAt": "2027-01-01T10:42:24.663Z"
   },
   "candidates": [
+    {
+      "url": "https://luma.com",
+      "title": "Luma",
+      "category": "hackathon",
+      "discoveredVia": "https://luma.com/hackathon_collections",
+      "confidence": 94,
+      "relevance": 81,
+      "signals": {
+        "directHackathonTerm": true,
+        "buildEvidence": true,
+        "competitionEvidence": true,
+        "sfBayAreaEvidence": true,
+        "negativeTitleEvidence": false
+      },
+      "evidence": "Skip to Content\nSign In\nDelightful\nevents\nstart here\n\nFrom run clubs to launch parties and firework shows, Luma makes every event feel effortless.\n\nStellar\nevents\nstart here\n\nFrom run clubs to launch parties and firework shows, Luma makes every event feel effortless.\n\nCreate Your First Event\nDiscover Events\nPopular Events in \nSan Francisco\nIn the Mix\nJan 8, 5:00 PM\nMission Control Hackathon\nJan 9, 10:00 AM\nLux Capital x Benchling Executive JPM Breakfast\nJan 11, 8:00 AM\nThe AI Digital Health Stack @ JPM: Hosted by Mito, Asteroid, Knowtex & Junction\nJan 11, 5:00 PM\nJPM Health Breakfast with Kindred Ventures\nJan 12, 8:30 AM\nLongitude Labs AI × Drug Discovery Happy Hour\nJan 12, 5:30 PM\nUpcoming Major Events\nCES\n1/6 - 1/9Las Vegas\nNRF\n1/10 - 1/12New York\nJ.P. Morgan Healthcare Conference\n1/11 - 1/14San Francisco\nICE Barcelona\n1/18 - 1/20Barcelona\nExplore Global Communities\nReading Rhythms Global\nNot a book club. A reading party. Read with friends to live music & curated playlists!\nBuild Club\nThe most collaborative AI community in the world (50+ Cities, 30K+ community)\nDesign Buddies\nEvents for all creatives across SF/LA, online, and the world! Hosted by Design Buddies, the world's largest design community (https://designbuddies.community). Founded by Grace Ling\nSpaceXSI Community\nSpaceXSI community events in 250+ cities\nCreative Coffee Club\nUnique experiences for creatives and builders in... 📍 NYC · Philly · Seattle · Toronto · Chicago · LA · Austin · Boston · SF · Nashville · Houston · Phoenix · Miami\nGoogle DeepMind\nConnect with the Google DeepMind Developer Experience Team\nBrowse by Category\nFamily\nBooks\nGames\nTech\nFood & Drink\nAI\nRunning\nArts & Culture\nClimate\nFitness\nWellness\nCrypto\nYour next unforgettable memory awaits.\nDiscover Events\nGet the App\nDiscoverPricingAppHelp\nTermsPrivacySecurityDMCA",
+      "checkedAt": "2027-01-01T10:36:12.298Z"
+    },
     {
       "url": "https://luma.com/56g1004g",
       "title": "Hardware Hack Night & Fixit Clinic",
@@ -74,8 +91,13 @@
         ],
         "offerAvailability": "https://schema.org/InStock"
       },
-      "checkedAt": "2026-12-31T21:11:01.318Z"
+      "checkedAt": "2027-01-01T10:34:07.478Z"
     }
   ],
-  "errors": []
+  "errors": [
+    {
+      "url": "https://cerebralvalley.ai/e/gemini-new-year-hackathon",
+      "message": "page.goto: Http2 at https://cerebralvalley.ai/e/gemini-new-year-hackathon\nCall log:\n  - navigating to \"https://cerebralvalley.ai/e/gemini-new-year-hackathon\", waiting until \"domcontentloaded\"\n"
+    }
+  ]
 }
